@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SC-500 | D2 exhaustive objective atlas</title>
+  <link rel="stylesheet" href="atlas.css">
+</head>
+<body>
+<article class="page">
+  <header><h1>SC-500 | D2 Secure storage, databases, and networking</h1><p>Original diagrams | Checked 2026-12-07 | page 1 of 4</p></header>
+  <main class="grid">
+    <figure class="objective" id="d2-o01" data-objective="d2-o01" data-checked="2026-12-07">
+      <h2>d2-o01 | Harden storage account configuration</h2>
+      <p class="root">Which account-wide gate stops an unsafe request before data is returned?</p>
+      <div class="diagram" role="img" aria-label="A Blob request must use HTTPS and an accepted TLS version, then pass account-level anonymous access restrictions and authorization before reading data encrypted at rest.">
+        <div class="node"><strong>Transport gate</strong>Require HTTPS; minimum Transport Layer Security (TLS) version rejects older clients</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Account gate</strong>Disable anonymous Blob reads; require authorized access even if a container was public</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Stored data</strong>Encrypted at rest; customer-managed keys add control over the encryption key</div>
+      </div>
+      <p class="trap">Encryption does not stop an authorized copy. Disable unneeded cross-tenant object replication to prevent that replication path.</p>
+      <ul class="subskills"><li data-subskill="d2-o01-s01">Implement and configure storage account security</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-storage-account-security/2-configure-storage-account-security/">Course: account baseline</a> · <a href="https://learn.microsoft.com/en-us/azure/storage/blobs/security-recommendations">Product: storage hardening</a></p>
+    </figure>
+    <figure class="objective" id="d2-o02" data-objective="d2-o02" data-checked="2026-12-07">
+      <h2>d2-o02 | Restrict storage network access</h2>
+      <p class="root">Which endpoint carries this request: public or service-specific private?</p>
+      <div class="diagram" role="img" aria-label="A subnet using a service endpoint still reaches the Storage public endpoint. Its subnet rule, or another applicable public endpoint exception, must allow the source; data authorization is still required.">
+        <div class="node"><strong>Public path source</strong>Subnet service endpoint or public source IP</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Public firewall</strong>Default deny; subnet/IP rules or scoped exceptions</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Authorization</strong>Still requires separate data permission</div>
+      </div>
+      <div class="diagram" role="img" aria-label="Private DNS resolves Blob and File names to their respective approved private endpoints. A Blob private endpoint cannot carry the File service connection.">
+        <div class="node"><strong>Private DNS</strong>Blob/File name → matching private IP</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Separate endpoints</strong>Approved blob endpoint ≠ file endpoint</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Correct service</strong>Private path bypasses public firewall</div>
+      </div>
+      <p class="trap">Private endpoints do not close public access. Verify private name resolution and reachability, then disable public network access.</p>
+      <ul class="subskills"><li data-subskill="d2-o02-s01">Configure Azure Storage firewall rules</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/configure-network-security-azure-storage/5-implement-private-endpoints/">Course: storage endpoints</a> · <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-network-security">Firewall rules</a> · <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints">Private endpoint behavior</a></p>
+    </figure>
+    <figure class="objective" id="d2-o03" data-objective="d2-o03" data-checked="2026-12-07">
+      <h2>d2-o03 | Configure storage threat detection</h2>
+      <p class="root">Who turns an allowed but dangerous upload or access into a response?</p>
+      <div class="diagram" role="img" aria-label="Defender for Storage covers enabled accounts, analyzes access telemetry and configured malware scanning, and produces alerts and scan results that responders or application gates must act on.">
+        <div class="node"><strong>Protected accounts</strong>Enable Defender at subscription/account scope; verify overrides and scanning configuration</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Detection signals</strong>Access anomalies + sensitive-data context; on-upload/on-demand malware inspection</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Response boundary</strong>Alerts → investigator; scan results → application gate or Event Grid remediation</div>
+      </div>
+      <p class="trap">An upload is not held automatically until clean. Gate downstream processing on results; scan caps, exclusions, or errors can leave content unscanned.</p>
+      <ul class="subskills"><li data-subskill="d2-o03-s01">Implement Defender for Storage threat protection configurations</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-defender-storage/4-configure-malware-scanning-sensitive-data/">Course: scan/result flow</a> · <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-introduction">Product: coverage and response</a></p>
+    </figure>
+    <figure class="objective" id="d2-o04" data-objective="d2-o04" data-checked="2026-12-07">
+      <h2>d2-o04 | Control storage authorization</h2>
+      <p class="root">Which authority grants this operation, and how can delegated access be withdrawn?</p>
+      <div class="diagram" role="img" aria-label="For Blob access, an Entra identity or user delegation SAS is evaluated against data permissions and applicable SAS restrictions before an operation is authorized.">
+        <div class="node"><strong>Blob caller</strong>Entra token or user-delegation shared access signature (SAS)</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Data permissions</strong>Scoped data role + applicable SAS restrictions</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Data operation</strong>Management-plane access is not data permission</div>
+      </div>
+      <div class="diagram" role="img" aria-label="A service SAS can reference a server-side stored access policy. Changing or deleting that policy changes authorization for subsequent requests referencing it, without rotating the account key.">
+        <div class="node"><strong>Service SAS</strong>Account-key signature + policy identifier</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Stored access policy</strong>Permissions/time window; edit or delete</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Next requests</strong>Policy constrains authorization; no key rotation</div>
+      </div>
+      <p class="trap">Stored policies do not apply to account or user-delegation SAS. For a leaked user-delegation SAS, revoke its delegation key; do not delete an unrelated policy.</p>
+      <ul class="subskills"><li data-subskill="d2-o04-s01">Manage storage access, including access policies</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-storage-account-security/4-manage-stored-access-policies/">Course: policy indirection</a> · <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview">Product: SAS boundaries</a> · <a href="https://learn.microsoft.com/en-us/azure/storage/blobs/security-recommendations">Revocation guidance</a></p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> · <a href="../VISUAL-COVERAGE.html">Visual coverage</a> · Simplified mechanisms, not production architectures.</footer>
+</article>
+<article class="page">
+  <header><h1>SC-500 | D2 Secure storage, databases, and networking</h1><p>Original diagrams | Checked 2026-12-07 | page 2 of 4</p></header>
+  <main class="grid">
+    <figure class="objective" id="d2-o05" data-objective="d2-o05" data-checked="2026-12-07">
+      <h2>d2-o05 | Harden the Azure SQL platform</h2>
+      <p class="root">Which layer authorizes access, and which changes data representation?</p>
+      <div class="diagram" role="img" aria-label="A TLS-encrypted SQL client connection must pass the platform-specific network boundary, then authenticate and map to a SQL user whose permissions authorize the requested operation.">
+        <div class="node"><strong>Client connection</strong>TLS + managed identity token; no app password</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Network boundary</strong>Database firewall/endpoint ≠ instance network controls</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Database authority</strong>Entra admin/user mapping + least-privilege SQL role</div>
+      </div>
+      <div class="diagram" role="img" aria-label="Always Encrypted protects selected columns at the client. Row-level security restricts rows; dynamic masking redacts result values unless permissions permit unmasking. Transparent data encryption protects files, logs, and backups at rest.">
+        <div class="node"><strong>Client driver</strong>Always Encrypted protects selected columns</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Query results</strong>Row predicates filter rows; masks redact values unless UNMASK permits access</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Data at rest</strong>Transparent data encryption (TDE): files, logs, backups</div>
+      </div>
+      <p class="trap">TDE does not deny authorized queries. Masking changes results, not stored values; privileged readers can bypass masks. SQL Database and Managed Instance have different setup paths.</p>
+      <ul class="subskills"><li data-subskill="d2-o05-s01">Implement Azure SQL platform-level security configuration</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/configure-azure-sql-platform-security/4-encrypt-protect-data/">Encryption layers</a> · <a href="https://learn.microsoft.com/en-us/azure/azure-sql/database/security-overview?view=azuresql">Platform boundaries</a> · <a href="https://learn.microsoft.com/en-us/azure/azure-sql/database/dynamic-data-masking-overview?view=azuresql">Masking and UNMASK</a></p>
+    </figure>
+    <figure class="objective" id="d2-o06" data-objective="d2-o06" data-checked="2026-12-07">
+      <h2>d2-o06 | Collect SQL database audit records</h2>
+      <p class="root">Which engine selects audit events, and where must they arrive?</p>
+      <div class="diagram" role="img" aria-label="Azure SQL Database server or database auditing policies select events and route them to Blob Storage for archives, Log Analytics for queries, or Event Hubs for streaming, with valid destination permissions and connectivity.">
+        <div class="node"><strong>SQL Database policy</strong>Select events; check target access and network</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Audit destinations</strong>Blob archive; workspace queries; Event Hubs stream. Verify delivery.</div>
+      </div>
+      <div class="diagram" role="img" aria-label="Managed Instance needs an enabled server audit and audit specification. TO URL with a credential sends to Blob Storage; TO EXTERNAL_MONITOR plus SQLSecurityAuditEvents diagnostic settings sends to Log Analytics or Event Hubs.">
+        <div class="node"><strong>Managed Instance engine</strong>Enable server audit AND its server/database event specification</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Choose target branch</strong>TO URL + credential → Blob; TO EXTERNAL_MONITOR + diagnostics → workspace/Event Hubs</div>
+      </div>
+      <p class="trap">Use compatible locked retention with protected appends; auditing is not compliance.</p>
+      <ul class="subskills">
+        <li data-subskill="d2-o06-s01">Configure auditing for Azure SQL Database</li>
+        <li data-subskill="d2-o06-s02">Configure auditing for Azure SQL Managed Instance</li>
+      </ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/configure-azure-sql-auditing/3-configure-audit-destinations/">Course: Database sinks</a> · <a href="https://learn.microsoft.com/en-us/training/modules/configure-azure-sql-auditing/4-configure-auditing-sql-managed-instance/">Course: instance audits</a> · <a href="https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql">Database product limits</a> · <a href="https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/auditing-configure?view=azuresql">Instance product procedure</a></p>
+    </figure>
+    <figure class="objective" id="d2-o07" data-objective="d2-o07" data-checked="2026-12-07">
+      <h2>d2-o07 | Enable database workload protection</h2>
+      <p class="root">Does the enabled protection plan actually cover this database and hosting model?</p>
+      <div class="diagram" role="img" aria-label="Database engine and hosting model determine the matching Defender for Databases subplan. Enable and verify resource coverage, then use supported threat alerts and vulnerability findings to investigate and remediate.">
+        <div class="node"><strong>Resource identity</strong>SQL platform service / SQL on machines / open-source relational / Cosmos DB</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Matching subplan</strong>Enable correct scope; verify service support and effective resource coverage</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Actionable signals</strong>Suspicious access → alert investigation; supported SQL vulnerability findings → remediation</div>
+      </div>
+      <p class="trap">A shared “Databases” heading is not universal coverage. SQL-on-machines is a distinct subplan; features vary. Defender does not replace auditing or query authorization.</p>
+      <ul class="subskills"><li data-subskill="d2-o07-s01">Configure Defender for Databases across Azure database services</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-defender-databases/2-explore-defender-databases-capabilities/">Course: subplans</a> · <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-sql-introduction">SQL protection</a> · <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-databases-introduction">Open-source relational support</a></p>
+    </figure>
+    <figure class="objective" id="d2-o08" data-objective="d2-o08" data-checked="2026-12-07">
+      <h2>d2-o08 | Filter network traffic with security groups</h2>
+      <p class="root">Which interfaces are selected, and which filters must allow traffic?</p>
+      <div class="diagram" role="img" aria-label="Application security groups identify member network interfaces. A network security group rule can allow app-group members to reach database-group members on TCP port 1433; the groups themselves do not enforce traffic.">
+        <div class="node"><strong>App interface</strong>Network interface card (NIC) → app application security group (ASG)</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>NSG rule</strong>Network security group: app-ASG → db-ASG; TCP 1433 allow</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Database interface</strong>NIC belongs to db-ASG; membership selects rules</div>
+      </div>
+      <div class="diagram" role="img" aria-label="For a new inbound connection where both NSGs are attached, subnet and NIC NSGs must each permit the traffic. Each ruleset uses the first match in ascending numeric priority.">
+        <div class="node"><strong>Subnet NSG</strong>Lowest matching priority number wins</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>NIC NSG</strong>Must also allow; subnet allow cannot cancel deny</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Destination</strong>Both filters must permit a new flow</div>
+      </div>
+      <p class="trap">ASGs are selectors, not firewalls. Check NIC membership and rule priority; source and destination ASGs in one rule must be in the same virtual network.</p>
+      <ul class="subskills">
+        <li data-subskill="d2-o08-s01">Implement and manage network security groups (NSGs)</li>
+        <li data-subskill="d2-o08-s02">Implement and manage application security groups (ASGs)</li>
+      </ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/segment-isolate-workloads-network-security-controls/3-control-traffic-network-security-groups/">Course: NSG matching</a> · <a href="https://learn.microsoft.com/en-us/training/modules/segment-isolate-workloads-network-security-controls/4-simplify-rule-management-application-security-groups/">Course: ASG membership</a></p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> · <a href="../VISUAL-COVERAGE.html">Visual coverage</a> · Simplified mechanisms, not production architectures.</footer>
+</article>
+<article class="page">
+  <header><h1>SC-500 | D2 Secure storage, databases, and networking</h1><p>Original diagrams | Checked 2026-12-07 | page 3 of 4</p></header>
+  <main class="grid">
+    <figure class="objective" id="d2-o09" data-objective="d2-o09" data-checked="2026-12-07">
+      <h2>d2-o09 | Centralize network access policy</h2>
+      <p class="root">Which central decision must local security groups be unable to override?</p>
+      <div class="diagram" role="img" aria-label="Virtual Network Manager deploys security admin rules to scoped network groups and regions. Admin Deny drops traffic, Always Allow bypasses NSGs, and ordinary Allow continues to local NSG evaluation.">
+        <div class="node"><strong>Governed networks</strong>Azure Virtual Network Manager scope → network group → regional deployment</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Admin rules first</strong>Deny → stop; Always Allow → skip NSGs; ordinary Allow → NSGs</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Ordinary Allow path</strong>Local subnet/NIC rules may still deny; admin Allow is not forced delivery</div>
+      </div>
+      <p class="trap">Always Allow bypasses NSG evaluation, not missing routes or application authentication. Deployment is eventually consistent; security admin rules currently exclude private endpoints.</p>
+      <ul class="subskills"><li data-subskill="d2-o09-s01">Implement and configure access policies with Azure Virtual Network Manager</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/segment-isolate-workloads-network-security-controls/5-enforce-consistent-policy-azure-virtual-network-manager/">Course: central deployment</a> · <a href="https://learn.microsoft.com/en-us/azure/virtual-network-manager/concept-security-admins">Product: exact action precedence</a></p>
+    </figure>
+    <figure class="objective" id="d2-o10" data-objective="d2-o10" data-checked="2026-12-07">
+      <h2>d2-o10 | Secure wide-area connectivity</h2>
+      <p class="root">What forces branch and spoke traffic through inspection instead of direct hub routing?</p>
+      <div class="diagram" role="img" aria-label="Branches and connected virtual networks send traffic into a Virtual WAN hub. Private or Internet routing intent selects the hub firewall as next hop; firewall policy then controls forwarding to the destination.">
+        <div class="node"><strong>Branch / spoke</strong>Connected private networks send destination traffic into the Virtual WAN hub</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Routing intent</strong>Private policy and/or Internet policy selects hub Azure Firewall as next hop</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Secured hub</strong>Firewall Policy inspects routed flows before forwarding to permitted destinations</div>
+      </div>
+      <p class="trap">Deploying a hub firewall is not enough: verify routing intent and propagated routes. Internet default routes do not propagate across hubs; secure local egress deliberately.</p>
+      <ul class="subskills"><li data-subskill="d2-o10-s01">Configure Azure Virtual WAN security</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/centralize-traffic-inspection-azure-firewall/4-secure-virtual-wan-hub-azure-firewall/">Course: secured hub</a> · <a href="https://learn.microsoft.com/en-us/azure/virtual-wan/how-to-routing-policies">Product: routing intent and limits</a></p>
+    </figure>
+    <figure class="objective" id="d2-o11" data-objective="d2-o11" data-checked="2026-12-07">
+      <h2>d2-o11 | Protect VPN connectivity</h2>
+      <p class="root">Are we authenticating a network peer or a person, and what is reachable after connection?</p>
+      <div class="diagram" role="img" aria-label="A site-to-site VPN device and Azure gateway must negotiate compatible Internet Key Exchange and IPsec policy before encrypted packets can reach routed, filtered destination networks.">
+        <div class="node"><strong>Site-to-site peer</strong>Matching Internet Key Exchange (IKE) / IPsec policy</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>VPN Gateway</strong>Peer authentication + encryption establish tunnel</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Destination network</strong>Routes + security groups constrain reachability</div>
+      </div>
+      <div class="diagram" role="img" aria-label="For Entra-authenticated point-to-site VPN, a user satisfies identity and Conditional Access policy through Azure VPN Client using OpenVPN. Tunnel access remains subject to routing and network filtering.">
+        <div class="node"><strong>Point-to-site user</strong>Entra + Conditional Access checks user/device</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Entra tunnel</strong>Azure VPN Client + OpenVPN required</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Scoped reachability</strong>Routed/allowed resources; log access and tunnels</div>
+      </div>
+      <p class="trap">A virtual private network (VPN) encrypts transport, not every allowed workload interaction. Certificate-based clients need not share one certificate; scope or revoke individual access.</p>
+      <ul class="subskills"><li data-subskill="d2-o11-s01">Implement and configure security for virtual private network (VPN) connections</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/secure-hybrid-connectivity-azure/3-harden-vpn-gateway-security/">Course: tunnel hardening</a> · <a href="https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-about">Product: client/authentication constraints</a></p>
+    </figure>
+    <figure class="objective" id="d2-o12" data-objective="d2-o12" data-checked="2026-12-07">
+      <h2>d2-o12 | Configure identity-centric private access</h2>
+      <p class="root">Should this identity reach this application segment, rather than a whole network?</p>
+      <div class="diagram" role="img" aria-label="The Global Secure Access client captures configured private destinations. An Entra enterprise application's assignments and Conditional Access gate access, then a private network connector's outbound-established channel brokers traffic to the reachable private application.">
+        <div class="node"><strong>Client traffic selection</strong>Global Secure Access client captures configured private names/IPs and ports</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Entra application gate</strong>Assigned users/groups + Conditional Access authorize this application segment</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Connector → resource</strong>Outbound-established connector channel brokers allowed traffic to the private app</div>
+      </div>
+      <p class="trap">Quick Access groups resources broadly; use per-app access for distinct policies. The connector still needs private resource/DNS reachability; identity policy cannot create a missing route.</p>
+      <ul class="subskills"><li data-subskill="d2-o12-s01">Implement and configure Microsoft Entra Private Access</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/secure-hybrid-connectivity-azure/4-replace-broad-vpn-access-entra-private-access/">Course: connector traffic path</a> · <a href="https://learn.microsoft.com/en-us/entra/global-secure-access/concept-private-access">Product: Quick Access versus per-app</a></p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> · <a href="../VISUAL-COVERAGE.html">Visual coverage</a> · Simplified mechanisms, not production architectures.</footer>
+</article>
+<article class="page">
+  <header><h1>SC-500 | D2 Secure storage, databases, and networking</h1><p>Original diagrams | Checked 2026-12-07 | page 4 of 4</p></header>
+  <main class="grid">
+    <figure class="objective" id="d2-o13" data-objective="d2-o13" data-checked="2026-12-07">
+      <h2>d2-o13 | Privately access platform services</h2>
+      <p class="root">Does the name the client actually uses lead to the approved private endpoint?</p>
+      <div class="diagram" role="img" aria-label="A client uses the ordinary service hostname. Linked private DNS or a hybrid resolver returns the approved endpoint's private IP for the correct service subresource. Private Link then carries traffic to the platform service, which still checks authorization.">
+        <div class="node"><strong>Ordinary service name</strong>Domain Name System (DNS): linked private zone or hybrid forwarding returns private IP</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Approved endpoint</strong>Private NIC + correct target subresource; SQL Database example: sqlServer</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Platform service</strong>Private Link carries the connection; service authentication still applies</div>
+      </div>
+      <p class="trap">Endpoint creation is not public-access closure. Verify DNS and private routing, then disable public access. Data Lake operations can need both blob and dfs endpoints.</p>
+      <ul class="subskills"><li data-subskill="d2-o13-s01">Configure private endpoints for Azure platform as a service (PaaS) resources</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/eliminate-public-exposure-paas-private-link/3-configure-private-endpoints-eliminate-public-paas-exposure/">Course: endpoint/DNS/closure</a> · <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints">Product: names and subresources</a></p>
+    </figure>
+    <figure class="objective" id="d2-o14" data-objective="d2-o14" data-checked="2026-12-07">
+      <h2>d2-o14 | Publish private network services</h2>
+      <p class="root">Are we consuming a platform service, or publishing our own backend to consumers?</p>
+      <div class="diagram" role="img" aria-label="In the standard load-balancer pattern, a consumer creates a private endpoint using a provider alias or resource ID. The provider approves access and Private Link service translates source addresses, then its Standard internal load balancer sends traffic to the provider backend. This does not peer the entire networks.">
+        <div class="node"><strong>Consumer network</strong>Private endpoint requests provider alias/resource ID; consumer uses its private IP</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Provider Private Link service</strong>Connection approval + source address translation isolate consumer addressing</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Provider backend</strong>Standard internal load balancer frontend → backend service; no whole-network peering</div>
+      </div>
+      <p class="trap">Visibility/alias is discovery, not approval or application authorization. This is the standard load-balancer pattern; Direct Connect is a separately documented preview exception.</p>
+      <ul class="subskills"><li data-subskill="d2-o14-s01">Configure Azure Private Link services to secure network resource access</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/eliminate-public-exposure-paas-private-link/4-expose-internal-services-azure-private-link-service/">Course: provider/consumer path</a> · <a href="https://learn.microsoft.com/en-us/azure/private-link/private-link-service-overview">Product: approval, NAT, preview boundary</a></p>
+    </figure>
+    <figure class="objective" id="d2-o15" data-objective="d2-o15" data-checked="2026-12-07">
+      <h2>d2-o15 | Deploy centralized firewall controls</h2>
+      <p class="root">Does the flow traverse the firewall, and which rule type gets the first decision?</p>
+      <div class="diagram" role="img" aria-label="A workload's user-defined route sends the intended destination prefix to the Azure Firewall private IP. Firewall Policy evaluates only traversing traffic, forwarding permitted sessions with a compatible return path.">
+        <div class="node"><strong>Routed workload</strong>User-defined route: destination → firewall private IP</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Azure Firewall</strong>Firewall Policy inspects only traversing traffic</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Permitted destination</strong>Symmetric return path; collect firewall diagnostics</div>
+      </div>
+      <div class="diagram" role="img" aria-label="Azure Firewall processes destination NAT rules first, then network rules, then application rules. Rules terminate on a match; unmatched traffic is denied.">
+        <div class="node"><strong>DNAT pass</strong>Destination network address translation for inbound publishing</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Network pass</strong>IP/protocol/port; match skips application rules</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Application pass</strong>Domain/application match; no allow → deny</div>
+      </div>
+      <p class="trap">A broad network allow defeats later domain filtering. Threat intelligence can deny before custom rules; collection priority cannot reverse rule-type order or repair a bypass route.</p>
+      <ul class="subskills"><li data-subskill="d2-o15-s01">Implement and configure Azure Firewall</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/centralize-traffic-inspection-azure-firewall/3-configure-azure-firewall-rules-policies/">Course: policy and routes</a> · <a href="https://learn.microsoft.com/en-us/azure/firewall/rule-processing">Product: terminating rule order</a></p>
+    </figure>
+    <figure class="objective" id="d2-o16" data-objective="d2-o16" data-checked="2026-12-07">
+      <h2>d2-o16 | Diagnose effective traffic filtering</h2>
+      <p class="root">Which applied rule decides this exact packet, rather than the flow we imagined?</p>
+      <div class="diagram" role="img" aria-label="Specify VM interface, direction, protocol, and local and remote addresses and ports. Network Watcher IP flow verify evaluates applied NSGs and security admin rules and returns an allow or deny result with the deciding rule.">
+        <div class="node"><strong>Concrete test packet</strong>Virtual machine (VM)/NIC; direction; TCP/UDP; local/remote IPs and ports</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>IP flow verify</strong>Network Watcher evaluates applied subnet/NIC NSGs and security admin rules</div>
+        <span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Decision + rule</strong>Allow/deny with rule name; reconcile applied rules with intended segmentation</div>
+      </div>
+      <p class="trap">Allow is not end-to-end success: DNS, routing, guest firewall, and listener can still fail. Review effective rules and test both directions; this tool tests TCP/UDP on VM NICs.</p>
+      <ul class="subskills"><li data-subskill="d2-o16-s01">Evaluate effective security rules with Azure Network Watcher diagnostics</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/segment-isolate-workloads-network-security-controls/6-verify-effective-network-security-rules-network-watcher/">Course: effective-rule diagnosis</a> · <a href="https://learn.microsoft.com/en-us/azure/network-watcher/ip-flow-verify-overview">Product: inputs, results, limits</a></p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> · <a href="../VISUAL-COVERAGE.html">Visual coverage</a> · Simplified mechanisms, not production architectures.</footer>
+</article>
+</body>
+</html>

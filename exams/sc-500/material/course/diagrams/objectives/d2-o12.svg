@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d2-o12" viewBox="0 0 900 582">
+  <title id="title">d2-o12 | Configure identity-centric private access</title>
+  <desc id="description">Should this identity reach this application segment, rather than a whole network? The Global Secure Access client captures configured private destinations. An Entra enterprise application's assignments and Conditional Access gate access, then a private network connector's outbound-established channel brokers traffic to the reachable private application. Quick Access groups resources broadly; use per-app access for distinct policies. The connector still needs private resource/DNS reachability; identity policy cannot create a missing route.</desc>
+  <metadata>{"objective_id": "d2-o12", "subskill_ids": ["d2-o12-s01"], "source": "../../objective-atlas/d2-atlas.html#d2-o12"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d2-o12 | Configure identity-centric private access</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Should this identity reach this application segment, rather</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">than a whole network?</text>
+    <g role="img" aria-label="The Global Secure Access client captures configured private destinations. An Entra enterprise application's assignments and Conditional Access gate access, then a private network connector's outbound-established channel brokers traffic to the reachable private application.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Client traffic</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">selection</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Global Secure Access</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">client captures</text>
+      <text x="150.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">configured private</text>
+      <text x="150.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">names/IPs and ports</text>
+      <text x="300.0" y="241.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Entra</text>
+      <text x="450.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">application gate</text>
+      <text x="450.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Assigned</text>
+      <text x="450.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">users/groups +</text>
+      <text x="450.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Conditional Access</text>
+      <text x="450.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">authorize this</text>
+      <text x="450.0" y="309.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">application segment</text>
+      <text x="600.0" y="241.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Connector →</text>
+      <text x="750.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">resource</text>
+      <text x="750.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Outbound-established</text>
+      <text x="750.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">connector channel</text>
+      <text x="750.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">brokers allowed</text>
+      <text x="750.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">traffic to the</text>
+      <text x="750.0" y="309.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">private app</text>
+    </g>
+    <rect x="20" y="340.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="359.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Quick Access groups resources broadly; use per-app access for distinct</text>
+    <text x="24" y="383.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">policies. The connector still needs private resource/DNS reachability;</text>
+    <text x="24" y="407.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">identity policy cannot create a missing route.</text>
+    <text x="24" y="446.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o12-s01 | Implement and configure Microsoft Entra Private Access</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/secure-hybrid-connectivity-azure/4-replace-broad-vpn-access-entra-private-access/">
+      <text x="24" y="479.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: connector traffic path</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/entra/global-secure-access/concept-private-access">
+      <text x="24" y="499.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: Quick Access versus per-app</text>
+    </a>
+    <a href="../../objective-atlas/d2-atlas.html#d2-o12">
+      <text x="24" y="529.0" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="547.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

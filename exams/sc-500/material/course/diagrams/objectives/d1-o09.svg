@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o09" viewBox="0 0 900 488">
+  <title id="title">d1-o09 | Authorize vault access</title>
+  <desc id="description">Does this operation manage the container or use an object? An authenticated caller targets either the management endpoint or the vault endpoint. Control-plane Azure roles authorize vault management; data-plane RBAC roles, or legacy access policies, authorize object operations. Key Vault Contributor does not read secrets. Key Vault Purge Operator purges soft-deleted vaults, not individual objects. Legacy access-policy writers can self-grant object access; prefer RBAC separation.</desc>
+  <metadata>{"objective_id": "d1-o09", "subskill_ids": ["d1-o09-s01"], "source": "../../objective-atlas/d1-atlas.html#d1-o09"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o09 | Authorize vault access</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Does this operation manage the container or use an object?</text>
+    <g role="img" aria-label="An authenticated caller targets either the management endpoint or the vault endpoint. Control-plane Azure roles authorize vault management; data-plane RBAC roles, or legacy access policies, authorize object operations.">
+      <rect x="24.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Authenticate</text>
+      <text x="150.0" y="158.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">caller</text>
+      <text x="150.0" y="186.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Entra token</text>
+      <text x="150.0" y="210.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">identifies the user</text>
+      <text x="150.0" y="234.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">or workload</text>
+      <text x="300.0" y="190.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Choose plane</text>
+      <text x="450.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">management.azure.com</text>
+      <text x="450.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">manages vault;</text>
+      <text x="450.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">vault.azure.net</text>
+      <text x="450.0" y="233.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">serves objects</text>
+      <text x="600.0" y="190.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Authorize action</text>
+      <text x="750.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Control-plane role ≠</text>
+      <text x="750.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">data role; use the</text>
+      <text x="750.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">vault's selected</text>
+      <text x="750.0" y="233.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">model</text>
+    </g>
+    <rect x="20" y="265.79999999999995" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="284.79999999999995" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Key Vault Contributor does not read secrets. Key Vault Purge Operator</text>
+    <text x="24" y="308.59999999999997" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">purges soft-deleted vaults, not individual objects. Legacy access-policy</text>
+    <text x="24" y="332.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">writers can self-grant object access; prefer RBAC separation.</text>
+    <text x="24" y="372.2" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o09-s01 | Configure access to Azure Key Vault</text>
+    <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide">
+      <text x="24" y="405.2" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: planes and exact built-in role definitions</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o09">
+      <text x="24" y="434.8" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="453.0" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

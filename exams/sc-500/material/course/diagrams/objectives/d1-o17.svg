@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o17" viewBox="0 0 900 571">
+  <title id="title">d1-o17 | Protect resources against unwanted changes</title>
+  <desc id="description">Does this destructive request pass through the management plane? An otherwise authorized management operation encounters inherited locks. Cannot-delete blocks deletion; read-only also blocks writes and relevant POST operations. Data-plane requests do not pass through the management lock boundary. Locks do not stop data-plane deletion or a principal authorized to remove the lock first. ReadOnly can also stop key listing or virtual-machine restart; test operational dependencies.</desc>
+  <metadata>{"objective_id": "d1-o17", "subskill_ids": ["d1-o17-s01"], "source": "../../objective-atlas/d1-atlas.html#d1-o17"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o17 | Protect resources against unwanted</text>
+    <text x="24" y="62.199999999999996" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">changes</text>
+    <text x="24" y="100.39999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Does this destructive request pass through the management</text>
+    <text x="24" y="126.99999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">plane?</text>
+    <g role="img" aria-label="An otherwise authorized management operation encounters inherited locks. Cannot-delete blocks deletion; read-only also blocks writes and relevant POST operations. Data-plane requests do not pass through the management lock boundary.">
+      <rect x="24.0" y="165.6" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Authorized</text>
+      <text x="150.0" y="217.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">request</text>
+      <text x="150.0" y="245.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Resource management</text>
+      <text x="150.0" y="269.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">operation reaches</text>
+      <text x="150.0" y="293.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Azure Resource</text>
+      <text x="150.0" y="317.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Manager</text>
+      <text x="300.0" y="261.6" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="165.6" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Inherited lock</text>
+      <text x="450.0" y="220.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Parent and local</text>
+      <text x="450.0" y="244.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">locks apply; most</text>
+      <text x="450.0" y="268.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">restrictive</text>
+      <text x="450.0" y="292.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">restriction wins</text>
+      <text x="600.0" y="261.6" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="165.6" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Constrained</text>
+      <text x="750.0" y="217.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">change</text>
+      <text x="750.0" y="245.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">CanNotDelete: no</text>
+      <text x="750.0" y="269.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">delete; ReadOnly: no</text>
+      <text x="750.0" y="293.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">write/delete and</text>
+      <text x="750.0" y="317.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">affected POSTs</text>
+    </g>
+    <rect x="20" y="348.6" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="367.6" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Locks do not stop data-plane deletion or a principal authorized to remove</text>
+    <text x="24" y="391.40000000000003" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">the lock first. ReadOnly can also stop key listing or virtual-machine</text>
+    <text x="24" y="415.20000000000005" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">restart; test operational dependencies.</text>
+    <text x="24" y="455.00000000000006" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o17-s01 | Implement resource locks</text>
+    <a href="https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources">
+      <text x="24" y="488.00000000000006" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Lock inheritance, planes and side effects</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o17">
+      <text x="24" y="517.6000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="535.8000000000002" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o21" viewBox="0 0 900 584">
+  <title id="title">d3-o21 | Detect container configuration and runtime threats</title>
+  <desc id="description">Is the risk in the declared configuration or the running behavior? Kubernetes configuration read through API access produces posture recommendations; node sensor activity and control-plane audit logs produce threat detections. Defender for Containers correlates these different signals. Image vulnerabilities, misconfiguration, and live attacks are different evidence. Recommendations do not block admission; enforcement needs the appropriate policy/component.</desc>
+  <metadata>{"objective_id": "d3-o21", "subskill_ids": ["d3-o21-s01", "d3-o21-s02"], "source": "../../objective-atlas/d3-atlas.html#d3-o21"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o21 | Detect container configuration and</text>
+    <text x="24" y="62.199999999999996" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">runtime threats</text>
+    <text x="24" y="100.39999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Is the risk in the declared configuration or the running</text>
+    <text x="24" y="126.99999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">behavior?</text>
+    <g role="img" aria-label="Kubernetes configuration read through API access produces posture recommendations; node sensor activity and control-plane audit logs produce threat detections. Defender for Containers correlates these different signals.">
+      <rect x="24.0" y="165.6" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Declared state</text>
+      <text x="150.0" y="220.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">API configuration →</text>
+      <text x="150.0" y="244.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">posture findings</text>
+      <text x="300.0" y="237.6" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="165.6" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Defender</text>
+      <text x="450.0" y="217.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">findings</text>
+      <text x="450.0" y="245.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Prioritize exposed</text>
+      <text x="450.0" y="269.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">workload risk</text>
+      <text x="600.0" y="237.6" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">←</text>
+      <rect x="624.0" y="165.6" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Observed</text>
+      <text x="750.0" y="217.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">behavior</text>
+      <text x="750.0" y="245.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Node sensor + API</text>
+      <text x="750.0" y="269.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">audit events</text>
+    </g>
+    <rect x="20" y="300.6" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="319.6" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Image vulnerabilities, misconfiguration, and live attacks are different</text>
+    <text x="24" y="343.40000000000003" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">evidence. Recommendations do not block admission; enforcement needs the</text>
+    <text x="24" y="367.20000000000005" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">appropriate policy/component.</text>
+    <text x="24" y="407.00000000000006" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o21-s01 | Detect container workload misconfigurations with Defender for</text>
+    <text x="24" y="428.00000000000006" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">Containers</text>
+    <text x="24" y="449.00000000000006" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o21-s02 | Detect container runtime risks with Defender for Containers</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/detect-container-risks-defender-containers/2-explore-defender-for-containers/">
+      <text x="24" y="482.00000000000006" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: protection components</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/training/modules/detect-container-risks-defender-containers/5-detect-run-time-threats/">
+      <text x="24" y="501.6000000000001" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: runtime versus posture</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o21">
+      <text x="24" y="531.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="549.4000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

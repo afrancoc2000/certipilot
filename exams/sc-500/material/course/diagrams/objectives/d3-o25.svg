@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o25" viewBox="0 0 900 555">
+  <title id="title">d3-o25 | Protect serverless function access</title>
+  <desc id="description">Can the request both reach the function and prove its intended identity? Network restrictions or a private endpoint with public access disabled constrain inbound reachability; required platform authentication validates the caller token; application permission checks decide whether the function operation is authorized. Outbound virtual network integration is separate. Function keys are shared secrets, not caller identities. A private endpoint does not itself close public access. Outbound virtual-network integration does not privatize inbound access; verify hosting-plan support.</desc>
+  <metadata>{"objective_id": "d3-o25", "subskill_ids": ["d3-o25-s01", "d3-o25-s02"], "source": "../../objective-atlas/d3-atlas.html#d3-o25"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o25 | Protect serverless function access</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Can the request both reach the function and prove its</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">intended identity?</text>
+    <g role="img" aria-label="Network restrictions or a private endpoint with public access disabled constrain inbound reachability; required platform authentication validates the caller token; application permission checks decide whether the function operation is authorized. Outbound virtual network integration is separate.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Network gate</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Restrictions or</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">private inbound path</text>
+      <text x="300.0" y="205.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Identity gate</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Require valid</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">platform-auth token</text>
+      <text x="600.0" y="205.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Function</text>
+      <text x="750.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">operation</text>
+      <text x="750.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Authorize caller's</text>
+      <text x="750.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">claims</text>
+    </g>
+    <rect x="20" y="268.4" width="860" height="109.2" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="287.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Function keys are shared secrets, not caller identities. A private</text>
+    <text x="24" y="311.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">endpoint does not itself close public access. Outbound virtual-network</text>
+    <text x="24" y="335.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">integration does not privatize inbound access; verify hosting-plan</text>
+    <text x="24" y="358.8" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">support.</text>
+    <text x="24" y="398.6" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o25-s01 | Implement and configure Azure Functions authentication controls</text>
+    <text x="24" y="419.6" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o25-s02 | Implement and configure Azure Functions network access controls</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-function-logic-apps/2-configure-authentication-authorization-function-apps/">
+      <text x="24" y="452.6" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: function authentication</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-function-logic-apps/3-secure-network-access-function-apps/">
+      <text x="24" y="472.20000000000005" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: network directions</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o25">
+      <text x="24" y="501.80000000000007" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="520.0000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

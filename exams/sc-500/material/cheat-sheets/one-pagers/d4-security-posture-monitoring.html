@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SC-500 | D4 Security Posture and Monitoring</title>
+  <link rel="stylesheet" href="onepager.css">
+</head>
+<body class="theme-d4">
+<article class="sheet">
+  <header>
+    <h1>SC-500 | D4 - Security Posture and Monitoring | 20-25%</h1>
+    <p>Root question: do we need to assess, detect, collect, investigate, or act?</p>
+  </header>
+  <main>
+    <div class="column">
+      <section>
+        <h2>1. Assessment is not runtime defense [2]</h2>
+        <p><b>Cloud Security Posture Management (CSPM)</b> checks and improves posture. Assess security risks and framework compliance.</p>
+        <p><b>Cloud workload protection</b> defends particular workload types. Enable/configure the appropriate Defender for Cloud plans.</p>
+        <p class="trap">Treating a compliance dashboard as proof all workloads are protected.</p>
+      </section>
+      <section>
+        <h2>2. Connect beyond Azure [1]</h2>
+        <p>Connect hybrid environments, Amazon Web Services (AWS), and Google Cloud Platform (GCP) to Defender for Cloud.</p>
+        <p>Validate connector permission, discovered assets, and protection coverage.</p>
+        <p class="root">A connection record is not proof every resource has the needed plan.</p>
+      </section>
+      <section>
+        <h2>3. Find vulnerabilities and exposure [1]</h2>
+        <p>For virtual machine (VM) scanning, agent-based requires Servers P1/P2; agentless requires P2 or Defender CSPM. Check support, enablement, and exclusions. [6]</p>
+        <p>Use Microsoft Defender External Attack Surface Management (EASM) to discover unprotected assets and vulnerabilities externally.</p>
+        <p class="trap">Equating an internal inventory with external attack-surface discovery.</p>
+      </section>
+    </div>
+    <div class="column">
+      <section>
+        <h2>4. Build the Sentinel foundation [1]</h2>
+        <p>Create/connect workspaces and assign roles. Install and use content hub solutions.</p>
+        <p>Configure Microsoft data connectors for Azure resources. Check actual event arrival, not just installed content.</p>
+        <p class="root">Workspace + authorization + content + connected source are separate prerequisites.</p>
+      </section>
+      <section>
+        <h2>5. Collect the requested event format [1, 5]</h2>
+        <p>Implement syslog and Common Event Format (CEF) collection.</p>
+        <p>CEF via Azure Monitor Agent (AMA): source -> Linux syslog daemon -> agent/rule -> workspace. Configure Transport Layer Security (TLS) separately on the incoming hop.</p>
+        <p>Collect Windows Security events with data collection rules, including Windows Event Forwarding (WEF) where required.</p>
+        <p>Logs Ingestion API: use the data collection rule (DCR) ingestion endpoint. A data collection endpoint (DCE) is required for Private Link or if the DCR lacks an endpoint. [7]</p>
+      </section>
+      <section>
+        <h2>6. Keep and locate the evidence [1]</h2>
+        <p>Verify table schema and event arrival. Basic tables have a fixed 30-day query period, not eight days. Query window, total retention, and other table plans differ. [8]</p>
+        <p>Query Microsoft Purview Audit in Defender XDR, as required by the current outline.</p>
+        <p class="trap">Silently replacing the requested investigation surface with another tool.</p>
+      </section>
+    </div>
+    <div class="column">
+      <section>
+        <h2>7. Coordinate versus execute [3, 4]</h2>
+        <p><b>Automation rule:</b> trigger + conditions + incident action or playbook invocation.</p>
+        <p><b>Sentinel connector playbook:</b> Azure Logic Apps workflow. Defender generated playbooks are code-based, not Logic Apps; confirm the family.</p>
+        <p>Verify permission for Sentinel to invoke the playbook and permission for the workflow to modify the target.</p>
+        <p class="trap">Assuming a successful trigger proves the response action succeeded.</p>
+      </section>
+      <section>
+        <h2>8. Configure Security Copilot [1]</h2>
+        <p>Configure workspaces, roles/permissions, plugins, Microsoft agents, and Security Store agents.</p>
+        <p>Distinguish workspace use, access to plugin data sources, and the actions an agent may perform.</p>
+        <p>Private custom-plugin use and organization-wide publication have separate governance settings. [5]</p>
+        <p class="root">An assistant cannot repair absent data collection merely by being enabled.</p>
+      </section>
+      <section>
+        <h2>9. Prove the whole chain</h2>
+        <ol>
+          <li>Generate or locate a relevant event.</li>
+          <li>Verify ingestion and retention.</li>
+          <li>Verify investigation visibility.</li>
+          <li>Verify automation conditions.</li>
+          <li>Verify the workflow's target action.</li>
+        </ol>
+        <p>Each step needs its own evidence.</p>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Original review notes | Checked 2026-12-07 | Scope: <a href="../../../blueprint.json">SC-500 blueprint</a> | Portal layouts and feature availability change.</p>
+    <p>Sources: [1] <a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500">SC-500 outline</a>;
+      [2] <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction">Defender for Cloud</a>;
+      [3] <a href="https://learn.microsoft.com/en-us/azure/sentinel/automate-incident-handling-with-automation-rules">Automation rules</a>;
+      [4] <a href="https://learn.microsoft.com/en-us/azure/sentinel/automation/run-playbooks">Run playbooks</a>.
+      [5] <a href="../../course/README.md">Course CEF and plugin-governance diagrams</a>.
+      [6] <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/deploy-vulnerability-assessment-defender-vulnerability-management">VM scanning</a>;
+      [7] <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/logs/logs-ingestion-api-overview">Ingestion endpoints</a>;
+      [8] <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/logs/data-retention-configure">Retention</a>.
+      <a href="../../course/objective-atlas/d4-atlas.html">D4 diagrams</a> | <a href="../EXAM-DAY-CHEAT-SHEET.html">Full cheat sheet</a>.</p>
+  </footer>
+</article>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o15" viewBox="0 0 900 558">
+  <title id="title">d1-o15 | Assess regulatory compliance</title>
+  <desc id="description">Which concrete evidence supports or contradicts this control? An assigned regulatory standard maps requirements to controls. Controls expose automated assessments and manual evidence responsibilities. Failed assessments identify affected resources, enabling remediation followed by reassessment. Unavailable/manual is not an automated pass. A green dashboard is not legal certification; preserve manual evidence and shared-responsibility boundaries. Assessment results lag configuration changes.</desc>
+  <metadata>{"objective_id": "d1-o15", "subskill_ids": ["d1-o15-s01"], "source": "../../objective-atlas/d1-atlas.html#d1-o15"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o15 | Assess regulatory compliance</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which concrete evidence supports or contradicts this</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">control?</text>
+    <g role="img" aria-label="An assigned regulatory standard maps requirements to controls. Controls expose automated assessments and manual evidence responsibilities. Failed assessments identify affected resources, enabling remediation followed by reassessment.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Standard →</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">control</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Select applicable</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">framework and scope;</text>
+      <text x="150.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">open the control</text>
+      <text x="150.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">requirement</text>
+      <text x="300.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Inspect evidence</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Your Actions:</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">automated/manual;</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Microsoft Actions:</text>
+      <text x="450.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">platform</text>
+      <text x="450.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">responsibility</text>
+      <text x="600.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Close real gap</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Recommendation →</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">affected resource →</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">fix → reassess</text>
+    </g>
+    <rect x="20" y="316.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="335.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Unavailable/manual is not an automated pass. A green dashboard is not</text>
+    <text x="24" y="359.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">legal certification; preserve manual evidence and shared-responsibility</text>
+    <text x="24" y="383.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">boundaries. Assessment results lag configuration changes.</text>
+    <text x="24" y="422.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o15-s01 | Evaluate regulatory compliance in Microsoft Defender for Cloud</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/evaluate-regulatory-compliance/3-navigate-compliance-dashboard-investigate-gaps/">
+      <text x="24" y="455.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: investigation flow</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/regulatory-compliance-dashboard">
+      <text x="24" y="475.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: assessments and evidence</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o15">
+      <text x="24" y="505.00000000000006" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="523.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

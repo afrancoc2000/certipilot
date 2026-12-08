@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o24" viewBox="0 0 900 551">
+  <title id="title">d3-o24 | Secure managed container execution</title>
+  <desc id="description">Is the boundary a container group or an application environment? Container Instances use a private subnet-deployed container group, a limited managed identity, and a nonroot read-only process. Container Apps separately combine environment reachability with per-app ingress visibility and application authentication. Container Apps internal ingress means same-environment direct access, not all virtual-network clients. Environment-level routes can expose targets; inspect both layers. Do not equate external ingress with public internet.</desc>
+  <metadata>{"objective_id": "d3-o24", "subskill_ids": ["d3-o24-s01", "d3-o24-s02"], "source": "../../objective-atlas/d3-atlas.html#d3-o24"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o24 | Secure managed container execution</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Is the boundary a container group or an application</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">environment?</text>
+    <g role="img" aria-label="Container Instances use a private subnet-deployed container group, a limited managed identity, and a nonroot read-only process. Container Apps separately combine environment reachability with per-app ingress visibility and application authentication.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Instances: group</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Private subnet +</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">managed identity +</text>
+      <text x="150.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">nonroot</text>
+      <text x="300.0" y="205.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">/</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Apps:</text>
+      <text x="450.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">environment</text>
+      <text x="450.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Outer network</text>
+      <text x="450.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">boundary</text>
+      <text x="600.0" y="205.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Apps: ingress</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">App visibility +</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">authentication +</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">identity</text>
+    </g>
+    <rect x="20" y="268.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="287.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Container Apps internal ingress means same-environment direct access, not</text>
+    <text x="24" y="311.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">all virtual-network clients. Environment-level routes can expose targets;</text>
+    <text x="24" y="335.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">inspect both layers. Do not equate external ingress with public internet.</text>
+    <text x="24" y="374.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o24-s01 | Implement and configure Azure Container Instances security controls</text>
+    <text x="24" y="395.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o24-s02 | Implement and configure Azure Container Apps security controls</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-containers/3-implement-security-controls-azure-container-instances/">
+      <text x="24" y="428.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: Instances</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-containers/4-implement-security-controls-azure-container-apps/">
+      <text x="24" y="448.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: Apps</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/container-apps/ingress-overview">
+      <text x="24" y="468.00000000000006" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: ingress corrections</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o24">
+      <text x="24" y="497.6000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="515.8000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

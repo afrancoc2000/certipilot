@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o01" viewBox="0 0 900 558">
+  <title id="title">d1-o01 | Control privileged identity activation</title>
+  <desc id="description">What turns an entitlement into usable privilege, and when does it end? An eligible assignment grants no active role. Activation must satisfy configured role settings before a time-limited active assignment grants privileges; expiry returns it to eligibility. Role settings create no assignments. Agent eligibility for Azure resource roles is preview: verify provider, identity, licensing and activation support; never impose human MFA on service principals.</desc>
+  <metadata>{"objective_id": "d1-o01", "subskill_ids": ["d1-o01-s01"], "source": "../../objective-atlas/d1-atlas.html#d1-o01"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o01 | Control privileged identity activation</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">What turns an entitlement into usable privilege, and when</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">does it end?</text>
+    <g role="img" aria-label="An eligible assignment grants no active role. Activation must satisfy configured role settings before a time-limited active assignment grants privileges; expiry returns it to eligibility.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Eligible</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">assignment</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Entitlement to</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">request a specific</text>
+      <text x="150.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">role; not active</text>
+      <text x="150.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">permission</text>
+      <text x="300.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Activation gate</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Configured approval,</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">justification and</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">human authentication</text>
+      <text x="450.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">checks</text>
+      <text x="600.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Active until</text>
+      <text x="750.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">expiry</text>
+      <text x="750.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Role permissions</text>
+      <text x="750.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">become usable for</text>
+      <text x="750.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">the approved</text>
+      <text x="750.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">interval</text>
+    </g>
+    <rect x="20" y="316.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="335.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Role settings create no assignments. Agent eligibility for Azure resource</text>
+    <text x="24" y="359.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">roles is preview: verify provider, identity, licensing and activation</text>
+    <text x="24" y="383.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">support; never impose human MFA on service principals.</text>
+    <text x="24" y="422.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o01-s01 | Implement and configure Privileged Identity Management (PIM)</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-configure-privileged-identity-management/4-implement-just-in-time-entra-roles/">
+      <text x="24" y="455.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: role settings vs. assignments</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure">
+      <text x="24" y="475.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: PIM and agent preview</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o01">
+      <text x="24" y="505.00000000000006" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="523.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

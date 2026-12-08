@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d2-o05" viewBox="0 0 900 771">
+  <title id="title">d2-o05 | Harden the Azure SQL platform</title>
+  <desc id="description">Which layer authorizes access, and which changes data representation? A TLS-encrypted SQL client connection must pass the platform-specific network boundary, then authenticate and map to a SQL user whose permissions authorize the requested operation. Always Encrypted protects selected columns at the client. Row-level security restricts rows; dynamic masking redacts result values unless permissions permit unmasking. Transparent data encryption protects files, logs, and backups at rest. TDE does not deny authorized queries. Masking changes results, not stored values; privileged readers can bypass masks. SQL Database and Managed Instance have different setup paths.</desc>
+  <metadata>{"objective_id": "d2-o05", "subskill_ids": ["d2-o05-s01"], "source": "../../objective-atlas/d2-atlas.html#d2-o05"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d2-o05 | Harden the Azure SQL platform</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which layer authorizes access, and which changes data</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">representation?</text>
+    <g role="img" aria-label="A TLS-encrypted SQL client connection must pass the platform-specific network boundary, then authenticate and map to a SQL user whose permissions authorize the requested operation.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Client</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">connection</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">TLS + managed</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">identity token; no</text>
+      <text x="150.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">app password</text>
+      <text x="300.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Network boundary</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Database</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">firewall/endpoint ≠</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">instance network</text>
+      <text x="450.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">controls</text>
+      <text x="600.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Database</text>
+      <text x="750.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">authority</text>
+      <text x="750.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Entra admin/user</text>
+      <text x="750.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">mapping +</text>
+      <text x="750.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">least-privilege SQL</text>
+      <text x="750.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">role</text>
+    </g>
+    <g role="img" aria-label="Always Encrypted protects selected columns at the client. Row-level security restricts rows; dynamic masking redacts result values unless permissions permit unmasking. Transparent data encryption protects files, logs, and backups at rest.">
+      <rect x="24.0" y="327.4" width="252.0" height="175" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="354.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Client driver</text>
+      <text x="150.0" y="382.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Always Encrypted</text>
+      <text x="150.0" y="406.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">protects selected</text>
+      <text x="150.0" y="430.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">columns</text>
+      <text x="300.0" y="422.9" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="327.4" width="252.0" height="175" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="354.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Query results</text>
+      <text x="450.0" y="382.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Row predicates</text>
+      <text x="450.0" y="406.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">filter rows; masks</text>
+      <text x="450.0" y="430.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">redact values unless</text>
+      <text x="450.0" y="454.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">UNMASK permits</text>
+      <text x="450.0" y="478.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">access</text>
+      <text x="600.0" y="422.9" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="327.4" width="252.0" height="175" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="354.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Data at rest</text>
+      <text x="750.0" y="382.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Transparent data</text>
+      <text x="750.0" y="406.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">encryption (TDE):</text>
+      <text x="750.0" y="430.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">files, logs, backups</text>
+    </g>
+    <rect x="20" y="509.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="528.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">TDE does not deny authorized queries. Masking changes results, not stored</text>
+    <text x="24" y="552.1999999999999" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">values; privileged readers can bypass masks. SQL Database and Managed</text>
+    <text x="24" y="575.9999999999999" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Instance have different setup paths.</text>
+    <text x="24" y="615.7999999999998" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o05-s01 | Implement Azure SQL platform-level security configuration</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/configure-azure-sql-platform-security/4-encrypt-protect-data/">
+      <text x="24" y="648.7999999999998" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Encryption layers</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/azure-sql/database/security-overview?view=azuresql">
+      <text x="24" y="668.3999999999999" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Platform boundaries</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/azure-sql/database/dynamic-data-masking-overview?view=azuresql">
+      <text x="24" y="687.9999999999999" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Masking and UNMASK</text>
+    </a>
+    <a href="../../objective-atlas/d2-atlas.html#d2-o05">
+      <text x="24" y="717.5999999999999" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="735.8" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

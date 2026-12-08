@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o05" viewBox="0 0 900 490">
+  <title id="title">d3-o05 | Investigate agent identity exposure paths</title>
+  <desc id="description">If this identity is compromised, what can it read and then do? Agent permissions enable access to connected knowledge sources; configured actions can move or modify that data. Defender XDR correlates these relationships into a potential blast radius. Defender XDR (extended detection and response) relationships show potential reach, not proof of exploitation. Removing a graph edge requires a real permission or connection change.</desc>
+  <metadata>{"objective_id": "d3-o05", "subskill_ids": ["d3-o05-s01"], "source": "../../objective-atlas/d3-atlas.html#d3-o05"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o05 | Investigate agent identity exposure paths</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">If this identity is compromised, what can it read and then</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">do?</text>
+    <g role="img" aria-label="Agent permissions enable access to connected knowledge sources; configured actions can move or modify that data. Defender XDR correlates these relationships into a potential blast radius.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Granted</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">permissions</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Which resources are</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">reachable?</text>
+      <text x="300.0" y="205.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Knowledge</text>
+      <text x="450.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">sources</text>
+      <text x="450.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Which sensitive data</text>
+      <text x="450.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">is exposed?</text>
+      <text x="600.0" y="205.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Agent actions</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Can data be changed</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">or exported?</text>
+    </g>
+    <rect x="20" y="268.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="287.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Defender XDR (extended detection and response) relationships show</text>
+    <text x="24" y="311.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">potential reach, not proof of exploitation. Removing a graph edge requires</text>
+    <text x="24" y="335.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">a real permission or connection change.</text>
+    <text x="24" y="374.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o05-s01 | Analyze Entra Agent ID security risk blast radius with Defender XDR</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/analyze-ai-identity-risks-defender-xdr/3-assess-blast-radius-attack-paths/">
+      <text x="24" y="407.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: blast-radius mechanisms</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o05">
+      <text x="24" y="437.40000000000003" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="455.6" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

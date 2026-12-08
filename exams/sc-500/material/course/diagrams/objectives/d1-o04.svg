@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o04" viewBox="0 0 900 559">
+  <title id="title">d1-o04 | Configure application identities</title>
+  <desc id="description">Are you changing the application's definition or its tenant-local instance? The home tenant application registration defines the application and its protocol settings. A service principal represents the application in each consuming tenant, where local assignments and permissions govern its access. Client ID, application object ID and service principal object ID are not interchangeable. Registering an app does not grant every requested API permission.</desc>
+  <metadata>{"objective_id": "d1-o04", "subskill_ids": ["d1-o04-s01", "d1-o04-s02"], "source": "../../objective-atlas/d1-atlas.html#d1-o04"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o04 | Configure application identities</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Are you changing the application's definition or its</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">tenant-local instance?</text>
+    <g role="img" aria-label="The home tenant application registration defines the application and its protocol settings. A service principal represents the application in each consuming tenant, where local assignments and permissions govern its access.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">App registration</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Home definition:</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">client ID, redirect</text>
+      <text x="150.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">URIs, credentials,</text>
+      <text x="150.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">exposed scopes</text>
+      <text x="300.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Service</text>
+      <text x="450.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">principal</text>
+      <text x="450.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Tenant-local</text>
+      <text x="450.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">instance; managed</text>
+      <text x="450.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">through Enterprise</text>
+      <text x="450.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">applications</text>
+      <text x="600.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Local access</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Assignments, tenant</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">consent and sign-in</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">controls govern this</text>
+      <text x="750.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">instance</text>
+    </g>
+    <rect x="20" y="316.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="335.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Client ID, application object ID and service principal object ID are not</text>
+    <text x="24" y="359.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">interchangeable. Registering an app does not grant every requested API</text>
+    <text x="24" y="383.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">permission.</text>
+    <text x="24" y="422.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o04-s01 | Implement and configure enterprise applications</text>
+    <text x="24" y="443.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o04-s02 | Implement and configure app registrations</text>
+    <a href="https://learn.microsoft.com/en-us/entra/identity-platform/app-objects-and-service-principals">
+      <text x="24" y="476.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Application objects and service principals</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o04">
+      <text x="24" y="506.40000000000003" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="524.6" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

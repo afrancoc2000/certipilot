@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o03" viewBox="0 0 900 693">
+  <title id="title">d1-o03 | Configure strong authentication methods</title>
+  <desc id="description">Can a counterfeit sign-in relay the proof to the real site? Password theft defeats password-only authentication. Adding a one-time password or push adds a possession factor but can still be relayed. Origin-bound FIDO passkeys or Windows Hello use cryptographic proof tied to the legitimate sign-in surface. Enable and securely register methods, then require an appropriate authentication strength for the resource; the sign-in must satisfy that allowed method combination rather than merely omit a password. Authenticator phone sign-in meets passwordless MFA, not phishing-resistant MFA. Push is not origin-bound; managed-device restrictions do not change that protocol. Number matching reduces fatigue, not relay.</desc>
+  <metadata>{"objective_id": "d1-o03", "subskill_ids": ["d1-o03-s01", "d1-o03-s02"], "source": "../../objective-atlas/d1-atlas.html#d1-o03"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o03 | Configure strong authentication methods</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Can a counterfeit sign-in relay the proof to the real site?</text>
+    <g role="img" aria-label="Password theft defeats password-only authentication. Adding a one-time password or push adds a possession factor but can still be relayed. Origin-bound FIDO passkeys or Windows Hello use cryptographic proof tied to the legitimate sign-in surface.">
+      <rect x="24.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Password only</text>
+      <text x="150.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Stolen secret is</text>
+      <text x="150.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">reusable</text>
+      <text x="300.0" y="190.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Password +</text>
+      <text x="450.0" y="158.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">factor</text>
+      <text x="450.0" y="186.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">One-time password or</text>
+      <text x="450.0" y="210.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">push: still</text>
+      <text x="450.0" y="234.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">relayable</text>
+      <text x="600.0" y="190.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Bound key proof</text>
+      <text x="750.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">FIDO/passkeys or</text>
+      <text x="750.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Windows Hello:</text>
+      <text x="750.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">phishing-resistant</text>
+    </g>
+    <g role="img" aria-label="Enable and securely register methods, then require an appropriate authentication strength for the resource; the sign-in must satisfy that allowed method combination rather than merely omit a password.">
+      <rect x="24.0" y="276.79999999999995" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="303.79999999999995" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Enable + enroll</text>
+      <text x="150.0" y="331.79999999999995" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Methods policy;</text>
+      <text x="150.0" y="355.79999999999995" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">secure bootstrap</text>
+      <text x="300.0" y="348.29999999999995" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="276.79999999999995" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="303.79999999999995" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Require strength</text>
+      <text x="450.0" y="331.79999999999995" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Access policy</text>
+      <text x="450.0" y="355.79999999999995" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">filters allowed</text>
+      <text x="450.0" y="379.79999999999995" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">proof</text>
+      <text x="600.0" y="348.29999999999995" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="276.79999999999995" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="303.79999999999995" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Verify proof</text>
+      <text x="750.0" y="331.79999999999995" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Unlock key locally;</text>
+      <text x="750.0" y="355.79999999999995" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">sign challenge</text>
+    </g>
+    <rect x="20" y="410.79999999999995" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="429.79999999999995" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Authenticator phone sign-in meets passwordless MFA, not phishing-resistant</text>
+    <text x="24" y="453.59999999999997" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">MFA. Push is not origin-bound; managed-device restrictions do not change</text>
+    <text x="24" y="477.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">that protocol. Number matching reduces fatigue, not relay.</text>
+    <text x="24" y="517.2" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o03-s01 | Implement and configure multifactor authentication (MFA)</text>
+    <text x="24" y="538.2" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o03-s02 | Implement and configure passwordless authentication</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/2-explore-authentication-methods/">
+      <text x="24" y="571.2" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: spectrum</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/3-configure-mfa/">
+      <text x="24" y="590.8000000000001" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Enrollment</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths">
+      <text x="24" y="610.4000000000001" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product strengths override course wording</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o03">
+      <text x="24" y="640.0000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="658.2000000000002" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

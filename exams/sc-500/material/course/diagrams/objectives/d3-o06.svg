@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o06" viewBox="0 0 900 458">
+  <title id="title">d3-o06 | Manage agent identity permissions</title>
+  <desc id="description">Which independent gate grants the agent its effective reach? Product creation controls govern new agents, identity controls govern token acquisition, and resource permissions govern allowed operations. Review all three during ownership changes and decommissioning. Blocking authentication does not stop identity creation or revoke every existing token immediately. Review grants, owners, credentials, and audit events separately.</desc>
+  <metadata>{"objective_id": "d3-o06", "subskill_ids": ["d3-o06-s01"], "source": "../../objective-atlas/d3-atlas.html#d3-o06"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o06 | Manage agent identity permissions</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which independent gate grants the agent its effective reach?</text>
+    <g role="img" aria-label="Product creation controls govern new agents, identity controls govern token acquisition, and resource permissions govern allowed operations. Review all three during ownership changes and decommissioning.">
+      <rect x="24.0" y="106.79999999999998" width="252.0" height="103" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Create?</text>
+      <text x="150.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Product permissions</text>
+      <text x="150.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">limit sprawl</text>
+      <text x="300.0" y="166.29999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="106.79999999999998" width="252.0" height="103" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Authenticate?</text>
+      <text x="450.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Disable identity or</text>
+      <text x="450.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">block tokens</text>
+      <text x="600.0" y="166.29999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="106.79999999999998" width="252.0" height="103" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Operate?</text>
+      <text x="750.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Least-privilege</text>
+      <text x="750.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">resource grants</text>
+    </g>
+    <rect x="20" y="216.79999999999998" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="235.79999999999998" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Blocking authentication does not stop identity creation or revoke every</text>
+    <text x="24" y="259.59999999999997" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">existing token immediately. Review grants, owners, credentials, and audit</text>
+    <text x="24" y="283.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">events separately.</text>
+    <text x="24" y="323.2" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o06-s01 | Manage Microsoft Entra Agent ID access</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/secure-access-entra-agent-identity/4-control-agent-access-lifecycle/">
+      <text x="24" y="356.2" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: access lifecycle</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id">
+      <text x="24" y="375.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: enforcement boundary</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o06">
+      <text x="24" y="405.40000000000003" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="423.6" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

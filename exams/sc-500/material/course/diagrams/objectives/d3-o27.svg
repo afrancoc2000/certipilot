@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o27" viewBox="0 0 900 490">
+  <title id="title">d3-o27 | Protect hosted web applications</title>
+  <desc id="description">Which principal is entering the app, and which principal leaves it? App Service enforces HTTPS, minimum TLS, and the intended inbound path; platform authentication verifies the inbound user while the app authorizes operations; the app's managed identity authenticates outbound resource calls. Transport Layer Security (TLS) protects the channel, not business permission. A private endpoint is inbound; virtual-network integration is outbound. Restrict direct origins when using a WAF.</desc>
+  <metadata>{"objective_id": "d3-o27", "subskill_ids": ["d3-o27-s01"], "source": "../../objective-atlas/d3-atlas.html#d3-o27"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o27 | Protect hosted web applications</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which principal is entering the app, and which principal</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">leaves it?</text>
+    <g role="img" aria-label="App Service enforces HTTPS, minimum TLS, and the intended inbound path; platform authentication verifies the inbound user while the app authorizes operations; the app's managed identity authenticates outbound resource calls.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Inbound channel</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">HTTPS + minimum TLS</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">+ restricted path</text>
+      <text x="300.0" y="205.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">App Service</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Require</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">authentication;</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">authorize in app</text>
+      <text x="600.0" y="205.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Outbound</text>
+      <text x="750.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">identity</text>
+      <text x="750.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Managed identity +</text>
+      <text x="750.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Key Vault access</text>
+    </g>
+    <rect x="20" y="268.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="287.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Transport Layer Security (TLS) protects the channel, not business</text>
+    <text x="24" y="311.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">permission. A private endpoint is inbound; virtual-network integration is</text>
+    <text x="24" y="335.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">outbound. Restrict direct origins when using a WAF.</text>
+    <text x="24" y="374.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o27-s01 | Implement and configure Azure App Service security controls</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-web-application-firewall/2-implement-security-controls-azure-app-service/">
+      <text x="24" y="407.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: App Service security layers</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o27">
+      <text x="24" y="437.40000000000003" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="455.6" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

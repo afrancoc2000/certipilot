@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d2-o03" viewBox="0 0 900 606">
+  <title id="title">d2-o03 | Configure storage threat detection</title>
+  <desc id="description">Who turns an allowed but dangerous upload or access into a response? Defender for Storage covers enabled accounts, analyzes access telemetry and configured malware scanning, and produces alerts and scan results that responders or application gates must act on. An upload is not held automatically until clean. Gate downstream processing on results; scan caps, exclusions, or errors can leave content unscanned.</desc>
+  <metadata>{"objective_id": "d2-o03", "subskill_ids": ["d2-o03-s01"], "source": "../../objective-atlas/d2-atlas.html#d2-o03"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d2-o03 | Configure storage threat detection</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Who turns an allowed but dangerous upload or access into a</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">response?</text>
+    <g role="img" aria-label="Defender for Storage covers enabled accounts, analyzes access telemetry and configured malware scanning, and produces alerts and scan results that responders or application gates must act on.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="224" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Protected</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">accounts</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Enable Defender at</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">subscription/account</text>
+      <text x="150.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">scope; verify</text>
+      <text x="150.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">overrides and</text>
+      <text x="150.0" y="309.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">scanning</text>
+      <text x="150.0" y="333.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">configuration</text>
+      <text x="300.0" y="253.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="224" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Detection</text>
+      <text x="450.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">signals</text>
+      <text x="450.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Access anomalies +</text>
+      <text x="450.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">sensitive-data</text>
+      <text x="450.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">context;</text>
+      <text x="450.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">on-upload/on-demand</text>
+      <text x="450.0" y="309.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">malware inspection</text>
+      <text x="600.0" y="253.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="224" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Response</text>
+      <text x="750.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">boundary</text>
+      <text x="750.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Alerts →</text>
+      <text x="750.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">investigator; scan</text>
+      <text x="750.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">results →</text>
+      <text x="750.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">application gate or</text>
+      <text x="750.0" y="309.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Event Grid</text>
+      <text x="750.0" y="333.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">remediation</text>
+    </g>
+    <rect x="20" y="364.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="383.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">An upload is not held automatically until clean. Gate downstream</text>
+    <text x="24" y="407.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">processing on results; scan caps, exclusions, or errors can leave content</text>
+    <text x="24" y="431.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">unscanned.</text>
+    <text x="24" y="470.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o03-s01 | Implement Defender for Storage threat protection configurations</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-defender-storage/4-configure-malware-scanning-sensitive-data/">
+      <text x="24" y="503.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: scan/result flow</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-introduction">
+      <text x="24" y="523.4" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: coverage and response</text>
+    </a>
+    <a href="../../objective-atlas/d2-atlas.html#d2-o03">
+      <text x="24" y="553.0" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="571.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

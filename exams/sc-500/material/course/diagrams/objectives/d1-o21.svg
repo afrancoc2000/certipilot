@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o21" viewBox="0 0 900 639">
+  <title id="title">d1-o21 | Protect backup operations and data</title>
+  <desc id="description">Can one compromised administrator destroy the recovery path? A backup administrator requests a protected operation. Resource Guard requires additional independently controlled authorization. Even an authorized request remains subject to immutability and soft-delete protections for supported vaulted backup data. No standing Resource Guard write/MUA roles for the vault admin. Locked immutability is irreversible; verify duration and workload/region support. Vault controls do not protect every operational backup. Authorization is not a restore test.</desc>
+  <metadata>{"objective_id": "d1-o21", "subskill_ids": ["d1-o21-s01"], "source": "../../objective-atlas/d1-atlas.html#d1-o21"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o21 | Protect backup operations and data</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Can one compromised administrator destroy the recovery path?</text>
+    <g role="img" aria-label="A backup administrator requests a protected operation. Resource Guard requires additional independently controlled authorization. Even an authorized request remains subject to immutability and soft-delete protections for supported vaulted backup data.">
+      <rect x="24.0" y="106.79999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Vault operation</text>
+      <text x="150.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Backup role permits</text>
+      <text x="150.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">ordinary management;</text>
+      <text x="150.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">protected changes</text>
+      <text x="150.0" y="233.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">need more</text>
+      <text x="300.0" y="214.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="106.79999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Independent</text>
+      <text x="450.0" y="158.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">guard</text>
+      <text x="450.0" y="186.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Resource Guard</text>
+      <text x="450.0" y="210.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">authority grants</text>
+      <text x="450.0" y="234.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">temporary permission</text>
+      <text x="450.0" y="258.79999999999995" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">for critical</text>
+      <text x="450.0" y="282.79999999999995" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">operation</text>
+      <text x="600.0" y="214.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="106.79999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Data safeguards</text>
+      <text x="750.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Immutability blocks</text>
+      <text x="750.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">early loss; soft</text>
+      <text x="750.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">delete preserves a</text>
+      <text x="750.0" y="233.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">recovery window</text>
+    </g>
+    <rect x="20" y="313.79999999999995" width="860" height="109.2" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="332.79999999999995" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">No standing Resource Guard write/MUA roles for the vault admin. Locked</text>
+    <text x="24" y="356.59999999999997" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">immutability is irreversible; verify duration and workload/region support.</text>
+    <text x="24" y="380.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Vault controls do not protect every operational backup. Authorization is</text>
+    <text x="24" y="404.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">not a restore test.</text>
+    <text x="24" y="444.0" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o21-s01 | Configure backup protection controls with Azure Backup security</text>
+    <text x="24" y="465.0" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">features</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/protect-backup-data-azure-backup-security/2-enable-soft-delete-immutable-vaults/">
+      <text x="24" y="498.0" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: deletion layers</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/training/modules/protect-backup-data-azure-backup-security/3-configure-multi-user-authorization-rbac/">
+      <text x="24" y="517.6" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: authority split</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/backup/multi-user-authorization-concept">
+      <text x="24" y="537.2" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Resource Guard permissions</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/backup/backup-azure-immutable-vault-concept">
+      <text x="24" y="556.8000000000001" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: duration and support</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o21">
+      <text x="24" y="586.4000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="604.6000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

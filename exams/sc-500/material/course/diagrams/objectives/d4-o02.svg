@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d4-o02" viewBox="0 0 900 464">
+  <title id="title">d4-o02 · Assess framework compliance</title>
+  <desc id="description">Which resource evidence supports each assigned control? A standard assigned to scope defines controls; resource assessments supply evidence for control gaps and remediation. A compliance dashboard assesses supported controls; it is not runtime detection or independent certification of every obligation.</desc>
+  <metadata>{"objective_id": "d4-o02", "subskill_ids": ["d4-o02-s01"], "source": "../../objective-atlas/d4-atlas.html#d4-o02"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d4-o02 · Assess framework compliance</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which resource evidence supports each assigned control?</text>
+    <g role="img" aria-label="A standard assigned to scope defines controls; resource assessments supply evidence for control gaps and remediation.">
+      <rect x="24.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Assigned</text>
+      <text x="150.0" y="158.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">standard</text>
+      <text x="150.0" y="186.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Scope determines</text>
+      <text x="150.0" y="210.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">resources evaluated</text>
+      <text x="300.0" y="190.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Control</text>
+      <text x="450.0" y="158.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">assessments</text>
+      <text x="450.0" y="186.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Resource</text>
+      <text x="450.0" y="210.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">configuration</text>
+      <text x="450.0" y="234.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">supplies evidence</text>
+      <text x="600.0" y="190.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Gap →</text>
+      <text x="750.0" y="158.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">remediation</text>
+      <text x="750.0" y="186.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Correct the</text>
+      <text x="750.0" y="210.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">underlying failing</text>
+      <text x="750.0" y="234.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">configuration</text>
+    </g>
+    <rect x="20" y="265.79999999999995" width="860" height="61.6" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="284.79999999999995" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">A compliance dashboard assesses supported controls; it is not runtime</text>
+    <text x="24" y="308.59999999999997" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">detection or independent certification of every obligation.</text>
+    <text x="24" y="348.4" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d4-o02-s01 | Evaluate compliance against security frameworks with Defender for Cloud</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/evaluate-regulatory-compliance/2-understand-compliance-standards-controls/">
+      <text x="24" y="381.4" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: standards and controls</text>
+    </a>
+    <a href="../../objective-atlas/d4-atlas.html#d4-o02">
+      <text x="24" y="411.0" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="429.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d2-o06" viewBox="0 0 900 690">
+  <title id="title">d2-o06 | Collect SQL database audit records</title>
+  <desc id="description">Which engine selects audit events, and where must they arrive? Azure SQL Database server or database auditing policies select events and route them to Blob Storage for archives, Log Analytics for queries, or Event Hubs for streaming, with valid destination permissions and connectivity. Managed Instance needs an enabled server audit and audit specification. TO URL with a credential sends to Blob Storage; TO EXTERNAL_MONITOR plus SQLSecurityAuditEvents diagnostic settings sends to Log Analytics or Event Hubs. Use compatible locked retention with protected appends; auditing is not compliance.</desc>
+  <metadata>{"objective_id": "d2-o06", "subskill_ids": ["d2-o06-s01", "d2-o06-s02"], "source": "../../objective-atlas/d2-atlas.html#d2-o06"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d2-o06 | Collect SQL database audit records</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which engine selects audit events, and where must they</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">arrive?</text>
+    <g role="img" aria-label="Azure SQL Database server or database auditing policies select events and route them to Blob Storage for archives, Log Analytics for queries, or Event Hubs for streaming, with valid destination permissions and connectivity.">
+      <rect x="24.0" y="133.39999999999998" width="402.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="225.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">SQL Database policy</text>
+      <text x="225.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Select events; check target access</text>
+      <text x="225.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">and network</text>
+      <text x="450.0" y="204.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="474.0" y="133.39999999999998" width="402.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="675.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Audit destinations</text>
+      <text x="675.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Blob archive; workspace queries;</text>
+      <text x="675.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Event Hubs stream. Verify</text>
+      <text x="675.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">delivery.</text>
+    </g>
+    <g role="img" aria-label="Managed Instance needs an enabled server audit and audit specification. TO URL with a credential sends to Blob Storage; TO EXTERNAL_MONITOR plus SQLSecurityAuditEvents diagnostic settings sends to Log Analytics or Event Hubs.">
+      <rect x="24.0" y="278.4" width="402.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="225.0" y="305.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Managed Instance engine</text>
+      <text x="225.0" y="333.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Enable server audit AND its</text>
+      <text x="225.0" y="357.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">server/database event</text>
+      <text x="225.0" y="381.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">specification</text>
+      <text x="450.0" y="349.9" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="474.0" y="278.4" width="402.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="675.0" y="305.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Choose target branch</text>
+      <text x="675.0" y="333.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">TO URL + credential → Blob; TO</text>
+      <text x="675.0" y="357.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">EXTERNAL_MONITOR + diagnostics →</text>
+      <text x="675.0" y="381.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">workspace/Event Hubs</text>
+    </g>
+    <rect x="20" y="412.4" width="860" height="61.6" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="431.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Use compatible locked retention with protected appends; auditing is not</text>
+    <text x="24" y="455.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">compliance.</text>
+    <text x="24" y="495.0" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o06-s01 | Configure auditing for Azure SQL Database</text>
+    <text x="24" y="516.0" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o06-s02 | Configure auditing for Azure SQL Managed Instance</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/configure-azure-sql-auditing/3-configure-audit-destinations/">
+      <text x="24" y="549.0" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: Database sinks</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/training/modules/configure-azure-sql-auditing/4-configure-auditing-sql-managed-instance/">
+      <text x="24" y="568.6" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: instance audits</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql">
+      <text x="24" y="588.2" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Database product limits</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/auditing-configure?view=azuresql">
+      <text x="24" y="607.8000000000001" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Instance product procedure</text>
+    </a>
+    <a href="../../objective-atlas/d2-atlas.html#d2-o06">
+      <text x="24" y="637.4000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="655.6000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

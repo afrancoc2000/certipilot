@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o10" viewBox="0 0 900 581">
+  <title id="title">d1-o10 | Restrict vault network traffic</title>
+  <desc id="description">Can the caller reach the data endpoint before permission is considered? A caller resolves and routes to the vault data endpoint. A public endpoint firewall admits configured addresses or service-endpoint subnets, or a private endpoint supplies a private path. An admitted caller still needs authentication and object authorization. Firewall rules protect the data plane, not management operations. Private endpoints do not themselves disable public access. Trusted-service bypass is a limited list, not all Azure, and can survive public-access disablement.</desc>
+  <metadata>{"objective_id": "d1-o10", "subskill_ids": ["d1-o10-s01"], "source": "../../objective-atlas/d1-atlas.html#d1-o10"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o10 | Restrict vault network traffic</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Can the caller reach the data endpoint before permission is</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">considered?</text>
+    <g role="img" aria-label="A caller resolves and routes to the vault data endpoint. A public endpoint firewall admits configured addresses or service-endpoint subnets, or a private endpoint supplies a private path. An admitted caller still needs authentication and object authorization.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="175" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Resolve + route</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Public service</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">endpoint or approved</text>
+      <text x="150.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">private endpoint</text>
+      <text x="150.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">with correct DNS</text>
+      <text x="300.0" y="228.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="175" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Network gate</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Public firewall:</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">allowed IP/subnet;</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">private path:</text>
+      <text x="450.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">endpoint</text>
+      <text x="450.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">connectivity</text>
+      <text x="600.0" y="228.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="175" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Identity gate</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Allowed network</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">traffic still needs</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">token and object</text>
+      <text x="750.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">permissions</text>
+    </g>
+    <rect x="20" y="315.4" width="860" height="109.2" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="334.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Firewall rules protect the data plane, not management operations. Private</text>
+    <text x="24" y="358.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">endpoints do not themselves disable public access. Trusted-service bypass</text>
+    <text x="24" y="382.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">is a limited list, not all Azure, and can survive public-access</text>
+    <text x="24" y="405.8" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">disablement.</text>
+    <text x="24" y="445.6" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o10-s01 | Configure the Key Vault firewall</text>
+    <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/network-security">
+      <text x="24" y="478.6" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Firewall and trusted-service behavior</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/secure-key-vault">
+      <text x="24" y="498.20000000000005" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Private connectivity and exposure</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o10">
+      <text x="24" y="527.8000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="546.0000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

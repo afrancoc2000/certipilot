@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o18" viewBox="0 0 900 558">
+  <title id="title">d1-o18 | Assign predefined Azure roles</title>
+  <desc id="description">Which exact operation must this principal perform, and where? A required resource-provider action determines the appropriate built-in role. Assign that role to the correct principal at the narrowest sufficient scope. Effective permissions include inherited and group assignments and are evaluated against the requested operation. Widening scope cannot add an action absent from the role. Adding Reader never cancels inherited Contributor. Resource management roles do not automatically grant data access.</desc>
+  <metadata>{"objective_id": "d1-o18", "subskill_ids": ["d1-o18-s01"], "source": "../../objective-atlas/d1-atlas.html#d1-o18"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o18 | Assign predefined Azure roles</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which exact operation must this principal perform, and</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">where?</text>
+    <g role="img" aria-label="A required resource-provider action determines the appropriate built-in role. Assign that role to the correct principal at the narrowest sufficient scope. Effective permissions include inherited and group assignments and are evaluated against the requested operation.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Required</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">operation</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Identify resource</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">provider and</text>
+      <text x="150.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">control/data action,</text>
+      <text x="150.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">not just role name</text>
+      <text x="300.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Scoped</text>
+      <text x="450.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">assignment</text>
+      <text x="450.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Principal + matching</text>
+      <text x="450.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">built-in definition</text>
+      <text x="450.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">+ narrowest</text>
+      <text x="450.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">sufficient scope</text>
+      <text x="600.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Effective access</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Include parent/group</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">grants; verify</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">intended allowed and</text>
+      <text x="750.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">blocked operations</text>
+    </g>
+    <rect x="20" y="316.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="335.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Widening scope cannot add an action absent from the role. Adding Reader</text>
+    <text x="24" y="359.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">never cancels inherited Contributor. Resource management roles do not</text>
+    <text x="24" y="383.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">automatically grant data access.</text>
+    <text x="24" y="422.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o18-s01 | Manage Azure built-in role assignments</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/manage-right-size-rbac-role-assignments/2-assign-manage-azure-built-in-roles/">
+      <text x="24" y="455.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: roles and scope</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/role-based-access-control/overview">
+      <text x="24" y="475.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: cumulative evaluation</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o18">
+      <text x="24" y="505.00000000000006" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="523.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d4-o08" viewBox="0 0 900 502">
+  <title id="title">d4-o08 · Authorize Sentinel operators</title>
+  <desc id="description">Which operation must this identity be allowed to perform? For Sentinel SIEM Azure roles, Reader permits viewing evidence; Responder adds incident management; Contributor adds content changes. These cumulative grants do not replace separate playbook permissions. SIEM Azure role inheritance is not a target-action grant. Playbook invocation, workflow identity permissions, and data lake role requirements are separate boundaries.</desc>
+  <metadata>{"objective_id": "d4-o08", "subskill_ids": ["d4-o08-s01"], "source": "../../objective-atlas/d4-atlas.html#d4-o08"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d4-o08 · Authorize Sentinel operators</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which operation must this identity be allowed to perform?</text>
+    <g role="img" aria-label="For Sentinel SIEM Azure roles, Reader permits viewing evidence; Responder adds incident management; Contributor adds content changes. These cumulative grants do not replace separate playbook permissions.">
+      <rect x="24.0" y="106.79999999999998" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Sentinel Reader</text>
+      <text x="150.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">View evidence at</text>
+      <text x="150.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">assigned scope</text>
+      <text x="300.0" y="178.29999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="106.79999999999998" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Responder adds</text>
+      <text x="450.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Manage incidents,</text>
+      <text x="450.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">not content</text>
+      <text x="450.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">authoring</text>
+      <text x="600.0" y="178.29999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="106.79999999999998" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Contributor adds</text>
+      <text x="750.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Create/edit</text>
+      <text x="750.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">resources and manage</text>
+      <text x="750.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">solutions</text>
+    </g>
+    <rect x="20" y="240.79999999999995" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="259.79999999999995" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">SIEM Azure role inheritance is not a target-action grant. Playbook</text>
+    <text x="24" y="283.59999999999997" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">invocation, workflow identity permissions, and data lake role requirements</text>
+    <text x="24" y="307.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">are separate boundaries.</text>
+    <text x="24" y="347.2" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d4-o08-s01 | Assign Microsoft Sentinel roles</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/create-manage-azure-sentinel-workspaces/5-understand-azure-sentinel-permissions-roles/">
+      <text x="24" y="380.2" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: roles</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/sentinel/roles">
+      <text x="24" y="399.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: role boundaries</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/sentinel/automation/run-playbooks">
+      <text x="24" y="419.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Playbook authorization</text>
+    </a>
+    <a href="../../objective-atlas/d4-atlas.html#d4-o08">
+      <text x="24" y="449.00000000000006" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="467.20000000000005" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

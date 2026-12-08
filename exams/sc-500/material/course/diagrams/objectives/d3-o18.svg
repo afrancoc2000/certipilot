@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o18" viewBox="0 0 900 540">
+  <title id="title">d3-o18 | Inspect VMs without an installed scanning agent</title>
+  <desc id="description">Can the cloud scanner inspect a supported disk snapshot? A supported Azure, AWS, or GCP VM supplies disk snapshots to an isolated regional scanner; the scanner extracts inventory and findings, deletes the copy, and reports metadata without a guest scanning agent. Plan 2 supplies agentless scanning; Defender CSPM also offers posture scanning, not Plan 2 malware coverage. No live process telemetry; on-premises Arc is not sufficient.</desc>
+  <metadata>{"objective_id": "d3-o18", "subskill_ids": ["d3-o18-s01"], "source": "../../objective-atlas/d3-atlas.html#d3-o18"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o18 | Inspect VMs without an installed scanning</text>
+    <text x="24" y="62.199999999999996" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">agent</text>
+    <text x="24" y="100.39999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Can the cloud scanner inspect a supported disk snapshot?</text>
+    <g role="img" aria-label="A supported Azure, AWS, or GCP VM supplies disk snapshots to an isolated regional scanner; the scanner extracts inventory and findings, deletes the copy, and reports metadata without a guest scanning agent.">
+      <rect x="24.0" y="139.0" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="166.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Eligible cloud</text>
+      <text x="150.0" y="191.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">VM</text>
+      <text x="150.0" y="219.0" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Snapshot permissions</text>
+      <text x="150.0" y="243.0" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">+ supported disks</text>
+      <text x="300.0" y="223.0" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="139.0" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="166.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Isolated scan</text>
+      <text x="450.0" y="194.0" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Inspect copied disk</text>
+      <text x="450.0" y="218.0" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">out of band</text>
+      <text x="600.0" y="223.0" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="139.0" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="166.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Findings, not</text>
+      <text x="750.0" y="191.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">copies</text>
+      <text x="750.0" y="219.0" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Delete snapshot;</text>
+      <text x="750.0" y="243.0" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">retain security</text>
+      <text x="750.0" y="267.0" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">metadata</text>
+    </g>
+    <rect x="20" y="298.0" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="317.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Plan 2 supplies agentless scanning; Defender CSPM also offers posture</text>
+    <text x="24" y="340.8" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">scanning, not Plan 2 malware coverage. No live process telemetry;</text>
+    <text x="24" y="364.6" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">on-premises Arc is not sufficient.</text>
+    <text x="24" y="404.40000000000003" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o18-s01 | Implement and manage agentless VM scanning in Defender for Servers</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/4-configure-endpoint-agentless-scan-file-integrity-monitoring/">
+      <text x="24" y="437.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: scan configuration</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-agentless-data-collection">
+      <text x="24" y="457.00000000000006" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: architecture and supported clouds</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o18">
+      <text x="24" y="486.6000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="504.80000000000007" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

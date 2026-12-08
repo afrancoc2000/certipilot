@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o02" viewBox="0 0 900 594">
+  <title id="title">d1-o02 | Enforce conditional sign-in requirements</title>
+  <desc id="description">After identity proof, what must this access request satisfy? A user's initial authentication reaches the identity platform. Conditional Access evaluates applicable user, resource, location and device policies. Access is blocked, requires a stronger proof, or proceeds with token issuance when requirements are satisfied. Strength requirements apply after initial authentication, not instead of it. Choose Require MFA or Require authentication strength—not both in one policy. Workload policies block supported service principals by location/risk; no MFA or managed-identity coverage.</desc>
+  <metadata>{"objective_id": "d1-o02", "subskill_ids": ["d1-o02-s01"], "source": "../../objective-atlas/d1-atlas.html#d1-o02"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o02 | Enforce conditional sign-in requirements</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">After identity proof, what must this access request satisfy?</text>
+    <g role="img" aria-label="A user's initial authentication reaches the identity platform. Conditional Access evaluates applicable user, resource, location and device policies. Access is blocked, requires a stronger proof, or proceeds with token issuance when requirements are satisfied.">
+      <rect x="24.0" y="106.79999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">User → Entra</text>
+      <text x="150.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Initial identity</text>
+      <text x="150.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">proof plus user,</text>
+      <text x="150.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">resource, location</text>
+      <text x="150.0" y="233.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">and device signals</text>
+      <text x="300.0" y="202.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="106.79999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Policy</text>
+      <text x="450.0" y="158.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">evaluation</text>
+      <text x="450.0" y="186.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Applicable policies</text>
+      <text x="450.0" y="210.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">demand grant</text>
+      <text x="450.0" y="234.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">controls or block</text>
+      <text x="450.0" y="258.79999999999995" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">access</text>
+      <text x="600.0" y="202.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="106.79999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Decision → app</text>
+      <text x="750.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Block; challenge</text>
+      <text x="750.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">then reevaluate; or</text>
+      <text x="750.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">issue token when</text>
+      <text x="750.0" y="233.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">satisfied</text>
+    </g>
+    <rect x="20" y="289.79999999999995" width="860" height="109.2" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="308.79999999999995" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Strength requirements apply after initial authentication, not instead of</text>
+    <text x="24" y="332.59999999999997" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">it. Choose Require MFA or Require authentication strength—not both in one</text>
+    <text x="24" y="356.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">policy. Workload policies block supported service principals by</text>
+    <text x="24" y="380.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">location/risk; no MFA or managed-identity coverage.</text>
+    <text x="24" y="420.0" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o02-s01 | Implement Conditional Access policies</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/2-explore-authentication-methods/">
+      <text x="24" y="453.0" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: authentication architecture</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/3-configure-mfa/">
+      <text x="24" y="472.6" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: conditional MFA flow</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths">
+      <text x="24" y="492.20000000000005" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Strength boundaries</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/workload-identity">
+      <text x="24" y="511.80000000000007" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Workload boundaries</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o02">
+      <text x="24" y="541.4000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="559.6000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d4-o16" viewBox="0 0 900 578">
+  <title id="title">d4-o16 · Investigate Purview audit activity</title>
+  <desc id="description">Is the requested audit evidence available in the requested surface? Supported user and administrator activity produces retained Purview Audit records when auditing is enabled; an authorized investigator uses the Defender portal Audit search with user, activity, and time filters to locate matching operations. Verify portal permissions, audit enablement, licensed activity coverage, and retained time range. Native Audit search is not synonymous with a Sentinel OfficeActivity query.</desc>
+  <metadata>{"objective_id": "d4-o16", "subskill_ids": ["d4-o16-s01"], "source": "../../objective-atlas/d4-atlas.html#d4-o16"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d4-o16 · Investigate Purview audit activity</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Is the requested audit evidence available in the requested</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">surface?</text>
+    <g role="img" aria-label="Supported user and administrator activity produces retained Purview Audit records when auditing is enabled; an authorized investigator uses the Defender portal Audit search with user, activity, and time filters to locate matching operations.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Purview Audit</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Enabled auditing +</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">supported, retained</text>
+      <text x="150.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">activity</text>
+      <text x="300.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Defender Audit</text>
+      <text x="450.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">search</text>
+      <text x="450.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Authorized user</text>
+      <text x="450.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">applies</text>
+      <text x="450.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">activity/time/user</text>
+      <text x="450.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">filters</text>
+      <text x="600.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Matching records</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Who did what, when,</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">to which object?</text>
+    </g>
+    <rect x="20" y="316.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="335.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Verify portal permissions, audit enablement, licensed activity coverage,</text>
+    <text x="24" y="359.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">and retained time range. Native Audit search is not synonymous with a</text>
+    <text x="24" y="383.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Sentinel OfficeActivity query.</text>
+    <text x="24" y="422.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d4-o16-s01 | Query Microsoft Purview Audit in Defender XDR</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/manage-data-storage-audit-logs-sentinel/5-query-purview-audit/">
+      <text x="24" y="455.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/defender-office-365/audit-log-search-defender-portal">
+      <text x="24" y="475.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: Defender Audit surface/permissions</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/purview/audit-search">
+      <text x="24" y="495.00000000000006" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Audit enablement and retention</text>
+    </a>
+    <a href="../../objective-atlas/d4-atlas.html#d4-o16">
+      <text x="24" y="524.6" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="542.8000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

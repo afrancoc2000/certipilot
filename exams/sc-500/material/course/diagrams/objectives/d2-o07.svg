@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d2-o07" viewBox="0 0 900 626">
+  <title id="title">d2-o07 | Enable database workload protection</title>
+  <desc id="description">Does the enabled protection plan actually cover this database and hosting model? Database engine and hosting model determine the matching Defender for Databases subplan. Enable and verify resource coverage, then use supported threat alerts and vulnerability findings to investigate and remediate. A shared “Databases” heading is not universal coverage. SQL-on-machines is a distinct subplan; features vary. Defender does not replace auditing or query authorization.</desc>
+  <metadata>{"objective_id": "d2-o07", "subskill_ids": ["d2-o07-s01"], "source": "../../objective-atlas/d2-atlas.html#d2-o07"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d2-o07 | Enable database workload protection</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Does the enabled protection plan actually cover this</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">database and hosting model?</text>
+    <g role="img" aria-label="Database engine and hosting model determine the matching Defender for Databases subplan. Enable and verify resource coverage, then use supported threat alerts and vulnerability findings to investigate and remediate.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="224" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Resource</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">identity</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">SQL platform service</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">/ SQL on machines /</text>
+      <text x="150.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">open-source</text>
+      <text x="150.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">relational / Cosmos</text>
+      <text x="150.0" y="309.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">DB</text>
+      <text x="300.0" y="253.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="224" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Matching subplan</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Enable correct</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">scope; verify</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">service support and</text>
+      <text x="450.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">effective resource</text>
+      <text x="450.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">coverage</text>
+      <text x="600.0" y="253.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="224" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Actionable</text>
+      <text x="750.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">signals</text>
+      <text x="750.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Suspicious access →</text>
+      <text x="750.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">alert investigation;</text>
+      <text x="750.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">supported SQL</text>
+      <text x="750.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">vulnerability</text>
+      <text x="750.0" y="309.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">findings →</text>
+      <text x="750.0" y="333.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">remediation</text>
+    </g>
+    <rect x="20" y="364.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="383.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">A shared “Databases” heading is not universal coverage. SQL-on-machines is</text>
+    <text x="24" y="407.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">a distinct subplan; features vary. Defender does not replace auditing or</text>
+    <text x="24" y="431.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">query authorization.</text>
+    <text x="24" y="470.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o07-s01 | Configure Defender for Databases across Azure database services</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-defender-databases/2-explore-defender-databases-capabilities/">
+      <text x="24" y="503.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: subplans</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-sql-introduction">
+      <text x="24" y="523.4" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">SQL protection</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-databases-introduction">
+      <text x="24" y="543.0" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Open-source relational support</text>
+    </a>
+    <a href="../../objective-atlas/d2-atlas.html#d2-o07">
+      <text x="24" y="572.6" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="590.8000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

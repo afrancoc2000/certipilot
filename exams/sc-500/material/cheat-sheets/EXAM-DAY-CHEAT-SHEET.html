@@ -1,0 +1,344 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SC-500 Exam-Day Cheat Sheet</title><link rel="stylesheet" href="pdf/cheat-sheet.css"></head><body><h1>SC-500 Exam-Day Cheat Sheet</h1>
+<p><strong>Implementing End-to-End Security Controls for Cloud and AI Workloads</strong></p>
+<p>Original mechanism-first revision notes. Sources checked <strong>2026-12-07</strong>.
+Use with <a href="../../exam.md">exam.md</a> and <a href="../../blueprint.json">blueprint.json</a>;
+this is a compact review aid, not a replacement for the complete outline.
+No questions, answer keys, personal results, or mastery claims are included.
+For official-course summaries, diagram links, and separate original practice,
+use the <a href="../course/README.md">SC-500T00-A companion</a>. For every objective, use
+the <a href="../course/VISUAL-COVERAGE.html">visual atlas</a> and
+<a href="../course/diagrams/README.md">reusable diagrams</a>; this sheet stays selective.</p>
+<h2>D1 - Manage identity, access, and governance (20-25%)</h2>
+<h3>Root question: which gate must authorize which operation?</h3>
+<pre><code class="language-text">Caller -&gt; authentication -&gt; access conditions -&gt; operation permission
+       -&gt; network reachability -&gt; service-specific controls -&gt; result
+</code></pre>
+<p>These are separate gates, not a guaranteed packet-processing order.
+Opening one gate does not open the others. First identify the caller,
+target resource, exact operation, access plane, and required scope.</p>
+<ul>
+<li><strong>Privileged Identity Management (PIM)</strong> controls when an eligible role becomes
+  active. Time-bound activation and approval reduce standing privilege.
+  Agent eligibility for Azure-resource roles is preview; verify support.
+  <strong>Conditional Access</strong> decides whether an access request meets conditions;
+  it does not supply a missing resource role. [S2, S3]</li>
+<li><strong>Multifactor authentication (MFA)</strong> and passwordless authentication concern
+  how identity is proven. Passwordless does not mean phishing-resistant:
+  Authenticator phone sign-in can still be relayed; passkeys bind cryptographic
+  proof to the legitimate sign-in origin. Managed-device restrictions do not
+  change that protocol. Enable/enroll methods, then require the appropriate
+  strength. Choose <strong>Require MFA or Require authentication strength</strong>, not both
+  grant controls in one policy. Agents cannot perform human MFA. [S3, S22]</li>
+<li><strong>App registration versus enterprise application:</strong> track the application
+  definition separately from its tenant-local service principal. Inspect OAuth
+  permission grants and consent, not just whether the app exists. [S1, S4]</li>
+<li><strong>Managed identities</strong> obtain Microsoft Entra tokens without application-managed
+  credentials. The target must still support that authentication and authorize
+  the identity. System-assigned identity lifetime follows its resource;
+  user-assigned identity lifetime is independent and can serve multiple
+  resources. Sharing an identity also shares its effective access. <a href="https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview">S5</a></li>
+</ul>
+<h3>Key Vault: managing the box is not reading its contents</h3>
+<ul>
+<li>The <strong>control plane</strong> manages the vault resource. The <strong>data plane</strong> operates
+  on keys, secrets, and certificates. A management role is not automatically
+  permission to retrieve secret values. <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide">S6</a></li>
+<li>Under Azure role-based access control (RBAC), select data permissions for the
+  needed object operation. Confirm the vault permission model; legacy access
+  policies and RBAC are not interchangeable instructions. <strong>Key Vault Purge
+  Operator</strong> purges deleted vaults, not individual keys, secrets, or
+  certificates. <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide">S6</a></li>
+<li>Deploy and configure the vault, authorize the caller, and restrict network
+  access. A firewall rule cannot grant secret-read permission; a data role
+  cannot create a missing network path.</li>
+<li>Manage keys, secrets, and certificates as different object types. Plan their
+  lifecycle rather than treating a stored credential as permanent.</li>
+<li>Secret scanning with Defender Cloud Security Posture Management (Defender
+  CSPM) finds exposure; Defender for Key Vault provides workload protection.
+  Finding an exposed credential is not the same as rotating it. [S1, S10]</li>
+</ul>
+<h3>Governance: permission, configuration, and protection</h3>
+<ul>
+<li><strong>Azure RBAC:</strong> who can perform an operation at a scope? Check role actions
+  and data actions, assignment scope, and excessive permissions. A broader
+  scope cannot add an operation missing from a role definition. Manage Azure
+  and Microsoft Entra custom roles in their respective authorization systems.</li>
+<li><strong>Azure Policy:</strong> does the resource or action satisfy an organizational rule?
+  Use built-in definitions first when they fit; create custom definitions for
+  the actual gap. Auditing detects; enforcement/remediation depends on the
+  chosen effect and configuration. An assessment is not automatic repair. <a href="https://learn.microsoft.com/en-us/azure/governance/policy/overview">S7</a></li>
+<li><strong>Resource locks:</strong> guard management operations; do not treat them as a
+  universal data-access control. <strong>Azure Backup:</strong> soft delete supplies a
+  recovery window; immutability protects retained recovery points; Multi-User
+  Authorization (MUA) with Resource Guard separates authorization of protected
+  changes. Check irreversible settings before locking them. <strong>Infrastructure
+  as code:</strong> deploy controls repeatably and verify them. [S1, S8, S17]</li>
+<li>In Defender for Cloud, evaluate regulatory compliance, select security
+  standards, and remediate recommendations. A compliance view is evidence
+  about assessed controls, not proof that every organizational obligation is met.</li>
+</ul>
+<h2>D2 - Secure storage, databases, and networking (25-30%)</h2>
+<h3>Root question: where does the request travel, and who may use the data?</h3>
+<pre><code class="language-text">Name resolution -&gt; destination address -&gt; route -&gt; traffic filtering
+                -&gt; service endpoint/network configuration -&gt; data authorization
+</code></pre>
+<p>Use this as a troubleshooting checklist, not a universal enforcement sequence.
+Record the failing operation before changing anything.</p>
+<h3>Storage and databases</h3>
+<ul>
+<li>For Azure Storage, configure security settings, firewall rules, and data
+  authorization independently. Allowed network sources still require valid
+  authorization. Check the specific storage service; Azure Files has additional
+  networking considerations. <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-network-security">S9</a></li>
+<li>A <strong>stored access policy</strong> can constrain/revoke a service shared access
+  signature (SAS), not an account or user-delegation SAS. Malware scan results
+  require a response or downstream processing gate; an upload is not
+  automatically held until clean. [S28, S29]</li>
+<li>For Azure SQL, separate <strong>platform-level security</strong>, <strong>database auditing</strong>,
+  and <strong>Defender for Databases</strong>. A firewall rule cannot generate the audit trail
+  that was never configured, and auditing does not itself block every attack.</li>
+<li>Configure auditing for the correct target: Azure SQL Database or Azure SQL
+  Managed Instance. Verify the destination and actual event arrival. Enable the
+  Defender protection appropriate to the Azure database service. <a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500">S1</a></li>
+<li>Match audit destinations to their jobs: Blob Storage for a protected archive,
+  Log Analytics for operational queries, and Event Hubs for event streaming.
+  Database auditing and Managed Instance server audits have different setup
+  paths; configure destination access, networking, delivery, and retention.
+  [S20, S24]</li>
+<li><strong>SQL data boundaries:</strong> Transparent Data Encryption (TDE) protects files at
+  rest; Always Encrypted protects selected columns at the client. Row-level
+  security filters rows; dynamic masking changes returned values, not stored
+  data. Privileged readers or UNMASK permission can bypass masking. <a href="https://learn.microsoft.com/en-us/azure/azure-sql/database/dynamic-data-masking-overview?view=azuresql">S23</a></li>
+</ul>
+<h3>Select a network control by the boundary it enforces</h3>
+<ul>
+<li><strong>Network security groups (NSGs)</strong> filter traffic; <strong>application security
+  groups (ASGs)</strong> let rules refer to workload groups. Do not mistake a grouping
+  object for an independently enforced firewall. <a href="https://learn.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview">S12</a></li>
+<li><strong>Azure Virtual Network Manager</strong> centralizes network management and security
+  policy. <strong>Azure Virtual WAN</strong> concerns managed wide-area connectivity.
+  <strong>Virtual private network (VPN)</strong> security concerns the connection itself.
+  Pick the boundary specified by the scenario, not the broadest product name.</li>
+<li><strong>Microsoft Entra Private Access</strong> addresses identity-centric access to private
+  resources. Do not assume it is synonymous with Azure Private Link.</li>
+<li>A <strong>private endpoint</strong> is a consumer-side network interface with a private
+  address connecting to a Private Link resource. A <strong>Private Link service</strong>
+  publishes a service for private consumption. The two sides are not
+  interchangeable. Check approval, target subresource, and name resolution. <a href="https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview">S11</a></li>
+<li>A private endpoint is not, by itself, proof that public access is disabled.
+  Verify the target service's public-network settings separately. For Storage,
+  blob and file access require their respective private endpoints and DNS. <a href="https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview">S11</a></li>
+<li><strong>Azure Firewall</strong> supplies centralized traffic inspection/filtering.
+  <strong>Azure Network Watcher</strong> diagnoses the effective rules and traffic path.
+  A diagnostic result explains a configuration; it does not replace one.</li>
+</ul>
+<h3>A common two-layer failure</h3>
+<p>An application has the right data role but cannot read storage. Adding a
+broader role does not repair an incorrect address, missing route, or disallowed
+network source. Conversely, successful connectivity does not authorize the
+read. Change the failing gate, then retry the exact operation.</p>
+<h2>D3 - Secure compute (20-25%)</h2>
+<h3>Root question: what can the workload see, do, and expose?</h3>
+<p>AI security is explicitly part of this domain. Do not reduce compute revision
+to virtual machines and containers. The current guide includes all of these
+layers; the <a href="https://learn.microsoft.com/en-us/training/paths/implement-ai-security/">AI security learning path</a> explains their relationship.</p>
+<ul>
+<li><strong>Data exposure:</strong> identify SharePoint overexposure; use Microsoft Purview
+  Data Security Posture Management (DSPM) to identify Microsoft Copilot and AI
+  application data risks. Narrow inappropriate data access at its source.</li>
+<li><strong>Identity:</strong> apply supported Conditional Access controls to Microsoft Entra
+  Agent ID, manage agent access, and analyze agent-identity blast radius with
+  Microsoft Defender XDR. Ask which resources a compromised identity can reach.</li>
+<li><strong>Runtime:</strong> enable and configure real-time protection for Microsoft Copilot
+  Studio agents. This is a separate task from reducing data permissions.</li>
+<li><strong>Model traffic:</strong> configure and deploy AI Gateway in Azure API Management
+  for Microsoft Foundry. Identify callers, apply consumption policies, log
+  requests, and restrict backend bypass. A gateway cannot govern traffic
+  that bypasses it. <a href="https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/2-examine-ai-gateway-architecture">S21</a></li>
+<li><strong>Guardrails and protection:</strong> configure Foundry agent guardrails, enable
+  Defender for AI Service in Defender for Cloud workload protection, and monitor
+  its Data and AI security dashboard. Guardrails are not replacements for
+  authorization. Manage agents in the Microsoft 365 admin center. [S1, S13]</li>
+</ul>
+<h3>Servers: separate entry path, exposure time, and host protection</h3>
+<ul>
+<li><strong>Disk encryption</strong> protects stored disk data; it does not decide which
+  authenticated application may retrieve a record.</li>
+<li><strong>Azure Bastion</strong> provides a managed administrative connection path;
+  <strong>just-in-time (JIT) VM access</strong> limits when management ports are exposed.
+  Neither is a replacement for the operating system's authorization.</li>
+<li><strong>Azure Arc</strong> extends management/security controls to hybrid and multicloud
+  servers. Onboard those servers to Defender for Servers; merely connecting
+  infrastructure does not prove every workload-protection feature is enabled.</li>
+<li>Configure Defender for Servers vulnerability scanning and <strong>endpoint
+  detection and response (EDR)</strong>. Agent-based scanning requires Servers P1/P2;
+  agentless requires P2 or Defender CSPM, plus supported/configured machines
+  not excluded from scanning. Agentless is not runtime EDR. <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/deploy-vulnerability-assessment-defender-vulnerability-management">S25</a></li>
+<li>Configure VM security type, secure boot, <strong>virtual Trusted Platform Module
+  (vTPM)</strong>, and integrity monitoring: validate the signed boot chain, record
+  measurements, and expose attestation failures. These are not application
+  permissions or a promise of confidential memory protection. <a href="https://learn.microsoft.com/en-us/training/modules/configure-trusted-launch-azure-virtual-machines/2-identify-trusted-launch-components">S18</a></li>
+<li>Use <strong>Azure Machine Configuration</strong> to enforce the intended server security
+  configuration. Verify actual compliance rather than only deployment success.
+  [S1, S10]</li>
+</ul>
+<h3>Application platforms: put each control on the resource it protects</h3>
+<ul>
+<li><strong>Containers:</strong> use Defender for Containers for misconfiguration/runtime
+  risks. Configure controls for Azure Kubernetes Service (AKS), Azure Container
+  Registry, Azure Container Instances, and Azure Container Apps individually.
+  Registry protection is not identical to protection of running containers.</li>
+<li><strong>Functions:</strong> check both authentication and network access. Apply the
+  corresponding security controls to Logic Apps and App Service.</li>
+<li><strong>Azure Web Application Firewall:</strong> protect the web application boundary.
+  <strong>API Management policies:</strong> protect back-end application programming
+  interfaces (APIs). Do not use a model guardrail as a substitute for either.
+  <a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500">S1</a></li>
+</ul>
+<p><strong>Changing-feature caution:</strong> the current Conditional Access overview labels
+agent targeting preview. Confirm the exact agent feature, licensing, regional
+availability, and current documentation before relying on it. Inclusion in the
+exam outline does not make every related capability generally available. <a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview">S3</a></p>
+<h2>D4 - Manage and monitor security posture (20-25%)</h2>
+<h3>Root question: do we need assessment, detection, evidence, or action?</h3>
+<pre><code class="language-text">Assess exposure -&gt; prioritize/remediate configuration
+Protect workload -&gt; detect suspicious activity
+Collect events -&gt; investigate -&gt; coordinate response -&gt; execute action
+</code></pre>
+<p>These functions cooperate; no single dashboard proves the whole chain works.</p>
+<h3>Defender for Cloud and external exposure</h3>
+<ul>
+<li><strong>Defender CSPM</strong> identifies posture risks. Evaluate compliance against
+  security frameworks and prioritize remediation. <strong>Cloud workload protection</strong>
+  plans defend specific workload types; verify that the right plans are
+  enabled and configured. Posture assessment is not identical to runtime
+  protection. <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction">S10</a></li>
+<li>Connect hybrid environments, Amazon Web Services (AWS), and Google Cloud
+  Platform (GCP) where required. Validate connector permissions and observed
+  coverage; registration alone is not evidence that every resource is protected.</li>
+<li>Configure <strong>Microsoft Defender Vulnerability Management</strong> settings for
+  Azure VMs. Use <strong>Microsoft Defender External Attack Surface Management
+  (EASM)</strong> to discover unprotected assets and vulnerabilities in the external
+  attack surface. Do not confuse internal inventory with external discovery.
+  <a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500">S1</a></li>
+</ul>
+<h3>Microsoft Sentinel: verify each link in the telemetry chain</h3>
+<ol>
+<li><strong>Workspace and roles:</strong> create/connect the workspace and assign the correct
+   permissions. Permission to view data is not automatically permission to
+   change content or execute response actions.</li>
+<li><strong>Content:</strong> install and use content hub solutions. Packaged content and a
+   functioning data connection are separate prerequisites.</li>
+<li><strong>Ingestion:</strong> configure Microsoft connectors for Azure resources; implement
+   syslog and <strong>Common Event Format (CEF)</strong> collection. For Windows Security
+   events, configure data collection rules, including <strong>Windows Event
+   Forwarding (WEF)</strong> where required.
+   For CEF via <strong>Azure Monitor Agent (AMA)</strong>, distinguish the incoming syslog
+   hop from forwarding to the workspace. Configure <strong>Transport Layer Security
+   (TLS)</strong> on the source/daemon hop when required; secure onward transport
+   does not secure that hop automatically. <a href="https://learn.microsoft.com/en-us/training/modules/connect-common-event-format-logs-to-azure-sentinel/2-plan-for-common-event-format-cef-connector">S19</a></li>
+<li><strong>Storage:</strong> create custom log tables for the ingested data and configure
+   the data collection rule (DCR), schema, destination, and ingestion
+   permissions. The Logs Ingestion API can use the DCR's ingestion endpoint;
+   a separate data collection endpoint (DCE) is required for Private Link or
+   when that endpoint is absent. Basic tables have a <strong>30-day query period</strong>;
+   distinguish this from total retention and other table plans. [S26, S27]</li>
+<li><strong>Automation:</strong> automation rules evaluate triggers and conditions and can
+   update incidents or call playbooks. For Sentinel connector playbooks, Azure
+   Logic Apps runs the workflow. The Defender portal also supports generated
+   code-based playbooks, which are not Logic Apps. Confirm the playbook family,
+   invocation permission, and permission to act on targets. [S14, S15]</li>
+<li><strong>Audit investigation:</strong> query Microsoft Purview Audit in Defender XDR, as
+   specified by the current outline. Do not silently substitute a different
+   investigation surface. <a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500">S1</a></li>
+</ol>
+<h3>Microsoft Security Copilot</h3>
+<p>Configure workspaces, roles and permissions, plugins, and Microsoft and Security
+Store agents. Ask separately: who may use the workspace, which source a plugin
+can access, and what an enabled agent can do. Enabling an assistant does not
+repair an unconfigured connector or authorize a missing response action. <a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500">S1</a>
+Distinguish adding a private custom plugin from publishing it organization-wide;
+the course exposes separate governance controls. <a href="https://learn.microsoft.com/en-us/training/courses/sc-500t00">S16</a></p>
+<h2>Cross-domain decision locks</h2>
+<h3>Derive the answer instead of matching a product name</h3>
+<ol>
+<li><strong>Name the protected asset:</strong> directory object, vault object, storage data,
+   database, packet path, host, application, agent, or telemetry.</li>
+<li><strong>Name the operation:</strong> sign in, activate, read, modify, connect, assess,
+   detect, collect, or respond.</li>
+<li><strong>Name the gate:</strong> identity policy, role permission, network path,
+   service control, or workflow authorization.</li>
+<li><strong>Find the smallest sufficient change:</strong> the correct resource, operation,
+   scope, and lifecycle. A broader permission is not a repair for a network fault.</li>
+<li><strong>Prove it:</strong> exercise the exact requested operation and verify the resulting
+   evidence. Configuration presence and effective behavior are different facts.</li>
+</ol>
+<h3>Why plausible distractors fail</h3>
+<ul>
+<li><strong>Wrong plane:</strong> managing a vault is not reading secrets from it.</li>
+<li><strong>Wrong boundary:</strong> a firewall rule does not grant data permissions.</li>
+<li><strong>Wrong verb:</strong> an audit detects; it does not necessarily block or remediate.</li>
+<li><strong>Wrong timing:</strong> privileged-role activation and VM-port opening solve
+  different just-in-time requirements.</li>
+<li><strong>Wrong layer:</strong> a Foundry guardrail is not a database role or network rule.</li>
+<li><strong>Incomplete chain:</strong> installed content is not a connected log source;
+  an automation trigger is not proof the playbook can modify its target.</li>
+<li><strong>Wrong tie-breaker:</strong> a broad administrator role might work but fails a
+  least-privilege constraint when a narrower sufficient role is available.</li>
+</ul>
+<h3>Last-pass scope sweep</h3>
+<ul>
+<li>D1: Entra access, Key Vault, policy/compliance, roles/locks, backup, code.</li>
+<li>D2: storage, SQL/auditing, groups, managed networking, private access, firewall.</li>
+<li>D3: AI data/identity/runtime/gateway/guardrails, servers, container/app controls.</li>
+<li>D4: posture/protection, hybrid connectors, external exposure, Sentinel,
+  Purview Audit, Security Copilot.</li>
+</ul>
+<p>Do not infer readiness from having read this document. Use new scenarios and
+hands-on validation; keep the full <a href="../../blueprint.json">blueprint</a> as the
+scope checklist.</p>
+<h2>First-party sources and verification</h2>
+<p>Links below support the conceptual distinctions above. All checked 2026-12-07.
+The outline is authoritative for exam scope, not a guarantee of feature
+availability or a complete configuration procedure.</p>
+<ul>
+<li><strong>S1 - <a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500">SC-500 study guide</a>:</strong> complete published scope and domain weights.</li>
+<li><strong>S2 - <a href="https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure">Privileged Identity Management</a>:</strong> time/approval-based activation.</li>
+<li><strong>S3 - <a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview">Conditional Access</a>:</strong> signals, policy decisions, agent preview note.</li>
+<li><strong>S4 - <a href="https://learn.microsoft.com/en-us/entra/identity-platform/app-objects-and-service-principals">Application and service principal objects</a>:</strong> identity object model.</li>
+<li><strong>S5 - <a href="https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview">Managed identities</a>:</strong> tokens, identity lifecycles, authorization.</li>
+<li><strong>S6 - <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide">Key Vault access planes and RBAC</a>:</strong> management versus object access.</li>
+<li><strong>S7 - <a href="https://learn.microsoft.com/en-us/azure/governance/policy/overview">Azure Policy</a>:</strong> definitions, assignment, assessment and enforcement.</li>
+<li><strong>S8 - <a href="https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources">Resource locks</a>:</strong> management-plane protection and limitations.</li>
+<li><strong>S9 - <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-network-security">Storage network security</a>:</strong> network rules plus authorization.</li>
+<li><strong>S10 - <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction">Defender for Cloud</a>:</strong> posture and workload protection.</li>
+<li><strong>S11 - <a href="https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview">Private endpoints</a>:</strong> consumer interface, approval, DNS, access.</li>
+<li><strong>S12 - <a href="https://learn.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview">Network security groups</a>:</strong> traffic filtering and rule evaluation.</li>
+<li><strong>S13 - <a href="https://learn.microsoft.com/en-us/training/paths/implement-ai-security/">Implement security for AI</a>:</strong> data, identity and runtime layers.</li>
+<li><strong>S14 - <a href="https://learn.microsoft.com/en-us/azure/sentinel/automate-incident-handling-with-automation-rules">Sentinel automation rules</a>:</strong> triggers, conditions and actions.</li>
+<li><strong>S15 - <a href="https://learn.microsoft.com/en-us/azure/sentinel/automation/run-playbooks">Run Sentinel playbooks</a>:</strong> invocation and authorization.</li>
+<li><strong>S16 - <a href="https://learn.microsoft.com/en-us/training/courses/sc-500t00">Official SC-500T00-A course</a>:</strong> course structure and exercises;
+  <a href="../course/README.md">companion</a> links individual summaries and checks and
+  records course-versus-product cautions.</li>
+<li><strong>S17 - <a href="https://learn.microsoft.com/en-us/training/modules/protect-backup-data-azure-backup-security/2-enable-soft-delete-immutable-vaults">Backup protection mechanisms</a>:</strong> soft delete and immutability;
+  independent MUA authorization is explained in the linked companion.</li>
+<li><strong>S18 - <a href="https://learn.microsoft.com/en-us/training/modules/configure-trusted-launch-azure-virtual-machines/2-identify-trusted-launch-components">Trusted Launch components</a>:</strong> boot validation and measurements.</li>
+<li><strong>S19 - <a href="https://learn.microsoft.com/en-us/training/modules/connect-common-event-format-logs-to-azure-sentinel/2-plan-for-common-event-format-cef-connector">CEF connector topology</a>:</strong> forwarder architecture and TLS hop.</li>
+<li><strong>S20 - <a href="https://learn.microsoft.com/en-us/training/modules/configure-azure-sql-auditing/3-configure-audit-destinations">SQL audit destinations</a>:</strong> archive, query, and stream purposes.</li>
+<li><strong>S21 - <a href="https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/2-examine-ai-gateway-architecture">AI Gateway architecture</a>:</strong> caller controls, policy and logging.</li>
+<li><strong>S22 - <a href="https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths">Authentication strengths</a>:</strong> passwordless versus phishing-resistant;
+  mutually exclusive MFA/strength grant controls.</li>
+<li><strong>S23 - <a href="https://learn.microsoft.com/en-us/azure/azure-sql/database/dynamic-data-masking-overview?view=azuresql">Dynamic data masking</a>:</strong> result redaction, not encryption or denial.</li>
+<li><strong>S24 - <a href="https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/auditing-configure?view=azuresql">Managed Instance auditing</a>:</strong> instance-specific configuration.</li>
+<li><strong>S25 - <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/deploy-vulnerability-assessment-defender-vulnerability-management">VM vulnerability scanning</a>:</strong> agent-based/agentless prerequisites.</li>
+<li><strong>S26 - <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/logs/data-retention-configure">Log retention</a>:</strong> query periods versus long-term retention.</li>
+<li><strong>S27 - <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/logs/logs-ingestion-api-overview">Logs Ingestion API</a>:</strong> DCR and DCE endpoint requirements.</li>
+<li><strong>S28 - <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview">Storage SAS</a>:</strong> stored-policy applicability and authorization.</li>
+<li><strong>S29 - <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-introduction">Defender for Storage</a>:</strong> scan results and response boundaries.</li>
+</ul>
+<p>For service-specific configuration, follow the current links in
+<a href="../../exam.md">exam.md</a>. Original summaries intentionally avoid volatile
+pricing and portal click paths. The selected plan/query-period distinctions
+above were rechecked during the atlas review; reverify them before deployment.
+The <a href="../course/README.md#course-versus-product-cautions">course cautions</a>
+explain where current product documentation overrides course wording.</p></body></html>

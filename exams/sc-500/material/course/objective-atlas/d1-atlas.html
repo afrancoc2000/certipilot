@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SC-500 | D1 exhaustive objective atlas</title>
+<link rel="stylesheet" href="atlas.css">
+</head>
+<body>
+<article class="page">
+<header><h1>SC-500 | D1 Identity and authentication</h1><p>Original diagrams | Checked 2026-12-07 | page 1 of 6</p></header>
+<main class="grid">
+<figure class="objective" id="d1-o01" data-objective="d1-o01" data-checked="2026-12-07">
+<h2>d1-o01 | Control privileged identity activation</h2>
+<p class="root">What turns an entitlement into usable privilege, and when does it end?</p>
+<div class="diagram" role="img" aria-label="An eligible assignment grants no active role. Activation must satisfy configured role settings before a time-limited active assignment grants privileges; expiry returns it to eligibility.">
+<div class="node"><strong>Eligible assignment</strong>Entitlement to request a specific role; not active permission</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Activation gate</strong>Configured approval, justification and human authentication checks</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Active until expiry</strong>Role permissions become usable for the approved interval</div>
+</div>
+<p class="trap">Role settings create no assignments. Agent eligibility for Azure resource roles is preview: verify provider, identity, licensing and activation support; never impose human MFA on service principals.</p>
+<ul class="subskills"><li data-subskill="d1-o01-s01">Implement and configure Privileged Identity Management (PIM)</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-configure-privileged-identity-management/4-implement-just-in-time-entra-roles/">Course: role settings vs. assignments</a> · <a href="https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure">Product: PIM and agent preview</a></p>
+</figure>
+<figure class="objective" id="d1-o02" data-objective="d1-o02" data-checked="2026-12-07">
+<h2>d1-o02 | Enforce conditional sign-in requirements</h2>
+<p class="root">After identity proof, what must this access request satisfy?</p>
+<div class="diagram" role="img" aria-label="A user's initial authentication reaches the identity platform. Conditional Access evaluates applicable user, resource, location and device policies. Access is blocked, requires a stronger proof, or proceeds with token issuance when requirements are satisfied.">
+<div class="node"><strong>User &rarr; Entra</strong>Initial identity proof plus user, resource, location and device signals</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Policy evaluation</strong>Applicable policies demand grant controls or block access</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Decision &rarr; app</strong>Block; challenge then reevaluate; or issue token when satisfied</div>
+</div>
+<p class="trap">Strength requirements apply after initial authentication, not instead of it. Choose Require MFA <strong>or</strong> Require authentication strength—not both in one policy. Workload policies block supported service principals by location/risk; no MFA or managed-identity coverage.</p>
+<ul class="subskills"><li data-subskill="d1-o02-s01">Implement Conditional Access policies</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/2-explore-authentication-methods/">Course: authentication architecture</a> · <a href="https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/3-configure-mfa/">Course: conditional MFA flow</a> · <a href="https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths">Strength boundaries</a> · <a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/workload-identity">Workload boundaries</a></p>
+</figure>
+<figure class="objective" id="d1-o03" data-objective="d1-o03" data-checked="2026-12-07">
+<h2>d1-o03 | Configure strong authentication methods</h2>
+<p class="root">Can a counterfeit sign-in relay the proof to the real site?</p>
+<div class="diagram" role="img" aria-label="Password theft defeats password-only authentication. Adding a one-time password or push adds a possession factor but can still be relayed. Origin-bound FIDO passkeys or Windows Hello use cryptographic proof tied to the legitimate sign-in surface.">
+<div class="node"><strong>Password only</strong>Stolen secret is reusable</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Password + factor</strong>One-time password or push: still relayable</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Bound key proof</strong>FIDO/passkeys or Windows Hello: phishing-resistant</div>
+</div>
+<div class="diagram" role="img" aria-label="Enable and securely register methods, then require an appropriate authentication strength for the resource; the sign-in must satisfy that allowed method combination rather than merely omit a password.">
+<div class="node"><strong>Enable + enroll</strong>Methods policy; secure bootstrap</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Require strength</strong>Access policy filters allowed proof</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Verify proof</strong>Unlock key locally; sign challenge</div>
+</div>
+<p class="trap">Authenticator phone sign-in meets passwordless MFA, not phishing-resistant MFA. Push is not origin-bound; managed-device restrictions do not change that protocol. Number matching reduces fatigue, not relay.</p>
+<ul class="subskills"><li data-subskill="d1-o03-s01">Implement and configure multifactor authentication (MFA)</li><li data-subskill="d1-o03-s02">Implement and configure passwordless authentication</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/2-explore-authentication-methods/">Course: spectrum</a> · <a href="https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/3-configure-mfa/">Enrollment</a> · <a href="https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths">Product strengths override course wording</a></p>
+</figure>
+<figure class="objective" id="d1-o04" data-objective="d1-o04" data-checked="2026-12-07">
+<h2>d1-o04 | Configure application identities</h2>
+<p class="root">Are you changing the application's definition or its tenant-local instance?</p>
+<div class="diagram" role="img" aria-label="The home tenant application registration defines the application and its protocol settings. A service principal represents the application in each consuming tenant, where local assignments and permissions govern its access.">
+<div class="node"><strong>App registration</strong>Home definition: client ID, redirect URIs, credentials, exposed scopes</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Service principal</strong>Tenant-local instance; managed through Enterprise applications</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Local access</strong>Assignments, tenant consent and sign-in controls govern this instance</div>
+</div>
+<p class="trap">Client ID, application object ID and service principal object ID are not interchangeable. Registering an app does not grant every requested API permission.</p>
+<ul class="subskills"><li data-subskill="d1-o04-s01">Implement and configure enterprise applications</li><li data-subskill="d1-o04-s02">Implement and configure app registrations</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/entra/identity-platform/app-objects-and-service-principals">Application objects and service principals</a></p>
+</figure>
+</main>
+<footer><a href="../README.md">Course companion</a> · <a href="../VISUAL-COVERAGE.html">Visual coverage</a> · Original, simplified mechanisms, not production architectures.</footer>
+</article>
+<article class="page">
+<header><h1>SC-500 | D1 Application access and vault boundaries</h1><p>Original diagrams | Checked 2026-12-07 | page 2 of 6</p></header>
+<main class="grid">
+<figure class="objective" id="d1-o05" data-objective="d1-o05" data-checked="2026-12-07">
+<h2>d1-o05 | Control delegated application permissions and consent</h2>
+<p class="root">Whose authority does the application use, and who may grant it?</p>
+<div class="diagram" role="img" aria-label="A client requests delegated scopes. Tenant consent settings determine whether the user may consent or an administrator must approve. Granted scopes and the signed-in user's own permissions jointly constrain resource access.">
+<div class="node"><strong>Requested scopes</strong>Client asks to act on a signed-in user's behalf</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Consent boundary</strong>User consent policy or admin approval creates permission grant</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Resource access</strong>Granted scope AND user authority constrain the operation</div>
+</div>
+<p class="trap">A configured permission request is not a grant. Revoke unnecessary OAuth grants, not just registration entries. App-only permissions use app-role assignments without a signed-in user's ceiling.</p>
+<ul class="subskills"><li data-subskill="d1-o05-s01">Manage OAuth permission grants</li><li data-subskill="d1-o05-s02">Manage consent settings</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/entra/identity-platform/permissions-consent-overview">Permissions, consent and grant objects</a></p>
+</figure>
+<figure class="objective" id="d1-o06" data-objective="d1-o06" data-checked="2026-12-07">
+<h2>d1-o06 | Use managed resource identities</h2>
+<p class="root">How can code prove its identity without carrying a secret?</p>
+<div class="diagram" role="img" aria-label="An Azure resource has a system-assigned or attached user-assigned managed identity. Its hosting environment enables token acquisition without an application-held secret. The target checks that identity's assigned permissions.">
+<div class="node"><strong>Attach identity</strong>System-assigned dies with resource; user-assigned lives independently</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Acquire token</strong>Host-backed identity obtains an Entra token; Azure manages credentials</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Target authorizes</strong>Assign only required resource/data permissions to this principal</div>
+</div>
+<p class="trap">Enabling identity does not authorize access. Sharing a user-assigned identity shares its blast radius. Managed identity is workload authentication, not an interactive MFA flow.</p>
+<ul class="subskills"><li data-subskill="d1-o06-s01">Implement and configure managed identities for Azure resources</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview">Managed identity lifecycle and token flow</a></p>
+</figure>
+<figure class="objective" id="d1-o07" data-objective="d1-o07" data-checked="2026-12-07">
+<h2>d1-o07 | Provision a secrets vault</h2>
+<p class="root">Which secrets must not share a compromise boundary?</p>
+<div class="diagram" role="img" aria-label="Application, region and environment isolation requirements determine separate Key Vault resources. Each deployed vault establishes its own object container, access configuration and network boundary, limiting how far a compromise spreads.">
+<div class="node"><strong>Isolation requirement</strong>Separate application, region and production/nonproduction trust</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Deploy vault</strong>Select name, region and protection settings; explicitly select access model</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Bound exposure</strong>Independent roles and network controls limit reachable objects</div>
+</div>
+<p class="trap">A shared vault couples blast radius. A vault is not a general configuration database. Deployment success does not prove that the intended workload can read a secret—or that others cannot.</p>
+<ul class="subskills"><li data-subskill="d1-o07-s01">Deploy Azure Key Vault</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/azure/key-vault/general/secure-key-vault">Secure vault deployment boundaries</a> · <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide">Access model and API-version defaults</a></p>
+</figure>
+<figure class="objective" id="d1-o08" data-objective="d1-o08" data-checked="2026-12-07">
+<h2>d1-o08 | Set vault configuration</h2>
+<p class="root">After deletion, what preserves the chance to recover?</p>
+<div class="diagram" role="img" aria-label="Deleting a protected vault or object enters soft-deleted state. Recovery remains possible during configured retention. Purge protection prevents an authorized early purge until the retention interval has elapsed.">
+<div class="node"><strong>Delete request</strong>Soft delete retains vault/object instead of immediately destroying it</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Recovery interval</strong>Recover within retention; set the 7–90-day interval at vault creation</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Purge barrier</strong>Purge protection prevents premature permanent deletion</div>
+</div>
+<p class="trap">Soft delete alone is not a purge barrier. Vault recovery does not restore role assignments or Event Grid subscriptions. Check irreversible settings before enabling them.</p>
+<ul class="subskills"><li data-subskill="d1-o08-s01">Configure Azure Key Vault settings</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/azure/key-vault/general/soft-delete-overview">Soft delete, retention and purge protection</a> · <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/secure-key-vault">Configuration hardening</a></p>
+</figure>
+</main>
+<footer><a href="../README.md">Course companion</a> · <a href="../VISUAL-COVERAGE.html">Visual coverage</a> · Original, simplified mechanisms, not production architectures.</footer>
+</article>
+<article class="page">
+<header><h1>SC-500 | D1 Vault authorization, objects and exposure</h1><p>Original diagrams | Checked 2026-12-07 | page 3 of 6</p></header>
+<main class="grid">
+<figure class="objective" id="d1-o09" data-objective="d1-o09" data-checked="2026-12-07">
+<h2>d1-o09 | Authorize vault access</h2>
+<p class="root">Does this operation manage the container or use an object?</p>
+<div class="diagram" role="img" aria-label="An authenticated caller targets either the management endpoint or the vault endpoint. Control-plane Azure roles authorize vault management; data-plane RBAC roles, or legacy access policies, authorize object operations.">
+<div class="node"><strong>Authenticate caller</strong>Entra token identifies the user or workload</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Choose plane</strong>management.azure.com manages vault; vault.azure.net serves objects</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Authorize action</strong>Control-plane role ≠ data role; use the vault's selected model</div>
+</div>
+<p class="trap">Key Vault Contributor does not read secrets. Key Vault Purge Operator purges soft-deleted <strong>vaults</strong>, not individual objects. Legacy access-policy writers can self-grant object access; prefer RBAC separation.</p>
+<ul class="subskills"><li data-subskill="d1-o09-s01">Configure access to Azure Key Vault</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide">Product: planes and exact built-in role definitions</a></p>
+</figure>
+<figure class="objective" id="d1-o10" data-objective="d1-o10" data-checked="2026-12-07">
+<h2>d1-o10 | Restrict vault network traffic</h2>
+<p class="root">Can the caller reach the data endpoint before permission is considered?</p>
+<div class="diagram" role="img" aria-label="A caller resolves and routes to the vault data endpoint. A public endpoint firewall admits configured addresses or service-endpoint subnets, or a private endpoint supplies a private path. An admitted caller still needs authentication and object authorization.">
+<div class="node"><strong>Resolve + route</strong>Public service endpoint or approved private endpoint with correct DNS</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Network gate</strong>Public firewall: allowed IP/subnet; private path: endpoint connectivity</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Identity gate</strong>Allowed network traffic still needs token and object permissions</div>
+</div>
+<p class="trap">Firewall rules protect the data plane, not management operations. Private endpoints do not themselves disable public access. Trusted-service bypass is a limited list, not all Azure, and can survive public-access disablement.</p>
+<ul class="subskills"><li data-subskill="d1-o10-s01">Configure the Key Vault firewall</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/azure/key-vault/general/network-security">Firewall and trusted-service behavior</a> · <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/secure-key-vault">Private connectivity and exposure</a></p>
+</figure>
+<figure class="objective" id="d1-o11" data-objective="d1-o11" data-checked="2026-12-07">
+<h2>d1-o11 | Manage vault objects</h2>
+<p class="root">What changes when material rotates, and what must consumers retain?</p>
+<div class="diagram" role="img" aria-label="Generate or import keys, set secrets, or issue or import certificates. New material creates a new version. Consumers adopt the new version while retaining old key versions needed to decrypt existing data; certificate policy controls supported renewal.">
+<div class="node"><strong>Create material</strong>Key: generate/import; secret: set; certificate: issue/import</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Versioned object</strong>Key: crypto operations; secret: value retrieval; certificate: linked key + secret</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Rotate + adopt</strong>Key rotation policy; secret value update; supported issuer renewal</div>
+</div>
+<p class="trap">New versions do not instantly update every consumer. Retain old keys needed for decryption. Secret expiry does not universally block GET; disable/revoke deliberately. Certificate renewal support depends on issuer.</p>
+<ul class="subskills"><li data-subskill="d1-o11-s01">Manage cryptographic keys</li><li data-subskill="d1-o11-s02">Manage secrets</li><li data-subskill="d1-o11-s03">Manage certificates</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/azure/key-vault/general/about-keys-secrets-certificates">Object versions</a> · <a href="https://learn.microsoft.com/en-us/azure/key-vault/keys/how-to-configure-key-rotation">Key rotation</a> · <a href="https://learn.microsoft.com/en-us/azure/key-vault/secrets/about-secrets">Secrets</a> · <a href="https://learn.microsoft.com/en-us/azure/key-vault/certificates/about-certificates">Certificates</a></p>
+</figure>
+<figure class="objective" id="d1-o12" data-objective="d1-o12" data-checked="2026-12-07">
+<h2>d1-o12 | Detect exposed secrets</h2>
+<p class="root">Where could a stolen credential unlock the next resource?</p>
+<div class="diagram" role="img" aria-label="Defender CSPM scans supported machines, deployment resources and connected code sources for exposed secrets. Findings connect the exposed credential to potential reachable assets, enabling prioritization and credential revocation or rotation at its issuer.">
+<div class="node"><strong>Discover exposure</strong>Enable Defender CSPM and supported source scanning</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Trace leverage</strong>Inspect finding, asset context and possible lateral movement</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Break access</strong>Revoke/rotate at issuer; remove plaintext; use managed identity or vault</div>
+</div>
+<p class="trap">Scanning support varies by source and secret type. Moving an exposed credential into a vault does not invalidate the attacker's copy. Discovery is not automatic rotation.</p>
+<ul class="subskills"><li data-subskill="d1-o12-s01">Scan for secrets with Defender Cloud Security Posture Management (Defender CSPM)</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/secrets-scanning">Secret sources, plans and findings</a> · <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/secrets-scanning-servers">Agentless machine scanning</a></p>
+</figure>
+</main>
+<footer><a href="../README.md">Course companion</a> · <a href="../VISUAL-COVERAGE.html">Visual coverage</a> · Original, simplified mechanisms, not production architectures.</footer>
+</article>
+<article class="page">
+<header><h1>SC-500 | D1 Detection, policy and compliance</h1><p>Original diagrams | Checked 2026-12-07 | page 4 of 6</p></header>
+<main class="grid">
+<figure class="objective" id="d1-o13" data-objective="d1-o13" data-checked="2026-12-07">
+<h2>d1-o13 | Enable vault threat protection</h2>
+<p class="root">What detects abuse when the credential itself is valid?</p>
+<div class="diagram" role="img" aria-label="Enable the Defender for Key Vault plan. Analysis of vault access activity detects suspicious behavior and generates alerts. Responders investigate the caller and accessed objects, then constrain access and rotate affected credentials.">
+<div class="node"><strong>Enable protection</strong>Defender for Key Vault analyzes unusual access attempts</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Investigate alert</strong>Correlate caller, source, time and accessed objects with expected use</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Contain impact</strong>Restrict compromised access; rotate affected keys, secrets or certificates</div>
+</div>
+<p class="trap">Recognizing the application or a Microsoft IP does not establish legitimacy. Detection is not a replacement for the firewall, authorization or retained audit logs.</p>
+<ul class="subskills"><li data-subskill="d1-o13-s01">Implement Defender for Key Vault</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-key-vault-introduction">Plan, alerts and response boundaries</a></p>
+</figure>
+<figure class="objective" id="d1-o14" data-objective="d1-o14" data-checked="2026-12-07">
+<h2>d1-o14 | Enforce policy-based security controls</h2>
+<p class="root">Which resource condition must hold regardless of who deploys?</p>
+<div class="diagram" role="img" aria-label="Choose a parameterized built-in policy or author a custom rule using supported aliases. Assign it at the intended scope. Evaluation applies the selected effect: audit records, deny blocks, or supported modify and deploy-if-not-exists effects remediate with appropriate identity permissions.">
+<div class="node"><strong>Express invariant</strong>Parameterize built-in; otherwise custom if/then with valid aliases</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Assign scope</strong>Definition/initiative + parameters + exclusions/exemptions</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Apply effect</strong>Audit observes; Deny blocks; Modify/DeployIfNotExists can remediate</div>
+</div>
+<p class="trap">A definition without assignment governs nothing. Existing noncompliance needs assessment and, for supported effects, remediation tasks plus authorized managed identity—not merely a Deny assignment.</p>
+<ul class="subskills"><li data-subskill="d1-o14-s01">Implement and configure controls with built-in Azure Policy definitions</li><li data-subskill="d1-o14-s02">Implement and configure controls with custom Azure Policy definitions</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/enforce-governance-azure-policy-resource-locks/3-create-deploy-custom-policy-definitions/">Course: built-in vs. custom and remediation</a> · <a href="https://learn.microsoft.com/en-us/azure/governance/policy/overview">Policy evaluation and effects</a></p>
+</figure>
+<figure class="objective" id="d1-o15" data-objective="d1-o15" data-checked="2026-12-07">
+<h2>d1-o15 | Assess regulatory compliance</h2>
+<p class="root">Which concrete evidence supports or contradicts this control?</p>
+<div class="diagram" role="img" aria-label="An assigned regulatory standard maps requirements to controls. Controls expose automated assessments and manual evidence responsibilities. Failed assessments identify affected resources, enabling remediation followed by reassessment.">
+<div class="node"><strong>Standard &rarr; control</strong>Select applicable framework and scope; open the control requirement</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Inspect evidence</strong>Your Actions: automated/manual; Microsoft Actions: platform responsibility</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Close real gap</strong>Recommendation &rarr; affected resource &rarr; fix &rarr; reassess</div>
+</div>
+<p class="trap">Unavailable/manual is not an automated pass. A green dashboard is not legal certification; preserve manual evidence and shared-responsibility boundaries. Assessment results lag configuration changes.</p>
+<ul class="subskills"><li data-subskill="d1-o15-s01">Evaluate regulatory compliance in Microsoft Defender for Cloud</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/evaluate-regulatory-compliance/3-navigate-compliance-dashboard-investigate-gaps/">Course: investigation flow</a> · <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/regulatory-compliance-dashboard">Product: assessments and evidence</a></p>
+</figure>
+<figure class="objective" id="d1-o16" data-objective="d1-o16" data-checked="2026-12-07">
+<h2>d1-o16 | Apply Defender for Cloud security guidance</h2>
+<p class="root">What actually changes the resource that caused the finding?</p>
+<div class="diagram" role="img" aria-label="An assigned security standard supplies assessment requirements. A failed requirement generates a resource recommendation. A supported fix, authorized policy remediation task or owner-led change implements the missing control, followed by reevaluation.">
+<div class="node"><strong>Assign standard</strong>Baseline, regulatory or custom requirements define assessment scope</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Find missing control</strong>Recommendation identifies affected resources and required configuration</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Deploy control</strong>Supported Fix, policy remediation or owned change; verify reevaluation</div>
+</div>
+<p class="trap">Governance rules assign owner/deadline; they do not deploy the fix. An exemption records an approved exception, not stronger protection. Review connectivity impact before bulk remediation.</p>
+<ul class="subskills"><li data-subskill="d1-o16-s01">Implement and configure security standards in Defender for Cloud</li><li data-subskill="d1-o16-s02">Implement and configure controls from Defender for Cloud recommendations</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/configure-defender-cloud-security-controls/2-configure-defender-cloud-security-standards/">Course: standards</a> · <a href="https://learn.microsoft.com/en-us/training/modules/configure-defender-cloud-security-controls/3-deploy-remediation-controls-scale/">Course: fixes vs. governance</a></p>
+</figure>
+</main>
+<footer><a href="../README.md">Course companion</a> · <a href="../VISUAL-COVERAGE.html">Visual coverage</a> · Original, simplified mechanisms, not production architectures.</footer>
+</article>
+<article class="page">
+<header><h1>SC-500 | D1 Management protection and least privilege</h1><p>Original diagrams | Checked 2026-12-07 | page 5 of 6</p></header>
+<main class="grid">
+<figure class="objective" id="d1-o17" data-objective="d1-o17" data-checked="2026-12-07">
+<h2>d1-o17 | Protect resources against unwanted changes</h2>
+<p class="root">Does this destructive request pass through the management plane?</p>
+<div class="diagram" role="img" aria-label="An otherwise authorized management operation encounters inherited locks. Cannot-delete blocks deletion; read-only also blocks writes and relevant POST operations. Data-plane requests do not pass through the management lock boundary.">
+<div class="node"><strong>Authorized request</strong>Resource management operation reaches Azure Resource Manager</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Inherited lock</strong>Parent and local locks apply; most restrictive restriction wins</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Constrained change</strong>CanNotDelete: no delete; ReadOnly: no write/delete and affected POSTs</div>
+</div>
+<p class="trap">Locks do not stop data-plane deletion or a principal authorized to remove the lock first. ReadOnly can also stop key listing or virtual-machine restart; test operational dependencies.</p>
+<ul class="subskills"><li data-subskill="d1-o17-s01">Implement resource locks</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources">Lock inheritance, planes and side effects</a></p>
+</figure>
+<figure class="objective" id="d1-o18" data-objective="d1-o18" data-checked="2026-12-07">
+<h2>d1-o18 | Assign predefined Azure roles</h2>
+<p class="root">Which exact operation must this principal perform, and where?</p>
+<div class="diagram" role="img" aria-label="A required resource-provider action determines the appropriate built-in role. Assign that role to the correct principal at the narrowest sufficient scope. Effective permissions include inherited and group assignments and are evaluated against the requested operation.">
+<div class="node"><strong>Required operation</strong>Identify resource provider and control/data action, not just role name</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Scoped assignment</strong>Principal + matching built-in definition + narrowest sufficient scope</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Effective access</strong>Include parent/group grants; verify intended allowed and blocked operations</div>
+</div>
+<p class="trap">Widening scope cannot add an action absent from the role. Adding Reader never cancels inherited Contributor. Resource management roles do not automatically grant data access.</p>
+<ul class="subskills"><li data-subskill="d1-o18-s01">Manage Azure built-in role assignments</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/manage-right-size-rbac-role-assignments/2-assign-manage-azure-built-in-roles/">Course: roles and scope</a> · <a href="https://learn.microsoft.com/en-us/azure/role-based-access-control/overview">Product: cumulative evaluation</a></p>
+</figure>
+<figure class="objective" id="d1-o19" data-objective="d1-o19" data-checked="2026-12-07">
+<h2>d1-o19 | Maintain custom role definitions</h2>
+<p class="root">Which authorization engine owns the operation you need to allow?</p>
+<div class="diagram" role="img" aria-label="Choose the Azure resource or Microsoft Entra directory authorization engine. Define only its supported permissions, then assign the definition at an appropriate scope. Azure assignable scopes control availability and are not themselves role assignments.">
+<div class="node"><strong>Locate engine</strong>Azure resources: Resource Manager; directory objects: Microsoft Graph</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Define permissions</strong>Azure: Actions/DataActions; Entra: supported directory permissions</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Assign + maintain</strong>Bind definition to principal/scope; test; update intentionally; remove unused roles</div>
+</div>
+<p class="trap">Azure and Entra permissions cannot be mixed in one definition. AssignableScopes is not a grant. NotActions subtracts from that role, not other grants; it is not a deny assignment.</p>
+<ul class="subskills"><li data-subskill="d1-o19-s01">Manage custom Azure roles</li><li data-subskill="d1-o19-s02">Manage custom Microsoft Entra roles</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/manage-right-size-rbac-role-assignments/3-create-custom-azure-entra-roles/">Course: custom roles</a> · <a href="https://learn.microsoft.com/en-us/azure/role-based-access-control/custom-roles">Azure definitions</a> · <a href="https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/custom-overview">Entra engine and scopes</a></p>
+</figure>
+<figure class="objective" id="d1-o20" data-objective="d1-o20" data-checked="2026-12-07">
+<h2>d1-o20 | Remove excessive resource permissions</h2>
+<p class="root">Which grant still supplies the unwanted permission after your change?</p>
+<div class="diagram" role="img" aria-label="Inventory direct, group and inherited assignments and compare permissions with justified work. Remove or replace the actual excessive grant at its source, then reevaluate cumulative permissions to verify that the unwanted action is no longer allowed.">
+<div class="node"><strong>Reconstruct grants</strong>Direct + group + parent assignments; owner justification and usage evidence</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Remove at source</strong>Revoke unused grant; narrow role/scope; use eligible access where supported</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Recompute union</strong>Confirm required work succeeds and excessive operation is no longer allowed</div>
+</div>
+<p class="trap">A narrow replacement cannot restrict a surviving broad grant. Inherited assignments must be changed at their source. Inactivity is review evidence, not proof that disaster-recovery access is unnecessary.</p>
+<ul class="subskills"><li data-subskill="d1-o20-s01">Evaluate overprivileged assignments with Azure role-based access control (RBAC)</li><li data-subskill="d1-o20-s02">Remediate excessive Azure RBAC permissions</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/manage-right-size-rbac-role-assignments/4-evaluate-remediate-overprivileged-access/">Course: investigate and right-size</a> · <a href="https://learn.microsoft.com/en-us/azure/role-based-access-control/overview">Product: additive role grants</a></p>
+</figure>
+</main>
+<footer><a href="../README.md">Course companion</a> · <a href="../VISUAL-COVERAGE.html">Visual coverage</a> · Original, simplified mechanisms, not production architectures.</footer>
+</article>
+<article class="page">
+<header><h1>SC-500 | D1 Recoverability and repeatable enforcement</h1><p>Original diagrams | Checked 2026-12-07 | page 6 of 6</p></header>
+<main class="grid">
+<figure class="objective" id="d1-o21" data-objective="d1-o21" data-checked="2026-12-07">
+<h2>d1-o21 | Protect backup operations and data</h2>
+<p class="root">Can one compromised administrator destroy the recovery path?</p>
+<div class="diagram" role="img" aria-label="A backup administrator requests a protected operation. Resource Guard requires additional independently controlled authorization. Even an authorized request remains subject to immutability and soft-delete protections for supported vaulted backup data.">
+<div class="node"><strong>Vault operation</strong>Backup role permits ordinary management; protected changes need more</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Independent guard</strong>Resource Guard authority grants temporary permission for critical operation</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Data safeguards</strong>Immutability blocks early loss; soft delete preserves a recovery window</div>
+</div>
+<p class="trap">No standing Resource Guard write/MUA roles for the vault admin. Locked immutability is irreversible; verify duration and workload/region support. Vault controls do not protect every operational backup. Authorization is not a restore test.</p>
+<ul class="subskills"><li data-subskill="d1-o21-s01">Configure backup protection controls with Azure Backup security features</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/protect-backup-data-azure-backup-security/2-enable-soft-delete-immutable-vaults/">Course: deletion layers</a> · <a href="https://learn.microsoft.com/en-us/training/modules/protect-backup-data-azure-backup-security/3-configure-multi-user-authorization-rbac/">Course: authority split</a> · <a href="https://learn.microsoft.com/en-us/azure/backup/multi-user-authorization-concept">Resource Guard permissions</a> · <a href="https://learn.microsoft.com/en-us/azure/backup/backup-azure-immutable-vault-concept">Product: duration and support</a></p>
+</figure>
+<figure class="objective" id="d1-o22" data-objective="d1-o22" data-checked="2026-12-07">
+<h2>d1-o22 | Deploy repeatable security configuration</h2>
+<p class="root">What stops an insecure deployment that bypasses your pipeline?</p>
+<div class="diagram" role="img" aria-label="Version-controlled infrastructure templates express secure configuration, identities and assignments. Pipeline review and scanning catch defects before deployment. Azure Resource Manager independently applies assigned policies, rejecting matching noncompliant writes even outside the pipeline.">
+<div class="node"><strong>Declared controls</strong>Versioned Bicep/ARM/Terraform defines settings, identity and least privilege</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Pipeline gate</strong>Review + template scanning catch defects before apply; keep secrets out of code</div><span class="edge" aria-hidden="true">&rarr;</span>
+<div class="node"><strong>Platform gate</strong>Assigned Policy Deny rejects matching noncompliant writes on any deployment route</div>
+</div>
+<p class="trap">Pipeline-only checks miss portal/API bypasses. A template is not proof of deployed state; verify effective configuration and drift. Policy rejection is not a universal transactional rollback of an entire deployment.</p>
+<ul class="subskills"><li data-subskill="d1-o22-s01">Implement and configure security controls with infrastructure as code</li></ul>
+<p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-infrastructure-as-code/3-enforce-policy-compliance-iac-deployments/">Course: pipeline vs. platform enforcement</a> · <a href="https://learn.microsoft.com/en-us/azure/governance/policy/overview">Product: assignment scope and effects</a></p>
+</figure>
+</main>
+<footer><a href="../README.md">Course companion</a> · <a href="../VISUAL-COVERAGE.html">Visual coverage</a> · Original, simplified mechanisms, not production architectures.</footer>
+</article>
+</body>
+</html>

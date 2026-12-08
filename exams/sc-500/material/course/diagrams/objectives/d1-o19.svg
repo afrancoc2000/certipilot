@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o19" viewBox="0 0 900 623">
+  <title id="title">d1-o19 | Maintain custom role definitions</title>
+  <desc id="description">Which authorization engine owns the operation you need to allow? Choose the Azure resource or Microsoft Entra directory authorization engine. Define only its supported permissions, then assign the definition at an appropriate scope. Azure assignable scopes control availability and are not themselves role assignments. Azure and Entra permissions cannot be mixed in one definition. AssignableScopes is not a grant. NotActions subtracts from that role, not other grants; it is not a deny assignment.</desc>
+  <metadata>{"objective_id": "d1-o19", "subskill_ids": ["d1-o19-s01", "d1-o19-s02"], "source": "../../objective-atlas/d1-atlas.html#d1-o19"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o19 | Maintain custom role definitions</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which authorization engine owns the operation you need to</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">allow?</text>
+    <g role="img" aria-label="Choose the Azure resource or Microsoft Entra directory authorization engine. Define only its supported permissions, then assign the definition at an appropriate scope. Azure assignable scopes control availability and are not themselves role assignments.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Locate engine</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Azure resources:</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Resource Manager;</text>
+      <text x="150.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">directory objects:</text>
+      <text x="150.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Microsoft Graph</text>
+      <text x="300.0" y="241.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Define</text>
+      <text x="450.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">permissions</text>
+      <text x="450.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Azure:</text>
+      <text x="450.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Actions/DataActions;</text>
+      <text x="450.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Entra: supported</text>
+      <text x="450.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">directory</text>
+      <text x="450.0" y="309.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">permissions</text>
+      <text x="600.0" y="241.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Assign +</text>
+      <text x="750.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">maintain</text>
+      <text x="750.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Bind definition to</text>
+      <text x="750.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">principal/scope;</text>
+      <text x="750.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">test; update</text>
+      <text x="750.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">intentionally;</text>
+      <text x="750.0" y="309.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">remove unused roles</text>
+    </g>
+    <rect x="20" y="340.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="359.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Azure and Entra permissions cannot be mixed in one definition.</text>
+    <text x="24" y="383.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">AssignableScopes is not a grant. NotActions subtracts from that role, not</text>
+    <text x="24" y="407.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">other grants; it is not a deny assignment.</text>
+    <text x="24" y="446.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o19-s01 | Manage custom Azure roles</text>
+    <text x="24" y="467.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o19-s02 | Manage custom Microsoft Entra roles</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/manage-right-size-rbac-role-assignments/3-create-custom-azure-entra-roles/">
+      <text x="24" y="500.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: custom roles</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/role-based-access-control/custom-roles">
+      <text x="24" y="520.4" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Azure definitions</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/custom-overview">
+      <text x="24" y="540.0" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Entra engine and scopes</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o19">
+      <text x="24" y="569.6" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="587.8000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

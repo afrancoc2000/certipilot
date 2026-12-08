@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o09" viewBox="0 0 900 485">
+  <title id="title">d3-o09 | Apply agent security guardrails</title>
+  <desc id="description">Should this input reach the model, and should this output leave it? Input controls detect prompt attacks and disallowed content; the model generates a response; output controls check harmful or protected content and configured blocklists. Annotation records findings without necessarily blocking. Annotate is not block; filtering is not resource authorization. Groundedness is preview in the cited course. Verify portal/model support; a high-only threshold blocks fewer severities, not more.</desc>
+  <metadata>{"objective_id": "d3-o09", "subskill_ids": ["d3-o09-s01"], "source": "../../objective-atlas/d3-atlas.html#d3-o09"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o09 | Apply agent security guardrails</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Should this input reach the model, and should this output</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">leave it?</text>
+    <g role="img" aria-label="Input controls detect prompt attacks and disallowed content; the model generates a response; output controls check harmful or protected content and configured blocklists. Annotation records findings without necessarily blocking.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="103" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Input gate</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Prompt Shields +</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">content filters</text>
+      <text x="300.0" y="192.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="103" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Model deployment</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Attach intended</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">guardrail policy</text>
+      <text x="600.0" y="192.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="103" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Output gate</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Harm filters +</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">blocklists</text>
+    </g>
+    <rect x="20" y="243.39999999999998" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="262.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Annotate is not block; filtering is not resource authorization.</text>
+    <text x="24" y="286.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Groundedness is preview in the cited course. Verify portal/model support;</text>
+    <text x="24" y="310.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">a high-only threshold blocks fewer severities, not more.</text>
+    <text x="24" y="349.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o09-s01 | Configure agent security guardrails in Microsoft Foundry</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/azure-ai-foundry-configure-manage-guardrails/understand-safety-controls/">
+      <text x="24" y="382.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: safety control placement</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/concepts/content-filter">
+      <text x="24" y="402.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: filtering (classic portal)</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o09">
+      <text x="24" y="432.00000000000006" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="450.20000000000005" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

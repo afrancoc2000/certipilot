@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o16" viewBox="0 0 900 547">
+  <title id="title">d3-o16 | Onboard server workloads for protection</title>
+  <desc id="description">Which inventory bridge makes this machine visible to the protection plan? Azure servers use native subscription inventory; hybrid servers use Arc; AWS and GCP servers use cloud connectors and supported Arc onboarding. Enable the appropriate Defender for Servers plan and verify endpoint onboarding and health. Enable the plan and verify endpoint deployment/health on every route. Plan 1 can be enabled per resource; Plan 2 cannot. Arc alone does not provide disk-snapshot scanning.</desc>
+  <metadata>{"objective_id": "d3-o16", "subskill_ids": ["d3-o16-s01", "d3-o16-s02", "d3-o16-s03"], "source": "../../objective-atlas/d3-atlas.html#d3-o16"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o16 | Onboard server workloads for protection</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which inventory bridge makes this machine visible to the</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">protection plan?</text>
+    <g role="img" aria-label="Azure servers use native subscription inventory; hybrid servers use Arc; AWS and GCP servers use cloud connectors and supported Arc onboarding. Enable the appropriate Defender for Servers plan and verify endpoint onboarding and health.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="103" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Azure</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Native VM → plan</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">scope</text>
+      <text x="300.0" y="192.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">+</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="103" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Hybrid</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Arc server → plan</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">scope</text>
+      <text x="600.0" y="192.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">+</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="103" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Multicloud</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Connector + Arc →</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">plan scope</text>
+    </g>
+    <rect x="20" y="243.39999999999998" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="262.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Enable the plan and verify endpoint deployment/health on every route. Plan</text>
+    <text x="24" y="286.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">1 can be enabled per resource; Plan 2 cannot. Arc alone does not provide</text>
+    <text x="24" y="310.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">disk-snapshot scanning.</text>
+    <text x="24" y="349.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o16-s01 | Onboard Azure servers to Defender for Servers in Defender for Cloud</text>
+    <text x="24" y="370.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o16-s02 | Onboard hybrid servers to Defender for Servers</text>
+    <text x="24" y="391.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o16-s03 | Onboard multicloud servers to Defender for Servers</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/2-onboard-servers-defender-servers/">
+      <text x="24" y="424.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: server onboarding</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-select-plan">
+      <text x="24" y="444.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: plan scope</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-agentless-data-collection">
+      <text x="24" y="464.00000000000006" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Snapshot eligibility</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o16">
+      <text x="24" y="493.6000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="511.80000000000007" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

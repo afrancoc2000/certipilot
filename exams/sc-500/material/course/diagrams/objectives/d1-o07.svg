@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o07" viewBox="0 0 900 555">
+  <title id="title">d1-o07 | Provision a secrets vault</title>
+  <desc id="description">Which secrets must not share a compromise boundary? Application, region and environment isolation requirements determine separate Key Vault resources. Each deployed vault establishes its own object container, access configuration and network boundary, limiting how far a compromise spreads. A shared vault couples blast radius. A vault is not a general configuration database. Deployment success does not prove that the intended workload can read a secret—or that others cannot.</desc>
+  <metadata>{"objective_id": "d1-o07", "subskill_ids": ["d1-o07-s01"], "source": "../../objective-atlas/d1-atlas.html#d1-o07"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o07 | Provision a secrets vault</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which secrets must not share a compromise boundary?</text>
+    <g role="img" aria-label="Application, region and environment isolation requirements determine separate Key Vault resources. Each deployed vault establishes its own object container, access configuration and network boundary, limiting how far a compromise spreads.">
+      <rect x="24.0" y="106.79999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Isolation</text>
+      <text x="150.0" y="158.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">requirement</text>
+      <text x="150.0" y="186.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Separate</text>
+      <text x="150.0" y="210.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">application, region</text>
+      <text x="150.0" y="234.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">and</text>
+      <text x="150.0" y="258.79999999999995" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">production/nonproduction</text>
+      <text x="150.0" y="282.79999999999995" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">trust</text>
+      <text x="300.0" y="214.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="106.79999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Deploy vault</text>
+      <text x="450.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Select name, region</text>
+      <text x="450.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">and protection</text>
+      <text x="450.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">settings; explicitly</text>
+      <text x="450.0" y="233.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">select access model</text>
+      <text x="600.0" y="214.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="106.79999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Bound exposure</text>
+      <text x="750.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Independent roles</text>
+      <text x="750.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">and network controls</text>
+      <text x="750.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">limit reachable</text>
+      <text x="750.0" y="233.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">objects</text>
+    </g>
+    <rect x="20" y="313.79999999999995" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="332.79999999999995" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">A shared vault couples blast radius. A vault is not a general</text>
+    <text x="24" y="356.59999999999997" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">configuration database. Deployment success does not prove that the</text>
+    <text x="24" y="380.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">intended workload can read a secret—or that others cannot.</text>
+    <text x="24" y="420.2" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o07-s01 | Deploy Azure Key Vault</text>
+    <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/secure-key-vault">
+      <text x="24" y="453.2" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Secure vault deployment boundaries</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide">
+      <text x="24" y="472.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Access model and API-version defaults</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o07">
+      <text x="24" y="502.40000000000003" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="520.6" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

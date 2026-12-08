@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o19" viewBox="0 0 900 601">
+  <title id="title">d3-o19 | Configure VM platform integrity features</title>
+  <desc id="description">Boot integrity or memory isolation: which security type meets the threat? Select a supported VM security type: Trusted Launch provides boot protections; confidential VMs additionally provide hardware-backed memory isolation. Secure Boot validates the signed chain, vTPM records measurements, and integrity monitoring reports attestation results. The virtual Trusted Platform Module (vTPM) measures; it is not the signature gate. Trusted Launch does not encrypt memory. Validate generation, image, size, and attestation extension support.</desc>
+  <metadata>{"objective_id": "d3-o19", "subskill_ids": ["d3-o19-s01", "d3-o19-s02", "d3-o19-s03", "d3-o19-s04"], "source": "../../objective-atlas/d3-atlas.html#d3-o19"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o19 | Configure VM platform integrity features</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Boot integrity or memory isolation: which security type</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">meets the threat?</text>
+    <g role="img" aria-label="Select a supported VM security type: Trusted Launch provides boot protections; confidential VMs additionally provide hardware-backed memory isolation. Secure Boot validates the signed chain, vTPM records measurements, and integrity monitoring reports attestation results.">
+      <rect x="24.0" y="133.39999999999998" width="177.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="112.5" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Security</text>
+      <text x="112.5" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">type</text>
+      <text x="112.5" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Trusted</text>
+      <text x="112.5" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Launch ≠</text>
+      <text x="112.5" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">confidential</text>
+      <text x="112.5" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">VM</text>
+      <text x="225.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="249.0" y="133.39999999999998" width="177.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="337.5" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Secure Boot</text>
+      <text x="337.5" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Validates</text>
+      <text x="337.5" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">signed boot</text>
+      <text x="337.5" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">chain</text>
+      <text x="450.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="474.0" y="133.39999999999998" width="177.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="562.5" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">vTPM</text>
+      <text x="562.5" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Records boot</text>
+      <text x="562.5" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">measurements</text>
+      <text x="675.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="699.0" y="133.39999999999998" width="177.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="787.5" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Integrity</text>
+      <text x="787.5" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">monitor</text>
+      <text x="787.5" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Reports</text>
+      <text x="787.5" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">attestation</text>
+      <text x="787.5" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">results</text>
+    </g>
+    <rect x="20" y="316.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="335.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">The virtual Trusted Platform Module (vTPM) measures; it is not the</text>
+    <text x="24" y="359.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">signature gate. Trusted Launch does not encrypt memory. Validate</text>
+    <text x="24" y="383.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">generation, image, size, and attestation extension support.</text>
+    <text x="24" y="422.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o19-s01 | Configure secure boot</text>
+    <text x="24" y="443.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o19-s02 | Configure virtual Trusted Platform Module (vTPM)</text>
+    <text x="24" y="464.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o19-s03 | Configure VM integrity monitoring</text>
+    <text x="24" y="485.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o19-s04 | Configure VM security type</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/configure-trusted-launch-azure-virtual-machines/2-identify-trusted-launch-components/">
+      <text x="24" y="518.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: security types and boot roles</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o19">
+      <text x="24" y="548.4" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="566.6" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

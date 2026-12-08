@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d2-o08" viewBox="0 0 900 732">
+  <title id="title">d2-o08 | Filter network traffic with security groups</title>
+  <desc id="description">Which interfaces are selected, and which filters must allow traffic? Application security groups identify member network interfaces. A network security group rule can allow app-group members to reach database-group members on TCP port 1433; the groups themselves do not enforce traffic. For a new inbound connection where both NSGs are attached, subnet and NIC NSGs must each permit the traffic. Each ruleset uses the first match in ascending numeric priority. ASGs are selectors, not firewalls. Check NIC membership and rule priority; source and destination ASGs in one rule must be in the same virtual network.</desc>
+  <metadata>{"objective_id": "d2-o08", "subskill_ids": ["d2-o08-s01", "d2-o08-s02"], "source": "../../objective-atlas/d2-atlas.html#d2-o08"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d2-o08 | Filter network traffic with security</text>
+    <text x="24" y="62.199999999999996" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">groups</text>
+    <text x="24" y="100.39999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which interfaces are selected, and which filters must allow</text>
+    <text x="24" y="126.99999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">traffic?</text>
+    <g role="img" aria-label="Application security groups identify member network interfaces. A network security group rule can allow app-group members to reach database-group members on TCP port 1433; the groups themselves do not enforce traffic.">
+      <rect x="24.0" y="165.6" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">App interface</text>
+      <text x="150.0" y="220.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Network interface</text>
+      <text x="150.0" y="244.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">card (NIC) → app</text>
+      <text x="150.0" y="268.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">application security</text>
+      <text x="150.0" y="292.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">group (ASG)</text>
+      <text x="300.0" y="249.6" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="165.6" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">NSG rule</text>
+      <text x="450.0" y="220.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Network security</text>
+      <text x="450.0" y="244.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">group: app-ASG →</text>
+      <text x="450.0" y="268.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">db-ASG; TCP 1433</text>
+      <text x="450.0" y="292.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">allow</text>
+      <text x="600.0" y="249.6" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="165.6" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Database</text>
+      <text x="750.0" y="217.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">interface</text>
+      <text x="750.0" y="245.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">NIC belongs to</text>
+      <text x="750.0" y="269.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">db-ASG; membership</text>
+      <text x="750.0" y="293.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">selects rules</text>
+    </g>
+    <g role="img" aria-label="For a new inbound connection where both NSGs are attached, subnet and NIC NSGs must each permit the traffic. Each ruleset uses the first match in ascending numeric priority.">
+      <rect x="24.0" y="335.6" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="362.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Subnet NSG</text>
+      <text x="150.0" y="390.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Lowest matching</text>
+      <text x="150.0" y="414.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">priority number wins</text>
+      <text x="300.0" y="407.1" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="335.6" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="362.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">NIC NSG</text>
+      <text x="450.0" y="390.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Must also allow;</text>
+      <text x="450.0" y="414.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">subnet allow cannot</text>
+      <text x="450.0" y="438.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">cancel deny</text>
+      <text x="600.0" y="407.1" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="335.6" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="362.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Destination</text>
+      <text x="750.0" y="390.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Both filters must</text>
+      <text x="750.0" y="414.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">permit a new flow</text>
+    </g>
+    <rect x="20" y="469.6" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="488.6" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">ASGs are selectors, not firewalls. Check NIC membership and rule priority;</text>
+    <text x="24" y="512.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">source and destination ASGs in one rule must be in the same virtual</text>
+    <text x="24" y="536.1999999999999" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">network.</text>
+    <text x="24" y="575.9999999999999" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o08-s01 | Implement and manage network security groups (NSGs)</text>
+    <text x="24" y="596.9999999999999" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o08-s02 | Implement and manage application security groups (ASGs)</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/segment-isolate-workloads-network-security-controls/3-control-traffic-network-security-groups/">
+      <text x="24" y="629.9999999999999" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: NSG matching</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/training/modules/segment-isolate-workloads-network-security-controls/4-simplify-rule-management-application-security-groups/">
+      <text x="24" y="649.5999999999999" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: ASG membership</text>
+    </a>
+    <a href="../../objective-atlas/d2-atlas.html#d2-o08">
+      <text x="24" y="679.1999999999999" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="697.4" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SC-500 | Course Mechanism Maps</title>
+  <style>
+    @page { size: A4 landscape; margin: 8mm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #172b3a; font: 11px/1.35 "Segoe UI", Arial, sans-serif; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    article { width: 281mm; margin: 0 auto; }
+    header { background: #193e57; color: white; border-radius: 6px; padding: 9px 12px; margin-bottom: 8px; }
+    h1 { font-size: 20px; margin: 0 0 3px; }
+    p { margin: 4px 0; }
+    main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+    figure { margin: 0; padding: 8px; border: 1px solid #cad6df; border-radius: 5px; break-inside: avoid; }
+    h2 { font-size: 13px; margin: 0 0 4px; color: #193e57; }
+    img { display: block; width: 100%; height: auto; }
+    figcaption { margin-top: 5px; font-size: 10px; }
+    a { color: #005b87; }
+    footer { border-top: 1px solid #cad6df; margin-top: 8px; padding-top: 5px; font-size: 9px; }
+    @media screen { body { background: #e8edf1; padding: 20px; } article { padding: 8mm; width: 297mm; background: white; } }
+  </style>
+</head>
+<body>
+<article>
+  <header>
+    <h1>SC-500 | Official Course Companion - Original Mechanism Maps</h1>
+    <p>Derive the answer from the control boundary. These are original teaching diagrams, not copies of Microsoft course figures.</p>
+    <p>Compact overview only. For every objective, use the <a href="VISUAL-COVERAGE.html" style="color: white">complete visual atlas</a> and <a href="diagrams/README.md" style="color: white">87 reusable objective SVGs</a>.</p>
+  </header>
+  <main>
+    <figure>
+      <h2>D1 | Which operation needs authorization?</h2>
+      <img src="diagrams/d1-authorization-planes.svg" alt="An authenticated principal follows independently authorized management and object-operation paths to Key Vault.">
+      <figcaption>Vault management is not secret access; Purge Operator targets deleted vaults, not individual objects.
+        <a href="https://learn.microsoft.com/en-us/training/modules/configure-secure-key-vault/3-configure-access">Official diagram/unit</a>;
+        <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide">current product roles</a>.</figcaption>
+    </figure>
+    <figure>
+      <h2>D2 | Which endpoint does the client actually reach?</h2>
+      <img src="diagrams/d2-private-path.svg" alt="A client resolves a private endpoint for a specific service; public network access is disabled separately.">
+      <figcaption>Explain why service selection, name resolution, public access, and authorization are separate checks.
+        <a href="https://learn.microsoft.com/en-us/training/modules/configure-network-security-azure-storage/5-implement-private-endpoints">Official diagram/unit</a>.</figcaption>
+    </figure>
+    <figure>
+      <h2>D3 | Which requests pass the enforcement point?</h2>
+      <img src="diagrams/d3-ai-gateway.svg" alt="Distinct callers pass through AI Gateway for identity validation, policies and limits; diagnostic logs branch from the gateway.">
+      <figcaption>Explain why shared labels or a bypassable gateway cannot ensure per-caller control.
+        <a href="https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/2-examine-ai-gateway-architecture">Official diagram/unit</a>.</figcaption>
+    </figure>
+    <figure>
+      <h2>D4 | Which transport hop is protected?</h2>
+      <img src="diagrams/d4-cef-collection.svg" alt="A network appliance sends CEF to a Linux syslog forwarder; an agent and rule send events onward to the Sentinel workspace.">
+      <figcaption>Common Event Format (CEF); Azure Monitor Agent (AMA); Transport Layer Security (TLS). Verify incoming encryption and rule-selected ingestion separately.
+        <a href="https://learn.microsoft.com/en-us/training/modules/connect-common-event-format-logs-to-azure-sentinel/2-plan-for-common-event-format-cef-connector">Official diagrams/unit</a>.</figcaption>
+    </figure>
+  </main>
+  <footer>
+    <p>Checked 2026-12-07 | <a href="README.md">Course crosswalk, summaries and cautions</a> |
+      <a href="PRACTICE-QUESTIONS.md">Original questions</a> |
+      <a href="../../blueprint.json">Complete exam catalog</a>.</p>
+    <p>Simplified causal maps, not complete deployment architectures or a universal processing order. Product prerequisites and feature status still apply.</p>
+  </footer>
+</article>
+</body>
+</html>

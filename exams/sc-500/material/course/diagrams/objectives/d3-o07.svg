@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o07" viewBox="0 0 900 506">
+  <title id="title">d3-o07 | Deploy a gateway for Foundry AI traffic</title>
+  <desc id="description">Can every model caller be attributed and forced through the gateway? A caller presents its token to Azure API Management, where identity validation, token budgets, and logging apply; the gateway uses its own managed identity to call the Foundry backend. Restrict backend access to prevent bypass. Azure API Management (APIM) cannot control traffic that bypasses it. Caller authentication and gateway-to-model authorization are separate security planes.</desc>
+  <metadata>{"objective_id": "d3-o07", "subskill_ids": ["d3-o07-s01"], "source": "../../objective-atlas/d3-atlas.html#d3-o07"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o07 | Deploy a gateway for Foundry AI traffic</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Can every model caller be attributed and forced through the</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">gateway?</text>
+    <g role="img" aria-label="A caller presents its token to Azure API Management, where identity validation, token budgets, and logging apply; the gateway uses its own managed identity to call the Foundry backend. Restrict backend access to prevent bypass.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="103" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Caller identity</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Distinct token per</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">application</text>
+      <text x="300.0" y="192.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="103" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">AI Gateway</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Deploy routes;</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">validate; limit; log</text>
+      <text x="600.0" y="192.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="103" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Foundry backend</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Gateway identity +</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">network restriction</text>
+    </g>
+    <rect x="20" y="243.39999999999998" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="262.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Azure API Management (APIM) cannot control traffic that bypasses it.</text>
+    <text x="24" y="286.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Caller authentication and gateway-to-model authorization are separate</text>
+    <text x="24" y="310.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">security planes.</text>
+    <text x="24" y="349.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o07-s01 | Configure and deploy AI Gateway in Azure API Management for Microsoft</text>
+    <text x="24" y="370.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">Foundry</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/3-create-configure-ai-gateway/">
+      <text x="24" y="403.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: gateway deployment and routing</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/4-secure-monitor-ai-gateway-access/">
+      <text x="24" y="423.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Access and monitoring</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o07">
+      <text x="24" y="453.00000000000006" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="471.20000000000005" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

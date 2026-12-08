@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-labelledby="title description">
+  <title id="title">Private service access has separate DNS, path, and public-access checks</title>
+  <desc id="description">A client resolves the service name to its private endpoint and reaches the selected service subresource. Public network access must be checked separately.</desc>
+  <metadata>Original overview; checked 2026-12-07. Source: https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints . Detailed objective: ../objective-atlas/d2-atlas.html#d2-o02</metadata>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#176f45"/></marker>
+  </defs>
+  <rect width="720" height="280" rx="12" fill="#f0f8f3"/>
+  <g fill="#fff" stroke="#176f45" stroke-width="2">
+    <rect x="14" y="49" width="154" height="83" rx="8"/>
+    <rect x="234" y="49" width="208" height="83" rx="8"/>
+    <rect x="508" y="49" width="198" height="83" rx="8"/>
+  </g>
+  <g stroke="#176f45" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M168 90 H229"/><path d="M442 90 H503"/>
+  </g>
+  <rect x="234" y="178" width="472" height="59" rx="8" fill="#fff3e7" stroke="#a5490b" stroke-width="2"/>
+  <path d="M32 208 H209" stroke="#a5490b" stroke-width="3" stroke-dasharray="7 5"/>
+  <path d="M195 195 L220 220 M220 195 L195 220" stroke="#a5490b" stroke-width="4"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="20" text-anchor="middle" fill="#172b3a">
+    <text x="91" y="83">Client resolves</text><text x="91" y="110">service name</text>
+    <text x="338" y="83">Private endpoint</text><text x="338" y="110">private address</text>
+    <text x="607" y="83">Selected service</text><text x="607" y="110">subresource</text>
+    <text x="470" y="214">Disable public access separately</text>
+    <text x="360" y="265" font-size="17">A blob endpoint is not a file endpoint; authorization still applies.</text>
+  </g>
+</svg>
