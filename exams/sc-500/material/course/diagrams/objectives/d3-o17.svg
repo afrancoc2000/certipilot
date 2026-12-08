@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o17" viewBox="0 0 900 587">
+  <title id="title">d3-o17 | Configure server scanning and endpoint protection</title>
+  <desc id="description">Do you need known-weakness evidence or live attacker behavior? Defender Vulnerability Management compares installed software with known vulnerabilities, while Defender for Endpoint observes runtime behavior for endpoint detection and response. These independent evidence types meet in investigation and remediation. Endpoint detection and response (EDR) needs healthy endpoint integration. A vulnerability finding does not prove exploitation; a clean scan does not prove no runtime threat.</desc>
+  <metadata>{"objective_id": "d3-o17", "subskill_ids": ["d3-o17-s01", "d3-o17-s02"], "source": "../../objective-atlas/d3-atlas.html#d3-o17"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o17 | Configure server scanning and endpoint</text>
+    <text x="24" y="62.199999999999996" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">protection</text>
+    <text x="24" y="100.39999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Do you need known-weakness evidence or live attacker</text>
+    <text x="24" y="126.99999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">behavior?</text>
+    <g role="img" aria-label="Defender Vulnerability Management compares installed software with known vulnerabilities, while Defender for Endpoint observes runtime behavior for endpoint detection and response. These independent evidence types meet in investigation and remediation.">
+      <rect x="24.0" y="165.6" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Vulnerability</text>
+      <text x="150.0" y="217.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">scan</text>
+      <text x="150.0" y="245.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Software versions</text>
+      <text x="150.0" y="269.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">versus known</text>
+      <text x="150.0" y="293.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">weaknesses</text>
+      <text x="300.0" y="249.6" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="165.6" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Prioritized</text>
+      <text x="450.0" y="217.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">action</text>
+      <text x="450.0" y="245.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Patch exposure;</text>
+      <text x="450.0" y="269.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">investigate behavior</text>
+      <text x="600.0" y="249.6" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">←</text>
+      <rect x="624.0" y="165.6" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Endpoint sensor</text>
+      <text x="750.0" y="220.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Processes +</text>
+      <text x="750.0" y="244.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">connections + threat</text>
+      <text x="750.0" y="268.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">behavior</text>
+    </g>
+    <rect x="20" y="324.6" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="343.6" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Endpoint detection and response (EDR) needs healthy endpoint integration.</text>
+    <text x="24" y="367.40000000000003" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">A vulnerability finding does not prove exploitation; a clean scan does not</text>
+    <text x="24" y="391.20000000000005" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">prove no runtime threat.</text>
+    <text x="24" y="431.00000000000006" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o17-s01 | Configure vulnerability scanning in Defender for Servers</text>
+    <text x="24" y="452.00000000000006" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o17-s02 | Configure endpoint detection and response (EDR) in Defender for Servers</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/3-configure-vulnerability-scanning/">
+      <text x="24" y="485.00000000000006" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: vulnerability methods</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/4-configure-endpoint-agentless-scan-file-integrity-monitoring/">
+      <text x="24" y="504.6000000000001" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: endpoint integration</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o17">
+      <text x="24" y="534.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="552.4000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

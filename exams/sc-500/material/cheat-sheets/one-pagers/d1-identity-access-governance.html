@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SC-500 | D1 Identity, Access, and Governance</title>
+  <link rel="stylesheet" href="onepager.css">
+</head>
+<body class="theme-d1">
+<article class="sheet">
+  <header>
+    <h1>SC-500 | D1 - Identity, Access, and Governance | 20-25%</h1>
+    <p>Root question: which caller needs which operation, on which resource, for how long?</p>
+  </header>
+  <main>
+    <div class="column">
+      <section>
+        <h2>1. Conditions are not permissions [1, 2]</h2>
+        <p><b>Privileged Identity Management (PIM)</b> controls eligible-role activation: time, approval, justification.</p>
+        <p><b>Conditional Access</b> evaluates access signals and requirements. A permitted sign-in does not supply a missing resource role.</p>
+        <p><b>Multifactor authentication (MFA):</b> passwordless is not necessarily phishing-resistant. Authenticator phone sign-in can be relayed; passkeys bind proof to the legitimate origin. [7]</p>
+        <p class="trap">Combining Require MFA and Require authentication strength in one policy; choose one. Agent eligibility for Azure-resource roles is preview.</p>
+      </section>
+      <section>
+        <h2>2. Application identity and consent [1]</h2>
+        <p>Distinguish the app registration's definition from the enterprise application's tenant-local service principal.</p>
+        <p>Inspect OAuth permission grants and consent settings. An existing application is not proof its requested access is appropriate.</p>
+        <p class="root">Identify both the application and the resource whose permissions it requests.</p>
+      </section>
+      <section>
+        <h2>3. Managed identity lifecycle [3]</h2>
+        <p>The platform obtains tokens without application-managed credentials. The downstream resource still authorizes the caller.</p>
+        <p><b>System-assigned:</b> lifetime follows its resource. <b>User-assigned:</b> independent resource; can be reused.</p>
+        <p class="trap">Treating a token as permission to read every target.</p>
+      </section>
+    </div>
+    <div class="column">
+      <section>
+        <h2>4. Key Vault has two planes [4]</h2>
+        <p><b>Control plane:</b> create/configure the vault. <b>Data plane:</b> use keys, secrets, and certificates.</p>
+        <p>A management role does not automatically grant object access. Check the configured permission model: Azure role-based access control (RBAC) or legacy access policies.</p>
+        <p>Key Vault Purge Operator purges deleted vaults, not individual keys, secrets, or certificates.</p>
+        <p class="root">Network access and permission to retrieve a secret are independent gates.</p>
+      </section>
+      <section>
+        <h2>5. Object lifecycle and protection [1]</h2>
+        <p>Manage keys, secrets, and certificates according to the required operation and lifecycle.</p>
+        <p>Defender Cloud Security Posture Management (Defender CSPM) secret scanning identifies exposure. Defender for Key Vault provides workload protection.</p>
+        <p class="trap">Assuming discovery of a leaked secret means it has been rotated.</p>
+      </section>
+      <section>
+        <h2>6. Derive a role from the operation</h2>
+        <p>Compare the required action/data action with the role definition, then constrain scope.</p>
+        <p>A larger scope cannot add an action absent from the role. Manage Azure custom roles and Microsoft Entra custom roles in the correct authorization system.</p>
+      </section>
+    </div>
+    <div class="column">
+      <section>
+        <h2>7. Governance changes the right gate [5]</h2>
+        <p><b>RBAC:</b> who may perform an operation? <b>Azure Policy:</b> does configuration/action satisfy a rule?</p>
+        <p>Use a matching built-in policy or a justified custom definition. Assessment, blocking, and remediation depend on the effect and configuration.</p>
+        <p>Evaluate regulatory compliance and apply Defender for Cloud security standards and recommendations.</p>
+        <p class="trap">Equating an audit result with an automatically repaired resource.</p>
+      </section>
+      <section>
+        <h2>8. Protect change and recovery [1, 6]</h2>
+        <p><b>Resource locks:</b> protect management operations, not all data operations.</p>
+        <p><b>Azure Backup:</b> soft delete gives a recovery window; immutability protects retained points. Multi-User Authorization (MUA) with Resource Guard separates authority for protected changes.</p>
+        <p><b>Infrastructure as code:</b> deploy intended controls repeatably; verify effective behavior afterward.</p>
+      </section>
+      <section>
+        <h2>9. Least-privilege tie-break</h2>
+        <p>Name caller, resource, and operation; identify the access plane; select sufficient permissions; constrain scope and duration; test the exact permitted and forbidden actions.</p>
+        <p class="root">A working administrator role can still lose to a narrower sufficient role.</p>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Original review notes | Checked 2026-12-07 | Scope: <a href="../../../blueprint.json">SC-500 blueprint</a> | Summaries do not replace configuration documentation.</p>
+    <p>Sources: [1] <a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500">SC-500 outline</a>;
+      [2] <a href="https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure">PIM</a>;
+      [3] <a href="https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview">Managed identities</a>;
+      [4] <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide">Key Vault planes</a>;
+      [5] <a href="https://learn.microsoft.com/en-us/azure/governance/policy/overview">Azure Policy</a>.
+      [6] <a href="../../course/README.md">Official-course companion and cautions</a>.
+      [7] <a href="https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths">Authentication strengths</a>.
+      <a href="../../course/objective-atlas/d1-atlas.html">D1 diagrams</a> | <a href="../EXAM-DAY-CHEAT-SHEET.html">Full cheat sheet</a>.</p>
+  </footer>
+</article>
+</body>
+</html>

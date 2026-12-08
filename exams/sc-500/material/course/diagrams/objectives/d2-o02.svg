@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d2-o02" viewBox="0 0 900 700">
+  <title id="title">d2-o02 | Restrict storage network access</title>
+  <desc id="description">Which endpoint carries this request: public or service-specific private? A subnet using a service endpoint still reaches the Storage public endpoint. Its subnet rule, or another applicable public endpoint exception, must allow the source; data authorization is still required. Private DNS resolves Blob and File names to their respective approved private endpoints. A Blob private endpoint cannot carry the File service connection. Private endpoints do not close public access. Verify private name resolution and reachability, then disable public network access.</desc>
+  <metadata>{"objective_id": "d2-o02", "subskill_ids": ["d2-o02-s01"], "source": "../../objective-atlas/d2-atlas.html#d2-o02"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d2-o02 | Restrict storage network access</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which endpoint carries this request: public or</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">service-specific private?</text>
+    <g role="img" aria-label="A subnet using a service endpoint still reaches the Storage public endpoint. Its subnet rule, or another applicable public endpoint exception, must allow the source; data authorization is still required.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Public path</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">source</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Subnet service</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">endpoint or public</text>
+      <text x="150.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">source IP</text>
+      <text x="300.0" y="217.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Public firewall</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Default deny;</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">subnet/IP rules or</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">scoped exceptions</text>
+      <text x="600.0" y="217.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Authorization</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Still requires</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">separate data</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">permission</text>
+    </g>
+    <g role="img" aria-label="Private DNS resolves Blob and File names to their respective approved private endpoints. A Blob private endpoint cannot carry the File service connection.">
+      <rect x="24.0" y="303.4" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="330.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Private DNS</text>
+      <text x="150.0" y="358.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Blob/File name →</text>
+      <text x="150.0" y="382.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">matching private IP</text>
+      <text x="300.0" y="387.4" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="303.4" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="330.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Separate</text>
+      <text x="450.0" y="355.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">endpoints</text>
+      <text x="450.0" y="383.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Approved blob</text>
+      <text x="450.0" y="407.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">endpoint ≠ file</text>
+      <text x="450.0" y="431.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">endpoint</text>
+      <text x="600.0" y="387.4" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="303.4" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="330.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Correct service</text>
+      <text x="750.0" y="358.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Private path</text>
+      <text x="750.0" y="382.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">bypasses public</text>
+      <text x="750.0" y="406.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">firewall</text>
+    </g>
+    <rect x="20" y="462.4" width="860" height="61.6" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="481.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Private endpoints do not close public access. Verify private name</text>
+    <text x="24" y="505.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">resolution and reachability, then disable public network access.</text>
+    <text x="24" y="545.0" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o02-s01 | Configure Azure Storage firewall rules</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/configure-network-security-azure-storage/5-implement-private-endpoints/">
+      <text x="24" y="578.0" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: storage endpoints</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-network-security">
+      <text x="24" y="597.6" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Firewall rules</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints">
+      <text x="24" y="617.2" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Private endpoint behavior</text>
+    </a>
+    <a href="../../objective-atlas/d2-atlas.html#d2-o02">
+      <text x="24" y="646.8000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="665.0000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

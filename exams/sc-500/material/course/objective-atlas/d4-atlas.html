@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SC-500 | D4 Objective Atlas</title>
+  <link rel="stylesheet" href="atlas.css">
+</head>
+<body>
+<article class="page">
+  <header><h1>SC-500 | D4 Security posture and monitoring</h1><p>Original diagrams | Checked 2026-12-07 | page 1 of 5</p></header>
+  <main class="grid">
+    <figure class="objective" id="d4-o01" data-objective="d4-o01" data-checked="2026-12-07">
+      <h2>d4-o01 · Find cloud posture risks</h2>
+      <p class="root">Which connected weaknesses make a valuable target reachable?</p>
+      <div class="diagram" role="img" aria-label="An exposed entry point connects through an exploitable weakness to a valuable target; interrupting a shared choke point can break several paths.">
+        <div class="node"><strong>Entry point</strong>External exposure supplies a route</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Weakness + access</strong>Exploitation or permissions extend the route</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Critical target</strong>Break a shared choke point to interrupt paths</div>
+      </div>
+      <p class="trap">Cloud Security Posture Management (CSPM) prioritizes exposure, not proof of an active attack. Empty paths do not prove zero risk; verify feature prerequisites/status.</p>
+      <ul class="subskills"><li data-subskill="d4-o01-s01">Identify security risks with Defender CSPM</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/identify-security-risks-posture-management/4-identify-attack-paths-choke-points/">Course: attack paths</a> · <a href="../README.md">Availability caution</a></p>
+    </figure>
+    <figure class="objective" id="d4-o02" data-objective="d4-o02" data-checked="2026-12-07">
+      <h2>d4-o02 · Assess framework compliance</h2>
+      <p class="root">Which resource evidence supports each assigned control?</p>
+      <div class="diagram" role="img" aria-label="A standard assigned to scope defines controls; resource assessments supply evidence for control gaps and remediation.">
+        <div class="node"><strong>Assigned standard</strong>Scope determines resources evaluated</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Control assessments</strong>Resource configuration supplies evidence</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Gap → remediation</strong>Correct the underlying failing configuration</div>
+      </div>
+      <p class="trap">A compliance dashboard assesses supported controls; it is not runtime detection or independent certification of every obligation.</p>
+      <ul class="subskills"><li data-subskill="d4-o02-s01">Evaluate compliance against security frameworks with Defender for Cloud</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/evaluate-regulatory-compliance/2-understand-compliance-standards-controls/">Course: standards and controls</a></p>
+    </figure>
+    <figure class="objective" id="d4-o03" data-objective="d4-o03" data-checked="2026-12-07">
+      <h2>d4-o03 · Activate workload protection plans</h2>
+      <p class="root">What protection actually reaches this workload?</p>
+      <div class="diagram" role="img" aria-label="A workload-specific plan and supported scope enable protection components; their coverage supplies workload threat signals distinct from posture findings.">
+        <div class="node"><strong>Plan + scope</strong>Select protection for the workload type</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Protection coverage</strong>Required components and settings must apply</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Threat signals</strong>Investigate workload activity, not just configuration</div>
+      </div>
+      <p class="trap">Posture visibility does not enable every threat plan. Check supported resource scope, plan-specific prerequisites, exclusions, and actual coverage.</p>
+      <ul class="subskills"><li data-subskill="d4-o03-s01">Enable and configure Defender for Cloud workload protection plans</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/enable-configure-workload-protection-plans/3-enable-plans-environment-settings/">Course: plan enablement</a> · <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction">Product: posture/protection distinction (reused)</a></p>
+    </figure>
+    <figure class="objective" id="d4-o04" data-objective="d4-o04" data-checked="2026-12-07">
+      <h2>d4-o04 · Connect hybrid and external cloud environments</h2>
+      <p class="root">Can Defender read configuration, and can protection reach the workload?</p>
+      <div class="diagram" role="img" aria-label="AWS or GCP connector permissions allow cloud configuration into posture assessment. Hybrid machine registration provides a separate management path whose protection coverage must be verified.">
+        <div class="node"><strong>AWS / GCP</strong>Connector + provider permissions expose configuration</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Posture inventory</strong>Assess discovered cloud resources</div>
+      </div>
+      <div class="diagram" role="img" aria-label="Hybrid machines connect through Azure Arc; selected plans and their prerequisites determine actual protection, not registration alone.">
+        <div class="node"><strong>Hybrid machines</strong>Azure Arc connects machine management</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Protection path</strong>Validate selected plans and workload prerequisites</div>
+      </div>
+      <p class="trap">A connector record is not proof every workload is protected. Do not generalize one machine onboarding route to every plan.</p>
+      <ul class="subskills"><li data-subskill="d4-o04-s01">Connect hybrid environments to Defender for Cloud</li><li data-subskill="d4-o04-s02">Connect Amazon Web Services (AWS) to Defender for Cloud</li><li data-subskill="d4-o04-s03">Connect Google Cloud Platform (GCP) to Defender for Cloud</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/connect-hybrid-multicloud-environments-defender/2-explore-multicloud-connectivity-model/">Course: connectivity layers</a> · AWS: Amazon Web Services; GCP: Google Cloud Platform.</p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> · <a href="../VISUAL-COVERAGE.html">Visual coverage</a> · Simplified mechanisms, not production architectures. Feature status and workload prerequisites differ; inclusion in the blueprint does not establish universal availability.</footer>
+</article>
+<article class="page">
+  <header><h1>SC-500 | D4 Exposure and collection foundations</h1><p>Original diagrams | Checked 2026-12-07 | page 2 of 5</p></header>
+  <main class="grid">
+    <figure class="objective" id="d4-o05" data-objective="d4-o05" data-checked="2026-12-07">
+      <h2>d4-o05 · Configure VM vulnerability management</h2>
+      <p class="root">Is this virtual machine actually being assessed?</p>
+      <div class="diagram" role="img" aria-label="Defender Vulnerability Management agent-based scanning requires Defender for Servers Plan 1 or 2; agentless scanning requires Servers Plan 2 or Defender CSPM. Supported and included machines produce findings for remediation.">
+        <div class="node"><strong>Scan entitlement</strong>Agent: Servers P1/P2<br>Agentless: P2 or CSPM</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Machine coverage</strong>Supported, configured, not excluded from scanning</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Findings → fixes</strong>Remediate vulnerable software, not an active attack</div>
+      </div>
+      <p class="trap">Plan 1 does not by itself entitle agentless scanning. Scanner deployment: Owner at resource group; findings: Security Reader. Check support/configuration and exclusions.</p>
+      <ul class="subskills"><li data-subskill="d4-o05-s01">Configure Microsoft Defender Vulnerability Management settings for Azure VMs</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/configure-defender-vulnerability-management/3-configure-vulnerability-scanning-azure-vms/">Course</a> · <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/deploy-vulnerability-assessment-defender-vulnerability-management">Product: scan prerequisites</a> · <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/exclude-machines-agentless-scanning">Exclusions</a>. P1/P2: Plan 1/2; VM: virtual machine.</p>
+    </figure>
+    <figure class="objective" id="d4-o06" data-objective="d4-o06" data-checked="2026-12-07">
+      <h2>d4-o06 · Discover external attack surface gaps</h2>
+      <p class="root">What can an outsider discover beyond the assets we already inventory?</p>
+      <div class="diagram" role="img" aria-label="Known seeds lead recursive discovery through public domain, certificate, and registration relationships; discovered external assets and weaknesses reveal coverage gaps.">
+        <div class="node"><strong>Known seeds</strong>Domains, addresses, ownership clues</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Recursive discovery</strong>Public relationships reveal further assets</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>External exposure</strong>Review assets, vulnerabilities, protection gaps</div>
+      </div>
+      <p class="trap">External Attack Surface Management (EASM) finds outside-in exposure; internal cloud inventory alone cannot reveal every unknown external asset. Review discovered ownership before acting.</p>
+      <ul class="subskills"><li data-subskill="d4-o06-s01">Discover unprotected assets with Microsoft Defender External Attack Surface Management (EASM)</li><li data-subskill="d4-o06-s02">Discover vulnerabilities with Defender EASM</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/discover-external-assets-vulnerabilities/3-discover-assets-recursive-discovery/">Course: recursive discovery</a> · <a href="../../cheat-sheets/EXAM-DAY-CHEAT-SHEET.md">Reused external-vulnerability scope</a></p>
+    </figure>
+    <figure class="objective" id="d4-o07" data-objective="d4-o07" data-checked="2026-12-07">
+      <h2>d4-o07 · Provision Sentinel collection workspaces</h2>
+      <p class="root">Where will a connected source's evidence become available?</p>
+      <div class="diagram" role="img" aria-label="Source connectors deliver evidence to a chosen Log Analytics workspace with Sentinel enabled; authorized investigators query the arriving records.">
+        <div class="node"><strong>Connected source</strong>Connector routes events to the chosen destination</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Workspace + Sentinel</strong>Create Log Analytics workspace; enable Sentinel on it</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Investigation</strong>Authorized access to arriving records</div>
+      </div>
+      <p class="trap">Workspace region determines stored log location; changing region requires a new workspace. Enabling Sentinel does not configure every source connector.</p>
+      <ul class="subskills"><li data-subskill="d4-o07-s01">Create Microsoft Sentinel workspaces</li><li data-subskill="d4-o07-s02">Connect workspaces in Microsoft Sentinel</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/create-manage-azure-sentinel-workspaces/3-create-azure-sentinel-workspace/">Course: create workspace and add Sentinel</a></p>
+    </figure>
+    <figure class="objective" id="d4-o08" data-objective="d4-o08" data-checked="2026-12-07">
+      <h2>d4-o08 · Authorize Sentinel operators</h2>
+      <p class="root">Which operation must this identity be allowed to perform?</p>
+      <div class="diagram" role="img" aria-label="For Sentinel SIEM Azure roles, Reader permits viewing evidence; Responder adds incident management; Contributor adds content changes. These cumulative grants do not replace separate playbook permissions.">
+        <div class="node"><strong>Sentinel Reader</strong>View evidence at assigned scope</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Responder adds</strong>Manage incidents, not content authoring</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Contributor adds</strong>Create/edit resources and manage solutions</div>
+      </div>
+      <p class="trap">SIEM Azure role inheritance is not a target-action grant. Playbook invocation, workflow identity permissions, and data lake role requirements are separate boundaries.</p>
+      <ul class="subskills"><li data-subskill="d4-o08-s01">Assign Microsoft Sentinel roles</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/create-manage-azure-sentinel-workspaces/5-understand-azure-sentinel-permissions-roles/">Course: roles</a> · <a href="https://learn.microsoft.com/en-us/azure/sentinel/roles">Product: role boundaries</a> · <a href="https://learn.microsoft.com/en-us/azure/sentinel/automation/run-playbooks">Playbook authorization</a></p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> · <a href="../VISUAL-COVERAGE.html">Visual coverage</a> · Simplified mechanisms, not production architectures. Product scanning entitlements take precedence over the course's overbroad integrated-scanning table.</footer>
+</article>
+<article class="page">
+  <header><h1>SC-500 | D4 Follow the event, not the installation badge</h1><p>Original diagrams | Checked 2026-12-07 | page 3 of 5</p></header>
+  <main class="grid">
+    <figure class="objective" id="d4-o09" data-objective="d4-o09" data-checked="2026-12-07">
+      <h2>d4-o09 · Deploy packaged Sentinel content</h2>
+      <p class="root">Does installed content have the data it needs?</p>
+      <div class="diagram" role="img" aria-label="A Content Hub solution supplies packaged content; an independently configured source connection must deliver events before content can use them.">
+        <div class="node"><strong>Content Hub solution</strong>Installs reusable packaged content</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Source connection</strong>Configure collection, not just the package</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Content + events</strong>Use content with actual ingested evidence</div>
+      </div>
+      <p class="trap">The arrow is a dependency, not automatic activation: installing a solution does not prove its connector is configured or its source is sending.</p>
+      <ul class="subskills"><li data-subskill="d4-o09-s01">Implement and use Microsoft Sentinel content hub solutions</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/manage-content-microsoft-sentinel/2-use-solutions-from-content-hub/">Course: packaged content</a> · <a href="https://learn.microsoft.com/en-us/training/modules/connect-microsoft-services-to-azure-sentinel/6-connect-azure-activity-connector/">Course: install, then connect</a></p>
+    </figure>
+    <figure class="objective" id="d4-o10" data-objective="d4-o10" data-checked="2026-12-07">
+      <h2>d4-o10 · Ingest Azure resource data</h2>
+      <p class="root">Which configured route carries this resource's events?</p>
+      <div class="diagram" role="img" aria-label="For the Azure Activity connector, subscription activity is streamed to the chosen Log Analytics workspace through Azure Policy assignment; remediation applies the configuration to existing resources.">
+        <div class="node"><strong>Azure Activity</strong>Subscription management/activity events</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Policy assignment</strong>Set destination; remediate existing resources</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Workspace records</strong>Connector pipeline delivers activity evidence</div>
+      </div>
+      <p class="trap">Azure Activity setup requires subscription Owner in this procedure. This management-activity route is not every resource's diagnostic-log route; inspect each connector's permissions.</p>
+      <ul class="subskills"><li data-subskill="d4-o10-s01">Configure and use Microsoft data connectors for Azure resources</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/connect-microsoft-services-to-azure-sentinel/6-connect-azure-activity-connector/">Course: Azure Activity pipeline</a> · <a href="https://learn.microsoft.com/en-us/azure/sentinel/roles">Product: connector permissions</a></p>
+    </figure>
+    <figure class="objective" id="d4-o11" data-objective="d4-o11" data-checked="2026-12-07">
+      <h2>d4-o11 · Collect syslog and normalized security events</h2>
+      <p class="root">Which syslog / Common Event Format (CEF) hop needs encryption?</p>
+      <div class="diagram" role="img" aria-label="A syslog or Common Event Format source sends messages to the Linux syslog daemon over a separately secured incoming hop; Azure Monitor Agent and its data collection rule forward selected messages to the workspace.">
+        <div class="node"><strong>Syslog / CEF source</strong>Secure incoming transport with TLS when required</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Linux syslog daemon</strong>Receives the source messages</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>AMA + collection rule</strong>Facility/severity filters select workspace events</div>
+      </div>
+      <p class="trap">Secure onward transport does not encrypt the incoming hop. Verify source/daemon Transport Layer Security (TLS), event format, and arrival independently.</p>
+      <ul class="subskills"><li data-subskill="d4-o11-s01">Implement and configure syslog collection</li><li data-subskill="d4-o11-s02">Implement and configure Common Event Format (CEF) collection</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/connect-common-event-format-logs-to-azure-sentinel/2-plan-for-common-event-format-cef-connector">Course: CEF topology (same-session facts)</a> · <a href="https://learn.microsoft.com/en-us/azure/sentinel/connect-cef-syslog-ama">Product: AMA, filters, TLS hop</a>. AMA: Azure Monitor Agent.</p>
+    </figure>
+    <figure class="objective" id="d4-o12" data-objective="d4-o12" data-checked="2026-12-07">
+      <h2>d4-o12 · Collect Windows security telemetry</h2>
+      <p class="root">Which events follow the direct or forwarded collection route?</p>
+      <div class="diagram" role="img" aria-label="The Windows Security Events via AMA connector uses a data collection rule to filter source Security logs into SecurityEvent.">
+        <div class="node"><strong>Security log</strong>Source Windows host</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>AMA + DCR</strong>Rule filters events at source</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>SecurityEvent</strong>Direct security connector destination</div>
+      </div>
+      <div class="diagram" role="img" aria-label="Windows Event Forwarding sends source events to a Windows Event Collection machine running AMA; its collection rule sends forwarded events to WindowsEvent, not SecurityEvent.">
+        <div class="node"><strong>WEF sources</strong>Forward host events</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>WEC + AMA</strong>Collector's DCR selects forwarded events</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>WindowsEvent</strong>Forwarded connector destination</div>
+      </div>
+      <p class="trap">Rules querying SecurityEvent miss WindowsEvent-only data. Non-Azure AMA hosts need Arc. WEF: Windows Event Forwarding; WEC: Windows Event Collection; DCR: data collection rule.</p>
+      <ul class="subskills"><li data-subskill="d4-o12-s01">Implement and configure Windows Security event collection with data collection rules</li><li data-subskill="d4-o12-s02">Implement and configure Windows Event Forwarding (WEF) collection</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/connect-windows-hosts-to-azure-sentinel/2a-configure-data-collection-rules/">Course: DCR</a> · <a href="https://learn.microsoft.com/en-us/azure/sentinel/connect-services-windows-based">Product: direct/WEF prerequisites and tables</a></p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> · <a href="../VISUAL-COVERAGE.html">Visual coverage</a> · Simplified mechanisms, not production architectures. Collection format, transport security, destination table, and permission to respond are independent boundaries.</footer>
+</article>
+<article class="page">
+  <header><h1>SC-500 | D4 Evidence lifetime and authorized action</h1><p>Original diagrams | Checked 2026-12-07 | page 4 of 5</p></header>
+  <main class="grid">
+    <figure class="objective" id="d4-o13" data-objective="d4-o13" data-checked="2026-12-07">
+      <h2>d4-o13 · Store custom ingested log data</h2>
+      <p class="root">Where can this custom record land in a usable shape?</p>
+      <div class="diagram" role="img" aria-label="An authorized Logs Ingestion API caller sends JSON matching the data collection rule input; the rule transforms and routes it into an existing custom table with a matching destination schema.">
+        <div class="node"><strong>Authorized API caller</strong>JSON matches the DCR input stream</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>DCR transformation</strong>Convert fields; route to the target workspace</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Custom table _CL</strong>Existing schema matches transformation output</div>
+      </div>
+      <p class="trap">An empty table proves no ingestion. Use a DCR ingestion endpoint, or a data collection endpoint for Private Link/older rules; a separate endpoint is not universally required.</p>
+      <ul class="subskills"><li data-subskill="d4-o13-s01">Create workspace custom log tables for ingested data</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/manage-data-storage-audit-logs-sentinel/2-create-custom-log-tables/">Course: schema</a> · <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/logs/logs-ingestion-api-overview">Product: endpoint, identity, DCR routing</a>. API: application programming interface.</p>
+    </figure>
+    <figure class="objective" id="d4-o14" data-objective="d4-o14" data-checked="2026-12-07">
+      <h2>d4-o14 · Automate Sentinel response workflows</h2>
+      <p class="root">Who may invoke the workflow, and who may change its target?</p>
+      <div class="diagram" role="img" aria-label="An incident trigger satisfying automation-rule conditions can invoke an authorized playbook; the workflow still requires separate permission for the target action.">
+        <div class="node"><strong>Trigger + conditions</strong>Automation rule chooses incident handling</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Authorized invocation</strong>Run the selected playbook workflow</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Target authorization</strong>Workflow identity must be allowed to act</div>
+      </div>
+      <p class="trap">Sentinel connector playbooks use Azure Logic Apps; Defender generated playbooks are a different family. A trigger or successful sign-in does not prove a response succeeded.</p>
+      <ul class="subskills"><li data-subskill="d4-o14-s01">Implement Microsoft Sentinel automation rules</li><li data-subskill="d4-o14-s02">Implement Microsoft Sentinel playbooks</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/azure/sentinel/automate-incident-handling-with-automation-rules">Product: rule triggers, conditions, actions</a> · <a href="https://learn.microsoft.com/en-us/azure/sentinel/automation/run-playbooks">Product: playbook permissions and families</a></p>
+    </figure>
+    <figure class="objective" id="d4-o15" data-objective="d4-o15" data-checked="2026-12-07">
+      <h2>d4-o15 · Set Sentinel data retention</h2>
+      <p class="root">Will the intended evidence still exist when we need it?</p>
+      <div class="diagram" role="img" aria-label="For Log Analytics Analytics-plan tables, workspace defaults or table overrides set analytics retention; total retention can extend data lifetime into long-term storage, retrieved through search jobs after analytics retention.">
+        <div class="node"><strong>Analytics retention</strong>Workspace default unless table overrides it</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Total retention</strong>Longer lifetime preserves older evidence</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Long-term retrieval</strong>Search jobs recover older Analytics records</div>
+      </div>
+      <p class="trap">Table plans differ: Basic queries cover 30 days; Auxiliary stays queryable through total retention. Increasing retention cannot resurrect already removed data. Do not copy the course's eight-day Basic claim.</p>
+      <ul class="subskills"><li data-subskill="d4-o15-s01">Implement retention in Microsoft Sentinel data stores</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/manage-data-storage-audit-logs-sentinel/3-implement-data-retention/">Course: retention goals</a> · <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/logs/data-retention-configure">Product: current table retention/query behavior</a></p>
+    </figure>
+    <figure class="objective" id="d4-o16" data-objective="d4-o16" data-checked="2026-12-07">
+      <h2>d4-o16 · Investigate Purview audit activity</h2>
+      <p class="root">Is the requested audit evidence available in the requested surface?</p>
+      <div class="diagram" role="img" aria-label="Supported user and administrator activity produces retained Purview Audit records when auditing is enabled; an authorized investigator uses the Defender portal Audit search with user, activity, and time filters to locate matching operations.">
+        <div class="node"><strong>Purview Audit</strong>Enabled auditing + supported, retained activity</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Defender Audit search</strong>Authorized user applies activity/time/user filters</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Matching records</strong>Who did what, when, to which object?</div>
+      </div>
+      <p class="trap">Verify portal permissions, audit enablement, licensed activity coverage, and retained time range. Native Audit search is not synonymous with a Sentinel OfficeActivity query.</p>
+      <ul class="subskills"><li data-subskill="d4-o16-s01">Query Microsoft Purview Audit in Defender XDR</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/manage-data-storage-audit-logs-sentinel/5-query-purview-audit/">Course</a> · <a href="https://learn.microsoft.com/en-us/defender-office-365/audit-log-search-defender-portal">Product: Defender Audit surface/permissions</a> · <a href="https://learn.microsoft.com/en-us/purview/audit-search">Audit enablement and retention</a></p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> · <a href="../VISUAL-COVERAGE.html">Visual coverage</a> · Simplified mechanisms, not production architectures. Current product documentation overrides course endpoint/retention simplifications; native Audit and ingested Sentinel evidence have different access paths.</footer>
+</article>
+<article class="page">
+  <header><h1>SC-500 | D4 Security Copilot governance boundaries</h1><p>Original diagrams | Checked 2026-12-07 | page 5 of 5</p></header>
+  <main class="grid">
+    <figure class="objective" id="d4-o17" data-objective="d4-o17" data-checked="2026-12-07">
+      <h2>d4-o17 · Configure Security Copilot workspaces</h2>
+      <p class="root">Where does the request run, and whose capacity does it consume?</p>
+      <div class="diagram" role="img" aria-label="Integrated product requests route to the assigned Security Copilot workspace; access and workspace settings govern use, and associated Security Compute Unit capacity powers execution.">
+        <div class="node"><strong>Product request</strong>Tenant routing selects its assigned workspace</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Copilot workspace</strong>Access, storage geography, plugins, sharing</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Associated capacity</strong>Security Compute Units power execution</div>
+      </div>
+      <p class="trap">Choose storage geography before creation; it is immutable. Routed users still need workspace access. Storage location and prompt-evaluation location are distinct settings.</p>
+      <ul class="subskills"><li data-subskill="d4-o17-s01">Configure Microsoft Security Copilot workspaces</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/configure-security-copilot-workspaces/3-create-workspace/">Course: capacity/geography</a> · <a href="https://learn.microsoft.com/en-us/training/modules/configure-security-copilot-workspaces/5-assign-workspaces-integrated-agents/">Course: product request routing</a></p>
+    </figure>
+    <figure class="objective" id="d4-o18" data-objective="d4-o18" data-checked="2026-12-07">
+      <h2>d4-o18 · Control Security Copilot authorization</h2>
+      <p class="root">Which permission authorizes this exact use or action?</p>
+      <div class="diagram" role="img" aria-label="Workspace Owner manages settings and access while Contributor uses Copilot; Microsoft plugins access data on behalf of the user under separate service roles, and target actions still need authorization.">
+        <div class="node"><strong>Workspace role</strong>Owner: settings/access<br>Contributor: use/sessions</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Microsoft plugin</strong>On-behalf-of user access; service roles gate data</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Authorized action</strong>Target operation needs its own permission</div>
+      </div>
+      <p class="trap">Copilot roles grant platform access, not security-data access. Azure roles govern capacity/resources separately. Tenant-wide audit logging is an exception to workspace-scoped settings.</p>
+      <ul class="subskills"><li data-subskill="d4-o18-s01">Manage Security Copilot permissions</li><li data-subskill="d4-o18-s02">Manage Security Copilot roles</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/configure-security-copilot-workspaces/4-configure-workspace-access-settings/">Course: workspace roles</a> · <a href="https://learn.microsoft.com/en-us/copilot/security/authentication">Product: Copilot versus source/resource roles</a></p>
+    </figure>
+    <figure class="objective" id="d4-o19" data-objective="d4-o19" data-checked="2026-12-07">
+      <h2>d4-o19 · Extend Security Copilot with plugins</h2>
+      <p class="root">Are we enabling private use or publishing access more broadly?</p>
+      <div class="diagram" role="img" aria-label="Allowing Owners and Contributors to add private plugins unlocks a separate organization-scope publication control; that control determines who may make a plugin available organization-wide.">
+        <div class="node"><strong>User-scope permission</strong>Owners + Contributors may add private plugins</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Unlock publication gate</strong>Choose Owners only or Owners + Contributors</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Organization reach</strong>Only permitted publishers share broadly</div>
+      </div>
+      <p class="trap">Private testing need not permit contributor publication: keep the second gate Owners only. Enabled plugins can still need per-user setup and source permissions.</p>
+      <ul class="subskills"><li data-subskill="d4-o19-s01">Enable and configure Security Copilot plugins</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/manage-plugins-agents-security-copilot/2-configure-plug-in-settings">Course: governance dependency</a> · <a href="https://learn.microsoft.com/en-us/copilot/security/manage-plugins">Product: publication, enablement, per-user setup</a></p>
+    </figure>
+    <figure class="objective" id="d4-o20" data-objective="d4-o20" data-checked="2026-12-07">
+      <h2>d4-o20 · Configure Security Copilot agents</h2>
+      <p class="root">What can this enabled agent read or do?</p>
+      <div class="diagram" role="img" aria-label="A Microsoft-built agent runs with a created agent identity or existing user; its trigger, permissions, products and plugins govern execution in the workspace.">
+        <div class="node"><strong>Microsoft agent</strong>Agent identity or existing user</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Setup gates</strong>Trigger, permissions, products, plugins</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Workspace run</strong>Consumes workspace capacity</div>
+      </div>
+      <div class="diagram" role="img" aria-label="For a partner agent from Security Store, acquire the offering; Microsoft product data access needs Global Administrator approval; finish setup using an existing user and configure dependent plugins.">
+        <div class="node"><strong>Store partner agent</strong>Acquire offering/subscription</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Consent gate</strong>Microsoft product access needs admin approval</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Existing user setup</strong>Configure trigger + dependent plugins</div>
+      </div>
+      <p class="trap">Partner Microsoft-data consent needs Global Administrator; not every agent needs it. Store subscriptions and compute billing are separate. Check each agent's prerequisites/status.</p>
+      <ul class="subskills"><li data-subskill="d4-o20-s01">Enable and configure Microsoft agents in Security Copilot</li><li data-subskill="d4-o20-s02">Enable and configure Security Store agents in Security Copilot</li></ul>
+      <p class="sources">Course: <a href="https://learn.microsoft.com/en-us/training/modules/manage-plugins-agents-security-copilot/3-discover-set-up-microsoft-agents/">Microsoft</a>, <a href="https://learn.microsoft.com/en-us/training/modules/manage-plugins-agents-security-copilot/4-acquire-configure-partner-agents/">partner</a> · Product: <a href="https://learn.microsoft.com/en-us/copilot/security/agents-manage">agent setup/consent</a>, <a href="https://learn.microsoft.com/en-us/copilot/security/security-store-integration">Store/configuration/billing</a>.</p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> · <a href="../VISUAL-COVERAGE.html">Visual coverage</a> · Simplified mechanisms, not production architectures. Some agent documentation covers prerelease capabilities; verify the selected agent rather than assuming universal availability. All diagrams are original.</footer>
+</article>
+</body>
+</html>

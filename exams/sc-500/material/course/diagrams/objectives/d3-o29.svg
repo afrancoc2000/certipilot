@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o29" viewBox="0 0 900 554">
+  <title id="title">d3-o29 | Enforce back-end API protection</title>
+  <desc id="description">Does the caller have API permission, and can the backend trust the gateway? API Management validates the caller token's signature, issuer, audience, lifetime, and permission claims at the intended policy scope; it separately authenticates to the backend using a managed identity or client certificate over a restricted network path. A subscription key proves possession, not caller identity. Token validity alone is not operation permission. Backend authentication and origin restrictions must reject callers bypassing the gateway.</desc>
+  <metadata>{"objective_id": "d3-o29", "subskill_ids": ["d3-o29-s01"], "source": "../../objective-atlas/d3-atlas.html#d3-o29"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o29 | Enforce back-end API protection</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Does the caller have API permission, and can the backend</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">trust the gateway?</text>
+    <g role="img" aria-label="API Management validates the caller token's signature, issuer, audience, lifetime, and permission claims at the intended policy scope; it separately authenticates to the backend using a managed identity or client certificate over a restricted network path.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Caller → gateway</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Signature, issuer,</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">audience, expiry</text>
+      <text x="300.0" y="217.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">API policy</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Required claims +</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">limits + intended</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">scope</text>
+      <text x="600.0" y="217.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Gateway →</text>
+      <text x="750.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">backend</text>
+      <text x="750.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Separate</text>
+      <text x="750.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">identity/certificate</text>
+      <text x="750.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">+ private path</text>
+    </g>
+    <rect x="20" y="292.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="311.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">A subscription key proves possession, not caller identity. Token validity</text>
+    <text x="24" y="335.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">alone is not operation permission. Backend authentication and origin</text>
+    <text x="24" y="359.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">restrictions must reject callers bypassing the gateway.</text>
+    <text x="24" y="398.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o29-s01 | Implement API Management security policies for back-end API protection</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-application-interface-security-management/2-configure-authentication-authorization-policies/">
+      <text x="24" y="431.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: token and claim validation</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-application-interface-security-management/4-secure-management-back-end-connections/">
+      <text x="24" y="451.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: backend certificate trust</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/4-secure-monitor-ai-gateway-access/">
+      <text x="24" y="471.00000000000006" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Managed backend identity</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o29">
+      <text x="24" y="500.6000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="518.8000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

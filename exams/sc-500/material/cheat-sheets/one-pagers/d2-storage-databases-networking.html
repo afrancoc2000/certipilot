@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SC-500 | D2 Storage, Databases, and Networking</title>
+  <link rel="stylesheet" href="onepager.css">
+</head>
+<body class="theme-d2">
+<article class="sheet">
+  <header>
+    <h1>SC-500 | D2 - Storage, Databases, and Networking | 25-30%</h1>
+    <p>Root question: where does the request travel, and which identity may use the data?</p>
+  </header>
+  <main>
+    <div class="column">
+      <section>
+        <h2>1. Connectivity is not authorization [1, 2]</h2>
+        <p>Trace name resolution, destination, route, filtering, service-network settings, and data authorization.</p>
+        <p>This is a diagnostic checklist, not a universal processing order.</p>
+        <p class="root">The correct data role cannot repair the wrong destination address.</p>
+      </section>
+      <section>
+        <h2>2. Storage needs separate controls [2]</h2>
+        <p>Configure account security, firewall rules, and access policies/authorization independently.</p>
+        <p>Stored access policies constrain service shared access signatures (SAS), not account/user-delegation SAS. Allowed networks still need authorization. [6]</p>
+        <p>Defender malware scanning does not hold uploads until clean; act on scan results before downstream use. [7]</p>
+        <p class="trap">Fixing a denied network source by granting a broader data role.</p>
+      </section>
+      <section>
+        <h2>3. SQL: prevent, record, detect [1, 5]</h2>
+        <p>Encryption at rest protects files; Always Encrypted protects columns at the client. Row security filters rows; masking redacts results, not stored values. Privileged/UNMASK readers bypass masks. [8]</p>
+        <p>Database and Managed Instance auditing have different setup paths: blob archive, Log Analytics, or Event Hubs. Verify delivery and retention; enable matching Defender protection. [5, 9]</p>
+        <p class="root">Masking and auditing do not deny an authorized query.</p>
+      </section>
+    </div>
+    <div class="column">
+      <section>
+        <h2>4. Traffic filters versus grouping [3]</h2>
+        <p><b>Network security groups (NSGs)</b> filter traffic.</p>
+        <p><b>Application security groups (ASGs)</b> group workload interfaces for use in security rules.</p>
+        <p>Subnet and interface NSGs must both allow the flow. ASGs select interfaces; a group is not itself a firewall.</p>
+      </section>
+      <section>
+        <h2>5. Choose the network boundary [1]</h2>
+        <p><b>Azure Virtual Network Manager:</b> centrally configured network access policy.</p>
+        <p><b>Azure Virtual WAN:</b> managed wide-area connectivity and its security configuration.</p>
+        <p><b>Virtual private network (VPN):</b> secure the required connection.</p>
+        <p><b>Microsoft Entra Private Access:</b> identity-centric private-resource access.</p>
+        <p class="trap">Treating similarly named private-access products as interchangeable.</p>
+      </section>
+      <section>
+        <h2>6. Private endpoint: consumer side [4]</h2>
+        <p>A private endpoint uses a private address in the consumer's virtual network to reach a Private Link resource.</p>
+        <p>Check connection approval, the exact subresource, and Domain Name System (DNS) resolution.</p>
+        <p>Blob and file access require their respective storage private endpoints.</p>
+        <p class="root">A private address is useful only when the client resolves and reaches it.</p>
+      </section>
+    </div>
+    <div class="column">
+      <section>
+        <h2>7. Private Link service: provider side [4]</h2>
+        <p>Publish your service for private consumption through a Private Link service. The consumer connects through a private endpoint.</p>
+        <p>Verify public-network access separately for the target service. Creating a private endpoint alone does not prove that the public route is disabled.</p>
+      </section>
+      <section>
+        <h2>8. Enforce versus diagnose [1]</h2>
+        <p><b>Azure Firewall:</b> centralized traffic filtering/inspection.</p>
+        <p><b>Azure Network Watcher:</b> diagnostics to evaluate effective security rules and troubleshoot the path.</p>
+        <p class="trap">Selecting a diagnostic tool when the requirement is to enforce a traffic restriction.</p>
+      </section>
+      <section>
+        <h2>9. Evidence-driven troubleshooting</h2>
+        <ol>
+          <li>Capture the failing data operation.</li>
+          <li>Check the resolved address and route.</li>
+          <li>Check effective network restrictions.</li>
+          <li>Check the service's network settings.</li>
+          <li>Check identity and data permission.</li>
+          <li>Change the failing gate and retest.</li>
+        </ol>
+        <p class="root">Successful connectivity is not evidence of a successful authorized read.</p>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Original review notes | Checked 2026-12-07 | Scope: <a href="../../../blueprint.json">SC-500 blueprint</a> | No fixed product limits or licensing assumptions.</p>
+    <p>Sources: [1] <a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500">SC-500 outline</a>;
+      [2] <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-network-security">Storage network security</a>;
+      [3] <a href="https://learn.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview">Network security groups</a>;
+      [4] <a href="https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview">Private endpoints</a>.
+      [5] <a href="../../course/README.md">Course summaries and audit-routing diagram link</a>.
+      [6] <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview">SAS</a>;
+      [7] <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-introduction">Storage protection</a>;
+      [8] <a href="https://learn.microsoft.com/en-us/azure/azure-sql/database/dynamic-data-masking-overview?view=azuresql">Masking</a>;
+      [9] <a href="https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/auditing-configure?view=azuresql">Instance audit</a>.
+      <a href="../../course/objective-atlas/d2-atlas.html">D2 diagrams</a> | <a href="../EXAM-DAY-CHEAT-SHEET.html">Full cheat sheet</a>.</p>
+  </footer>
+</article>
+</body>
+</html>

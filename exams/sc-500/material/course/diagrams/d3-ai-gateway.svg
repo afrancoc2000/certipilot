@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-labelledby="title description">
+  <title id="title">AI Gateway separates caller controls from backend model access</title>
+  <desc id="description">Distinct workload identities call a gateway that validates callers and applies policies and limits. Diagnostic logs branch from the gateway; backend restrictions prevent bypass.</desc>
+  <metadata>Original overview; checked 2026-12-07. Source: https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/2-examine-ai-gateway-architecture . Detailed atlas: ../objective-atlas/d3-atlas.html</metadata>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#9c450c"/></marker>
+  </defs>
+  <rect width="720" height="280" rx="12" fill="#fff6ef"/>
+  <g fill="#fff" stroke="#9c450c" stroke-width="2">
+    <rect x="14" y="44" width="167" height="118" rx="8"/>
+    <rect x="245" y="24" width="224" height="158" rx="8"/>
+    <rect x="533" y="44" width="173" height="118" rx="8"/>
+    <rect x="245" y="219" width="224" height="45" rx="8"/>
+  </g>
+  <g fill="none" stroke="#9c450c" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M181 103 H240"/><path d="M469 103 H528"/><path d="M357 182 V214"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="20" text-anchor="middle" fill="#172b3a">
+    <text x="97" y="78">Application /</text><text x="97" y="105">agent callers</text><text x="97" y="137" font-size="17">distinct identities</text>
+    <text x="357" y="56" font-weight="bold">AI Gateway</text><text x="357" y="87">Validate caller</text><text x="357" y="118">Apply policies</text><text x="357" y="149">Enforce limits</text>
+    <text x="620" y="78">Backend model</text><text x="620" y="105">deployments</text><text x="620" y="137" font-size="17">restrict bypass</text>
+    <text x="357" y="248">Diagnostic logs</text>
+    <text x="110" y="221" font-size="17">Identity is not</text><text x="110" y="244" font-size="17">a shared label.</text>
+    <text x="600" y="221" font-size="17">Configure backend</text><text x="600" y="244" font-size="17">authentication too.</text>
+  </g>
+</svg>

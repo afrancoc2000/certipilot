@@ -15,6 +15,7 @@ progress.
 | [GH-600: Developing in Agentic AI Systems](exams/gh-600/exam.md) | Scaffolded; official syllabus, no material yet |
 | [AI-103: Developing AI Apps and Agents on Azure](exams/ai-103/exam.md) | Scaffolded; verified blueprint, no material yet (prerequisite for AI-500) |
 | [AI-500: Designing and Implementing Multi-Agent AI Solutions](exams/ai-500/exam.md) | Scaffolded; official syllabus, no material yet (requires AI-103) |
+| [SC-500: Implementing End-to-End Security Controls for Cloud and AI Workloads](exams/sc-500/exam.md) | Verified blueprint; cheat sheet, printable one-pagers, and [official-course companion](exams/sc-500/material/course/README.md) with original diagrams and practice |
 
 ## Start studying
 

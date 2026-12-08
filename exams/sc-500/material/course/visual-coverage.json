@@ -1,0 +1,1883 @@
+{
+  "exam": "sc-500",
+  "catalog_revision": "sc-500-undated-outline-2026-12-07-catalog-v1",
+  "checked_at": "2026-12-07",
+  "scope": "Original local diagram coverage for every catalog objective and subskill; not learning evidence.",
+  "objective_count": 87,
+  "subskill_count": 118,
+  "course_structure": {
+    "discovery_url": "https://learn.microsoft.com/api/lists/studyguide/course/course.sc-500t00?locale=en-us",
+    "paths": 12,
+    "unique_modules": 62,
+    "unique_units": 412,
+    "source_image_audit": "complete_declared_content_images",
+    "image_references": 235,
+    "distinct_image_urls": 233,
+    "inline_svg_count": 0
+  },
+  "limitation": "All 412 course unit pages were checked using the official course structure. The source inventory links 235 declared content-image references (233 distinct URLs) and records 0 inline SVG elements. Every distinct image URL returned HTTP 200 in a separate HEAD check. It includes diagrams, illustrations, and screenshots; image files are not copied. The scan covers each unit's published HTML content container, not private or dynamically loaded assessment questions. It is not a pixel-by-pixel review of every image. The local atlas maps every catalog objective and subskill to an original mechanism diagram. Neither source inventory nor diagram coverage establishes learner mastery, complete deployment instructions, or universal feature availability.",
+  "rendering_status": "Atlas PDFs rendered with Chromium and checked for page count, complete source text, A4 landscape geometry, and clipping.",
+  "authored_print_sections": {
+    "d1": 6,
+    "d2": 4,
+    "d3": 8,
+    "d4": 5
+  },
+  "coverage": [
+    {
+      "objective_id": "d1-o01",
+      "subskill_ids": [
+        "d1-o01-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-configure-privileged-identity-management/4-implement-just-in-time-entra-roles/",
+        "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Control privileged identity activation",
+      "html": "objective-atlas/d1-atlas.html#d1-o01",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-configure-privileged-identity-management/4-implement-just-in-time-entra-roles"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/implement-configure-privileged-identity-management/media/privileged-entra-roles-operations.png"
+      ]
+    },
+    {
+      "objective_id": "d1-o02",
+      "subskill_ids": [
+        "d1-o02-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/2-explore-authentication-methods/",
+        "https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/3-configure-mfa/",
+        "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths",
+        "https://learn.microsoft.com/en-us/entra/identity/conditional-access/workload-identity"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Enforce conditional sign-in requirements",
+      "html": "objective-atlas/d1-atlas.html#d1-o02",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/2-explore-authentication-methods",
+        "https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/3-configure-mfa"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/manage-implement-authentication-methods/media/authentication-methods-spectrum.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/manage-implement-authentication-methods/media/entra-authentication-architecture.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/manage-implement-authentication-methods/media/conditional-access-mfa-flow.png"
+      ]
+    },
+    {
+      "objective_id": "d1-o03",
+      "subskill_ids": [
+        "d1-o03-s01",
+        "d1-o03-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/2-explore-authentication-methods/",
+        "https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/3-configure-mfa/",
+        "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths"
+      ],
+      "diagram_count": 2,
+      "node_count": 6,
+      "edge_count": 4,
+      "title": "Configure strong authentication methods",
+      "html": "objective-atlas/d1-atlas.html#d1-o03",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/2-explore-authentication-methods",
+        "https://learn.microsoft.com/en-us/training/modules/manage-implement-authentication-methods/3-configure-mfa"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/manage-implement-authentication-methods/media/authentication-methods-spectrum.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/manage-implement-authentication-methods/media/entra-authentication-architecture.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/manage-implement-authentication-methods/media/conditional-access-mfa-flow.png"
+      ]
+    },
+    {
+      "objective_id": "d1-o04",
+      "subskill_ids": [
+        "d1-o04-s01",
+        "d1-o04-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/entra/identity-platform/app-objects-and-service-principals"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Configure application identities",
+      "html": "objective-atlas/d1-atlas.html#d1-o04",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o05",
+      "subskill_ids": [
+        "d1-o05-s01",
+        "d1-o05-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/entra/identity-platform/permissions-consent-overview"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Control delegated application permissions and consent",
+      "html": "objective-atlas/d1-atlas.html#d1-o05",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o06",
+      "subskill_ids": [
+        "d1-o06-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Use managed resource identities",
+      "html": "objective-atlas/d1-atlas.html#d1-o06",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o07",
+      "subskill_ids": [
+        "d1-o07-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/key-vault/general/secure-key-vault",
+        "https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Provision a secrets vault",
+      "html": "objective-atlas/d1-atlas.html#d1-o07",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o08",
+      "subskill_ids": [
+        "d1-o08-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/key-vault/general/soft-delete-overview",
+        "https://learn.microsoft.com/en-us/azure/key-vault/general/secure-key-vault"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Set vault configuration",
+      "html": "objective-atlas/d1-atlas.html#d1-o08",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o09",
+      "subskill_ids": [
+        "d1-o09-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Authorize vault access",
+      "html": "objective-atlas/d1-atlas.html#d1-o09",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o10",
+      "subskill_ids": [
+        "d1-o10-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/key-vault/general/network-security",
+        "https://learn.microsoft.com/en-us/azure/key-vault/general/secure-key-vault"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Restrict vault network traffic",
+      "html": "objective-atlas/d1-atlas.html#d1-o10",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o11",
+      "subskill_ids": [
+        "d1-o11-s01",
+        "d1-o11-s02",
+        "d1-o11-s03"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/key-vault/general/about-keys-secrets-certificates",
+        "https://learn.microsoft.com/en-us/azure/key-vault/keys/how-to-configure-key-rotation",
+        "https://learn.microsoft.com/en-us/azure/key-vault/secrets/about-secrets",
+        "https://learn.microsoft.com/en-us/azure/key-vault/certificates/about-certificates"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Manage vault objects",
+      "html": "objective-atlas/d1-atlas.html#d1-o11",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o12",
+      "subskill_ids": [
+        "d1-o12-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/defender-for-cloud/secrets-scanning",
+        "https://learn.microsoft.com/en-us/azure/defender-for-cloud/secrets-scanning-servers"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Detect exposed secrets",
+      "html": "objective-atlas/d1-atlas.html#d1-o12",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o13",
+      "subskill_ids": [
+        "d1-o13-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-key-vault-introduction"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Enable vault threat protection",
+      "html": "objective-atlas/d1-atlas.html#d1-o13",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o14",
+      "subskill_ids": [
+        "d1-o14-s01",
+        "d1-o14-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/enforce-governance-azure-policy-resource-locks/3-create-deploy-custom-policy-definitions/",
+        "https://learn.microsoft.com/en-us/azure/governance/policy/overview"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Enforce policy-based security controls",
+      "html": "objective-atlas/d1-atlas.html#d1-o14",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/enforce-governance-azure-policy-resource-locks/3-create-deploy-custom-policy-definitions"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o15",
+      "subskill_ids": [
+        "d1-o15-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/evaluate-regulatory-compliance/3-navigate-compliance-dashboard-investigate-gaps/",
+        "https://learn.microsoft.com/en-us/azure/defender-for-cloud/regulatory-compliance-dashboard"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Assess regulatory compliance",
+      "html": "objective-atlas/d1-atlas.html#d1-o15",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/evaluate-regulatory-compliance/3-navigate-compliance-dashboard-investigate-gaps"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/evaluate-regulatory-compliance/media/compliance-investigation-flow.png"
+      ]
+    },
+    {
+      "objective_id": "d1-o16",
+      "subskill_ids": [
+        "d1-o16-s01",
+        "d1-o16-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-defender-cloud-security-controls/2-configure-defender-cloud-security-standards/",
+        "https://learn.microsoft.com/en-us/training/modules/configure-defender-cloud-security-controls/3-deploy-remediation-controls-scale/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Apply Defender for Cloud security guidance",
+      "html": "objective-atlas/d1-atlas.html#d1-o16",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-defender-cloud-security-controls/2-configure-defender-cloud-security-standards",
+        "https://learn.microsoft.com/en-us/training/modules/configure-defender-cloud-security-controls/3-deploy-remediation-controls-scale"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o17",
+      "subskill_ids": [
+        "d1-o17-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Protect resources against unwanted changes",
+      "html": "objective-atlas/d1-atlas.html#d1-o17",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o18",
+      "subskill_ids": [
+        "d1-o18-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-right-size-rbac-role-assignments/2-assign-manage-azure-built-in-roles/",
+        "https://learn.microsoft.com/en-us/azure/role-based-access-control/overview"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Assign predefined Azure roles",
+      "html": "objective-atlas/d1-atlas.html#d1-o18",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-right-size-rbac-role-assignments/2-assign-manage-azure-built-in-roles"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o19",
+      "subskill_ids": [
+        "d1-o19-s01",
+        "d1-o19-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-right-size-rbac-role-assignments/3-create-custom-azure-entra-roles/",
+        "https://learn.microsoft.com/en-us/azure/role-based-access-control/custom-roles",
+        "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/custom-overview"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Maintain custom role definitions",
+      "html": "objective-atlas/d1-atlas.html#d1-o19",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-right-size-rbac-role-assignments/3-create-custom-azure-entra-roles"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o20",
+      "subskill_ids": [
+        "d1-o20-s01",
+        "d1-o20-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-right-size-rbac-role-assignments/4-evaluate-remediate-overprivileged-access/",
+        "https://learn.microsoft.com/en-us/azure/role-based-access-control/overview"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Remove excessive resource permissions",
+      "html": "objective-atlas/d1-atlas.html#d1-o20",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-right-size-rbac-role-assignments/4-evaluate-remediate-overprivileged-access"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o21",
+      "subskill_ids": [
+        "d1-o21-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/protect-backup-data-azure-backup-security/2-enable-soft-delete-immutable-vaults/",
+        "https://learn.microsoft.com/en-us/training/modules/protect-backup-data-azure-backup-security/3-configure-multi-user-authorization-rbac/",
+        "https://learn.microsoft.com/en-us/azure/backup/multi-user-authorization-concept",
+        "https://learn.microsoft.com/en-us/azure/backup/backup-azure-immutable-vault-concept"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Protect backup operations and data",
+      "html": "objective-atlas/d1-atlas.html#d1-o21",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/protect-backup-data-azure-backup-security/2-enable-soft-delete-immutable-vaults",
+        "https://learn.microsoft.com/en-us/training/modules/protect-backup-data-azure-backup-security/3-configure-multi-user-authorization-rbac"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d1-o22",
+      "subskill_ids": [
+        "d1-o22-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-infrastructure-as-code/3-enforce-policy-compliance-iac-deployments/",
+        "https://learn.microsoft.com/en-us/azure/governance/policy/overview"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Deploy repeatable security configuration",
+      "html": "objective-atlas/d1-atlas.html#d1-o22",
+      "pdf": "objective-atlas/d1-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-infrastructure-as-code/3-enforce-policy-compliance-iac-deployments"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d2-o01",
+      "subskill_ids": [
+        "d2-o01-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-storage-account-security/2-configure-storage-account-security/",
+        "https://learn.microsoft.com/en-us/azure/storage/blobs/security-recommendations"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Harden storage account configuration",
+      "html": "objective-atlas/d2-atlas.html#d2-o01",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-storage-account-security/2-configure-storage-account-security"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/implement-storage-account-security/media/storage-account-security-baseline.png"
+      ]
+    },
+    {
+      "objective_id": "d2-o02",
+      "subskill_ids": [
+        "d2-o02-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-network-security-azure-storage/5-implement-private-endpoints/",
+        "https://learn.microsoft.com/en-us/azure/storage/common/storage-network-security",
+        "https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints"
+      ],
+      "diagram_count": 2,
+      "node_count": 6,
+      "edge_count": 4,
+      "title": "Restrict storage network access",
+      "html": "objective-atlas/d2-atlas.html#d2-o02",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-network-security-azure-storage/5-implement-private-endpoints"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/configure-network-security-azure-storage/media/private-endpoints.png"
+      ]
+    },
+    {
+      "objective_id": "d2-o03",
+      "subskill_ids": [
+        "d2-o03-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-defender-storage/4-configure-malware-scanning-sensitive-data/",
+        "https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-introduction"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Configure storage threat detection",
+      "html": "objective-atlas/d2-atlas.html#d2-o03",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-defender-storage/4-configure-malware-scanning-sensitive-data"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/implement-defender-storage/media/malware-scanning-flow-cost-controls.png"
+      ]
+    },
+    {
+      "objective_id": "d2-o04",
+      "subskill_ids": [
+        "d2-o04-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-storage-account-security/4-manage-stored-access-policies/",
+        "https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview",
+        "https://learn.microsoft.com/en-us/azure/storage/blobs/security-recommendations"
+      ],
+      "diagram_count": 2,
+      "node_count": 6,
+      "edge_count": 4,
+      "title": "Control storage authorization",
+      "html": "objective-atlas/d2-atlas.html#d2-o04",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-storage-account-security/4-manage-stored-access-policies"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/implement-storage-account-security/media/stored-access-policy-lifecycle.svg"
+      ]
+    },
+    {
+      "objective_id": "d2-o05",
+      "subskill_ids": [
+        "d2-o05-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-azure-sql-platform-security/4-encrypt-protect-data/",
+        "https://learn.microsoft.com/en-us/azure/azure-sql/database/security-overview?view=azuresql",
+        "https://learn.microsoft.com/en-us/azure/azure-sql/database/dynamic-data-masking-overview?view=azuresql"
+      ],
+      "diagram_count": 2,
+      "node_count": 6,
+      "edge_count": 4,
+      "title": "Harden the Azure SQL platform",
+      "html": "objective-atlas/d2-atlas.html#d2-o05",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-azure-sql-platform-security/4-encrypt-protect-data"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/configure-azure-sql-platform-security/media/encryption-key-hierarchy.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/configure-azure-sql-platform-security/media/transact-versus-always-encrypted.png"
+      ]
+    },
+    {
+      "objective_id": "d2-o06",
+      "subskill_ids": [
+        "d2-o06-s01",
+        "d2-o06-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-azure-sql-auditing/3-configure-audit-destinations/",
+        "https://learn.microsoft.com/en-us/training/modules/configure-azure-sql-auditing/4-configure-auditing-sql-managed-instance/",
+        "https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql",
+        "https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/auditing-configure?view=azuresql"
+      ],
+      "diagram_count": 2,
+      "node_count": 4,
+      "edge_count": 2,
+      "title": "Collect SQL database audit records",
+      "html": "objective-atlas/d2-atlas.html#d2-o06",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-azure-sql-auditing/3-configure-audit-destinations",
+        "https://learn.microsoft.com/en-us/training/modules/configure-azure-sql-auditing/4-configure-auditing-sql-managed-instance"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/configure-azure-sql-auditing/media/audit-destinations.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/configure-azure-sql-auditing/media/sql-managed-instance-audit.png"
+      ]
+    },
+    {
+      "objective_id": "d2-o07",
+      "subskill_ids": [
+        "d2-o07-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-defender-databases/2-explore-defender-databases-capabilities/",
+        "https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-sql-introduction",
+        "https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-databases-introduction"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Enable database workload protection",
+      "html": "objective-atlas/d2-atlas.html#d2-o07",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-defender-databases/2-explore-defender-databases-capabilities"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/implement-defender-databases/media/defender-databases-capabilities.png"
+      ]
+    },
+    {
+      "objective_id": "d2-o08",
+      "subskill_ids": [
+        "d2-o08-s01",
+        "d2-o08-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/segment-isolate-workloads-network-security-controls/3-control-traffic-network-security-groups/",
+        "https://learn.microsoft.com/en-us/training/modules/segment-isolate-workloads-network-security-controls/4-simplify-rule-management-application-security-groups/"
+      ],
+      "diagram_count": 2,
+      "node_count": 6,
+      "edge_count": 4,
+      "title": "Filter network traffic with security groups",
+      "html": "objective-atlas/d2-atlas.html#d2-o08",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/segment-isolate-workloads-network-security-controls/3-control-traffic-network-security-groups",
+        "https://learn.microsoft.com/en-us/training/modules/segment-isolate-workloads-network-security-controls/4-simplify-rule-management-application-security-groups"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d2-o09",
+      "subskill_ids": [
+        "d2-o09-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/segment-isolate-workloads-network-security-controls/5-enforce-consistent-policy-azure-virtual-network-manager/",
+        "https://learn.microsoft.com/en-us/azure/virtual-network-manager/concept-security-admins"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Centralize network access policy",
+      "html": "objective-atlas/d2-atlas.html#d2-o09",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/segment-isolate-workloads-network-security-controls/5-enforce-consistent-policy-azure-virtual-network-manager"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d2-o10",
+      "subskill_ids": [
+        "d2-o10-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/centralize-traffic-inspection-azure-firewall/4-secure-virtual-wan-hub-azure-firewall/",
+        "https://learn.microsoft.com/en-us/azure/virtual-wan/how-to-routing-policies"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Secure wide-area connectivity",
+      "html": "objective-atlas/d2-atlas.html#d2-o10",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/centralize-traffic-inspection-azure-firewall/4-secure-virtual-wan-hub-azure-firewall"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d2-o11",
+      "subskill_ids": [
+        "d2-o11-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/secure-hybrid-connectivity-azure/3-harden-vpn-gateway-security/",
+        "https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-about"
+      ],
+      "diagram_count": 2,
+      "node_count": 6,
+      "edge_count": 4,
+      "title": "Protect VPN connectivity",
+      "html": "objective-atlas/d2-atlas.html#d2-o11",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/secure-hybrid-connectivity-azure/3-harden-vpn-gateway-security"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d2-o12",
+      "subskill_ids": [
+        "d2-o12-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/secure-hybrid-connectivity-azure/4-replace-broad-vpn-access-entra-private-access/",
+        "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-private-access"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Configure identity-centric private access",
+      "html": "objective-atlas/d2-atlas.html#d2-o12",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/secure-hybrid-connectivity-azure/4-replace-broad-vpn-access-entra-private-access"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d2-o13",
+      "subskill_ids": [
+        "d2-o13-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/eliminate-public-exposure-paas-private-link/3-configure-private-endpoints-eliminate-public-paas-exposure/",
+        "https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Privately access platform services",
+      "html": "objective-atlas/d2-atlas.html#d2-o13",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/eliminate-public-exposure-paas-private-link/3-configure-private-endpoints-eliminate-public-paas-exposure"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d2-o14",
+      "subskill_ids": [
+        "d2-o14-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/eliminate-public-exposure-paas-private-link/4-expose-internal-services-azure-private-link-service/",
+        "https://learn.microsoft.com/en-us/azure/private-link/private-link-service-overview"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Publish private network services",
+      "html": "objective-atlas/d2-atlas.html#d2-o14",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/eliminate-public-exposure-paas-private-link/4-expose-internal-services-azure-private-link-service"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d2-o15",
+      "subskill_ids": [
+        "d2-o15-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/centralize-traffic-inspection-azure-firewall/3-configure-azure-firewall-rules-policies/",
+        "https://learn.microsoft.com/en-us/azure/firewall/rule-processing"
+      ],
+      "diagram_count": 2,
+      "node_count": 6,
+      "edge_count": 4,
+      "title": "Deploy centralized firewall controls",
+      "html": "objective-atlas/d2-atlas.html#d2-o15",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/centralize-traffic-inspection-azure-firewall/3-configure-azure-firewall-rules-policies"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d2-o16",
+      "subskill_ids": [
+        "d2-o16-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/segment-isolate-workloads-network-security-controls/6-verify-effective-network-security-rules-network-watcher/",
+        "https://learn.microsoft.com/en-us/azure/network-watcher/ip-flow-verify-overview"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Diagnose effective traffic filtering",
+      "html": "objective-atlas/d2-atlas.html#d2-o16",
+      "pdf": "objective-atlas/d2-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/segment-isolate-workloads-network-security-controls/6-verify-effective-network-security-rules-network-watcher"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o01",
+      "subskill_ids": [
+        "d3-o01-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/identify-ai-data-risks-purview/3-assess-sharepoint-overexposure/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Find overshared collaboration data",
+      "html": "objective-atlas/d3-atlas.html#d3-o01",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/identify-ai-data-risks-purview/3-assess-sharepoint-overexposure"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/identify-ai-data-risks-purview/media/sharepoint-overexposure-risk.png"
+      ]
+    },
+    {
+      "objective_id": "d3-o02",
+      "subskill_ids": [
+        "d3-o02-s01",
+        "d3-o02-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/identify-ai-data-risks-purview/4-identify-risks-copilot-ai-interactions/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Assess Copilot and AI application data risks",
+      "html": "objective-atlas/d3-atlas.html#d3-o02",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/identify-ai-data-risks-purview/4-identify-risks-copilot-ai-interactions"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/identify-ai-data-risks-purview/media/interaction-risk-pathways.png"
+      ]
+    },
+    {
+      "objective_id": "d3-o03",
+      "subskill_ids": [
+        "d3-o03-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/enable-protection-copilot-studio-agents/3-enable-protection-microsoft-defender/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Protect Copilot Studio agents at runtime",
+      "html": "objective-atlas/d3-atlas.html#d3-o03",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/enable-protection-copilot-studio-agents/3-enable-protection-microsoft-defender"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/enable-protection-copilot-studio-agents/media/realtime-protection-setup-handoff.png"
+      ]
+    },
+    {
+      "objective_id": "d3-o04",
+      "subskill_ids": [
+        "d3-o04-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/secure-access-entra-agent-identity/3-configure-agent-conditional-access-policy/",
+        "https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id",
+        "https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-autonomous-agents"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Condition agent identity access",
+      "html": "objective-atlas/d3-atlas.html#d3-o04",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/secure-access-entra-agent-identity/3-configure-agent-conditional-access-policy"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/secure-access-entra-agent-identity/media/conditional-access-policy-flow.png"
+      ]
+    },
+    {
+      "objective_id": "d3-o05",
+      "subskill_ids": [
+        "d3-o05-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/analyze-ai-identity-risks-defender-xdr/3-assess-blast-radius-attack-paths/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Investigate agent identity exposure paths",
+      "html": "objective-atlas/d3-atlas.html#d3-o05",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/analyze-ai-identity-risks-defender-xdr/3-assess-blast-radius-attack-paths"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/analyze-ai-identity-risks-defender-xdr/media/agent-blast-radius-components.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/analyze-ai-identity-risks-defender-xdr/media/agent-attack-path-example.png"
+      ]
+    },
+    {
+      "objective_id": "d3-o06",
+      "subskill_ids": [
+        "d3-o06-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/secure-access-entra-agent-identity/4-control-agent-access-lifecycle/",
+        "https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Manage agent identity permissions",
+      "html": "objective-atlas/d3-atlas.html#d3-o06",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/secure-access-entra-agent-identity/4-control-agent-access-lifecycle"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/secure-access-entra-agent-identity/media/agent-access-control-layers.png"
+      ]
+    },
+    {
+      "objective_id": "d3-o07",
+      "subskill_ids": [
+        "d3-o07-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/3-create-configure-ai-gateway/",
+        "https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/4-secure-monitor-ai-gateway-access/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Deploy a gateway for Foundry AI traffic",
+      "html": "objective-atlas/d3-atlas.html#d3-o07",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/3-create-configure-ai-gateway",
+        "https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/4-secure-monitor-ai-gateway-access"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/configure-ai-gateway-security-foundry/media/gateway-token-allocation.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/configure-ai-gateway-security-foundry/media/gateway-monitoring-pipeline.png"
+      ]
+    },
+    {
+      "objective_id": "d3-o08",
+      "subskill_ids": [
+        "d3-o08-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-defender-cloud-ai-services/2-enable-configure-ai-services-plan/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Enable AI workload threat protection",
+      "html": "objective-atlas/d3-atlas.html#d3-o08",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-defender-cloud-ai-services/2-enable-configure-ai-services-plan"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/implement-defender-cloud-ai-services/media/enable-ai-services-plan.png"
+      ]
+    },
+    {
+      "objective_id": "d3-o09",
+      "subskill_ids": [
+        "d3-o09-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/azure-ai-foundry-configure-manage-guardrails/understand-safety-controls/",
+        "https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/concepts/content-filter"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Apply agent security guardrails",
+      "html": "objective-atlas/d3-atlas.html#d3-o09",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/azure-ai-foundry-configure-manage-guardrails/understand-safety-controls"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o10",
+      "subskill_ids": [
+        "d3-o10-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-defender-cloud-ai-services/3-monitor-ai-security-dashboard/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Monitor data and AI security posture",
+      "html": "objective-atlas/d3-atlas.html#d3-o10",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-defender-cloud-ai-services/3-monitor-ai-security-dashboard"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/implement-defender-cloud-ai-services/media/data-ai-security-dashboard-layout.png"
+      ]
+    },
+    {
+      "objective_id": "d3-o11",
+      "subskill_ids": [
+        "d3-o11-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-agents-microsoft-agent-365/3-register-agents-apply-access-controls/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Administer Microsoft 365 agents",
+      "html": "objective-atlas/d3-atlas.html#d3-o11",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-agents-microsoft-agent-365/3-register-agents-apply-access-controls"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/manage-agents-microsoft-agent-365/media/agent-approval-criteria.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/manage-agents-microsoft-agent-365/media/agent-user-scope.png"
+      ]
+    },
+    {
+      "objective_id": "d3-o12",
+      "subskill_ids": [
+        "d3-o12-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-disk-encryption-azure-virtual-machines/2-choose-disk-encryption-option/",
+        "https://learn.microsoft.com/en-us/azure/virtual-machines/disk-encryption-overview"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Encrypt server disks",
+      "html": "objective-atlas/d3-atlas.html#d3-o12",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-disk-encryption-azure-virtual-machines/2-choose-disk-encryption-option"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o13",
+      "subskill_ids": [
+        "d3-o13-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/plan-implement-azure-bastion/2-plan-azure-bastion-deployment/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Provide managed administrative connectivity",
+      "html": "objective-atlas/d3-atlas.html#d3-o13",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/plan-implement-azure-bastion/2-plan-azure-bastion-deployment"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o14",
+      "subskill_ids": [
+        "d3-o14-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/enable-enforce-just-in-time-vm-access/3-enable-configure-policies/",
+        "https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-select-plan"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Limit administrative port exposure time",
+      "html": "objective-atlas/d3-atlas.html#d3-o14",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/enable-enforce-just-in-time-vm-access/3-enable-configure-policies"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o15",
+      "subskill_ids": [
+        "d3-o15-s01",
+        "d3-o15-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-security-azure-arc-servers/2-control-access-extension-security/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Extend server security beyond Azure",
+      "html": "objective-atlas/d3-atlas.html#d3-o15",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-security-azure-arc-servers/2-control-access-extension-security"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o16",
+      "subskill_ids": [
+        "d3-o16-s01",
+        "d3-o16-s02",
+        "d3-o16-s03"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/2-onboard-servers-defender-servers/",
+        "https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-select-plan",
+        "https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-agentless-data-collection"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Onboard server workloads for protection",
+      "html": "objective-atlas/d3-atlas.html#d3-o16",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/2-onboard-servers-defender-servers"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o17",
+      "subskill_ids": [
+        "d3-o17-s01",
+        "d3-o17-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/3-configure-vulnerability-scanning/",
+        "https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/4-configure-endpoint-agentless-scan-file-integrity-monitoring/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Configure server scanning and endpoint protection",
+      "html": "objective-atlas/d3-atlas.html#d3-o17",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/3-configure-vulnerability-scanning",
+        "https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/4-configure-endpoint-agentless-scan-file-integrity-monitoring"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o18",
+      "subskill_ids": [
+        "d3-o18-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/4-configure-endpoint-agentless-scan-file-integrity-monitoring/",
+        "https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-agentless-data-collection"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Inspect VMs without an installed scanning agent",
+      "html": "objective-atlas/d3-atlas.html#d3-o18",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/4-configure-endpoint-agentless-scan-file-integrity-monitoring"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o19",
+      "subskill_ids": [
+        "d3-o19-s01",
+        "d3-o19-s02",
+        "d3-o19-s03",
+        "d3-o19-s04"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-trusted-launch-azure-virtual-machines/2-identify-trusted-launch-components/"
+      ],
+      "diagram_count": 1,
+      "node_count": 4,
+      "edge_count": 3,
+      "title": "Configure VM platform integrity features",
+      "html": "objective-atlas/d3-atlas.html#d3-o19",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-trusted-launch-azure-virtual-machines/2-identify-trusted-launch-components"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-azure/configure-trusted-launch-azure-virtual-machines/media/trusted-launch-boot-chain.png"
+      ]
+    },
+    {
+      "objective_id": "d3-o20",
+      "subskill_ids": [
+        "d3-o20-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/enforce-vm-security-machine-configuration/4-author-assign-custom-machine-configurations/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Enforce server security configuration",
+      "html": "objective-atlas/d3-atlas.html#d3-o20",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/enforce-vm-security-machine-configuration/4-author-assign-custom-machine-configurations"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o21",
+      "subskill_ids": [
+        "d3-o21-s01",
+        "d3-o21-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/detect-container-risks-defender-containers/2-explore-defender-for-containers/",
+        "https://learn.microsoft.com/en-us/training/modules/detect-container-risks-defender-containers/5-detect-run-time-threats/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Detect container configuration and runtime threats",
+      "html": "objective-atlas/d3-atlas.html#d3-o21",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/detect-container-risks-defender-containers/2-explore-defender-for-containers",
+        "https://learn.microsoft.com/en-us/training/modules/detect-container-risks-defender-containers/5-detect-run-time-threats"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/detect-container-risks-defender-containers/media/defender-containers-architecture.png"
+      ]
+    },
+    {
+      "objective_id": "d3-o22",
+      "subskill_ids": [
+        "d3-o22-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/2-control-kubernetes-cluster-access-entra/",
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/3-secure-kubernetes-network-access/",
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/5-enforce-pod-container-security/",
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/4-implement-workload-identity-secrets-management/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Secure managed Kubernetes workloads",
+      "html": "objective-atlas/d3-atlas.html#d3-o22",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/2-control-kubernetes-cluster-access-entra",
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/3-secure-kubernetes-network-access",
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/5-enforce-pod-container-security",
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/4-implement-workload-identity-secrets-management"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o23",
+      "subskill_ids": [
+        "d3-o23-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-containers/2-secure-azure-container-registry/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Protect the container image registry",
+      "html": "objective-atlas/d3-atlas.html#d3-o23",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-containers/2-secure-azure-container-registry"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o24",
+      "subskill_ids": [
+        "d3-o24-s01",
+        "d3-o24-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-containers/3-implement-security-controls-azure-container-instances/",
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-containers/4-implement-security-controls-azure-container-apps/",
+        "https://learn.microsoft.com/en-us/azure/container-apps/ingress-overview"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Secure managed container execution",
+      "html": "objective-atlas/d3-atlas.html#d3-o24",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-containers/3-implement-security-controls-azure-container-instances",
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-containers/4-implement-security-controls-azure-container-apps"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o25",
+      "subskill_ids": [
+        "d3-o25-s01",
+        "d3-o25-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-function-logic-apps/2-configure-authentication-authorization-function-apps/",
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-function-logic-apps/3-secure-network-access-function-apps/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Protect serverless function access",
+      "html": "objective-atlas/d3-atlas.html#d3-o25",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-function-logic-apps/2-configure-authentication-authorization-function-apps",
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-function-logic-apps/3-secure-network-access-function-apps"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o26",
+      "subskill_ids": [
+        "d3-o26-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-function-logic-apps/4-implement-security-controls-logic-apps/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Secure integration workflows",
+      "html": "objective-atlas/d3-atlas.html#d3-o26",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-controls-function-logic-apps/4-implement-security-controls-logic-apps"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o27",
+      "subskill_ids": [
+        "d3-o27-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-web-application-firewall/2-implement-security-controls-azure-app-service/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Protect hosted web applications",
+      "html": "objective-atlas/d3-atlas.html#d3-o27",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-web-application-firewall/2-implement-security-controls-azure-app-service"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o28",
+      "subskill_ids": [
+        "d3-o28-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-web-application-firewall/3-configure-web-application-firewall-policies/",
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-web-application-firewall/2-implement-security-controls-azure-app-service/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Filter application-layer attacks",
+      "html": "objective-atlas/d3-atlas.html#d3-o28",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-web-application-firewall/3-configure-web-application-firewall-policies",
+        "https://learn.microsoft.com/en-us/training/modules/implement-security-web-application-firewall/2-implement-security-controls-azure-app-service"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d3-o29",
+      "subskill_ids": [
+        "d3-o29-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-application-interface-security-management/2-configure-authentication-authorization-policies/",
+        "https://learn.microsoft.com/en-us/training/modules/implement-application-interface-security-management/4-secure-management-back-end-connections/",
+        "https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/4-secure-monitor-ai-gateway-access/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Enforce back-end API protection",
+      "html": "objective-atlas/d3-atlas.html#d3-o29",
+      "pdf": "objective-atlas/d3-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/implement-application-interface-security-management/2-configure-authentication-authorization-policies",
+        "https://learn.microsoft.com/en-us/training/modules/implement-application-interface-security-management/4-secure-management-back-end-connections",
+        "https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/4-secure-monitor-ai-gateway-access"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/configure-ai-gateway-security-foundry/media/gateway-monitoring-pipeline.png"
+      ]
+    },
+    {
+      "objective_id": "d4-o01",
+      "subskill_ids": [
+        "d4-o01-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/identify-security-risks-posture-management/4-identify-attack-paths-choke-points/",
+        "README.md"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Find cloud posture risks",
+      "html": "objective-atlas/d4-atlas.html#d4-o01",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/identify-security-risks-posture-management/4-identify-attack-paths-choke-points"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/identify-security-risks-posture-management/media/attack-path-chain-diagram.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/identify-security-risks-posture-management/media/attack-path-vm-managed-identity.png"
+      ]
+    },
+    {
+      "objective_id": "d4-o02",
+      "subskill_ids": [
+        "d4-o02-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/evaluate-regulatory-compliance/2-understand-compliance-standards-controls/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Assess framework compliance",
+      "html": "objective-atlas/d4-atlas.html#d4-o02",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/evaluate-regulatory-compliance/2-understand-compliance-standards-controls"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/evaluate-regulatory-compliance/media/compliance-hierarchy.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/evaluate-regulatory-compliance/media/compliance-subcontrol-drill-down.png"
+      ]
+    },
+    {
+      "objective_id": "d4-o03",
+      "subskill_ids": [
+        "d4-o03-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/enable-configure-workload-protection-plans/3-enable-plans-environment-settings/",
+        "https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Activate workload protection plans",
+      "html": "objective-atlas/d4-atlas.html#d4-o03",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/enable-configure-workload-protection-plans/3-enable-plans-environment-settings"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/enable-configure-workload-protection-plans/media/environment-settings-defender-plans.png"
+      ]
+    },
+    {
+      "objective_id": "d4-o04",
+      "subskill_ids": [
+        "d4-o04-s01",
+        "d4-o04-s02",
+        "d4-o04-s03"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/connect-hybrid-multicloud-environments-defender/2-explore-multicloud-connectivity-model/"
+      ],
+      "diagram_count": 2,
+      "node_count": 4,
+      "edge_count": 2,
+      "title": "Connect hybrid and external cloud environments",
+      "html": "objective-atlas/d4-atlas.html#d4-o04",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/connect-hybrid-multicloud-environments-defender/2-explore-multicloud-connectivity-model"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/connect-hybrid-multicloud-environments-defender/media/coverage-layers.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/connect-hybrid-multicloud-environments-defender/media/amazon-authentication-sequence.png"
+      ]
+    },
+    {
+      "objective_id": "d4-o05",
+      "subskill_ids": [
+        "d4-o05-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-defender-vulnerability-management/3-configure-vulnerability-scanning-azure-vms/",
+        "https://learn.microsoft.com/en-us/azure/defender-for-cloud/deploy-vulnerability-assessment-defender-vulnerability-management",
+        "https://learn.microsoft.com/en-us/azure/defender-for-cloud/exclude-machines-agentless-scanning"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Configure VM vulnerability management",
+      "html": "objective-atlas/d4-atlas.html#d4-o05",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-defender-vulnerability-management/3-configure-vulnerability-scanning-azure-vms"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d4-o06",
+      "subskill_ids": [
+        "d4-o06-s01",
+        "d4-o06-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/discover-external-assets-vulnerabilities/3-discover-assets-recursive-discovery/",
+        "../cheat-sheets/EXAM-DAY-CHEAT-SHEET.md"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Discover external attack surface gaps",
+      "html": "objective-atlas/d4-atlas.html#d4-o06",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/discover-external-assets-vulnerabilities/3-discover-assets-recursive-discovery"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/discover-external-assets-vulnerabilities/media/recursive-discovery-flow.png"
+      ]
+    },
+    {
+      "objective_id": "d4-o07",
+      "subskill_ids": [
+        "d4-o07-s01",
+        "d4-o07-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/create-manage-azure-sentinel-workspaces/3-create-azure-sentinel-workspace/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Provision Sentinel collection workspaces",
+      "html": "objective-atlas/d4-atlas.html#d4-o07",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/create-manage-azure-sentinel-workspaces/3-create-azure-sentinel-workspace"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/create-manage-azure-sentinel-workspaces/media/sc-200-lab-simulation-configure-your-microsoft-sentinel-environment.png"
+      ]
+    },
+    {
+      "objective_id": "d4-o08",
+      "subskill_ids": [
+        "d4-o08-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/create-manage-azure-sentinel-workspaces/5-understand-azure-sentinel-permissions-roles/",
+        "https://learn.microsoft.com/en-us/azure/sentinel/roles",
+        "https://learn.microsoft.com/en-us/azure/sentinel/automation/run-playbooks"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Authorize Sentinel operators",
+      "html": "objective-atlas/d4-atlas.html#d4-o08",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/create-manage-azure-sentinel-workspaces/5-understand-azure-sentinel-permissions-roles"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d4-o09",
+      "subskill_ids": [
+        "d4-o09-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-content-microsoft-sentinel/2-use-solutions-from-content-hub/",
+        "https://learn.microsoft.com/en-us/training/modules/connect-microsoft-services-to-azure-sentinel/6-connect-azure-activity-connector/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Deploy packaged Sentinel content",
+      "html": "objective-atlas/d4-atlas.html#d4-o09",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-content-microsoft-sentinel/2-use-solutions-from-content-hub",
+        "https://learn.microsoft.com/en-us/training/modules/connect-microsoft-services-to-azure-sentinel/6-connect-azure-activity-connector"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d4-o10",
+      "subskill_ids": [
+        "d4-o10-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/connect-microsoft-services-to-azure-sentinel/6-connect-azure-activity-connector/",
+        "https://learn.microsoft.com/en-us/azure/sentinel/roles"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Ingest Azure resource data",
+      "html": "objective-atlas/d4-atlas.html#d4-o10",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/connect-microsoft-services-to-azure-sentinel/6-connect-azure-activity-connector"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d4-o11",
+      "subskill_ids": [
+        "d4-o11-s01",
+        "d4-o11-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/connect-common-event-format-logs-to-azure-sentinel/2-plan-for-common-event-format-cef-connector",
+        "https://learn.microsoft.com/en-us/azure/sentinel/connect-cef-syslog-ama"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Collect syslog and normalized security events",
+      "html": "objective-atlas/d4-atlas.html#d4-o11",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/connect-common-event-format-logs-to-azure-sentinel/2-plan-for-common-event-format-cef-connector"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/connect-common-event-format-logs-to-azure-sentinel/media/learn-path5-01.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/connect-common-event-format-logs-to-azure-sentinel/media/learn-path5-02.png"
+      ]
+    },
+    {
+      "objective_id": "d4-o12",
+      "subskill_ids": [
+        "d4-o12-s01",
+        "d4-o12-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/connect-windows-hosts-to-azure-sentinel/2a-configure-data-collection-rules/",
+        "https://learn.microsoft.com/en-us/azure/sentinel/connect-services-windows-based"
+      ],
+      "diagram_count": 2,
+      "node_count": 6,
+      "edge_count": 4,
+      "title": "Collect Windows security telemetry",
+      "html": "objective-atlas/d4-atlas.html#d4-o12",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/connect-windows-hosts-to-azure-sentinel/2a-configure-data-collection-rules"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d4-o13",
+      "subskill_ids": [
+        "d4-o13-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-data-storage-audit-logs-sentinel/2-create-custom-log-tables/",
+        "https://learn.microsoft.com/en-us/azure/azure-monitor/logs/logs-ingestion-api-overview"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Store custom ingested log data",
+      "html": "objective-atlas/d4-atlas.html#d4-o13",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-data-storage-audit-logs-sentinel/2-create-custom-log-tables"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d4-o14",
+      "subskill_ids": [
+        "d4-o14-s01",
+        "d4-o14-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/sentinel/automate-incident-handling-with-automation-rules",
+        "https://learn.microsoft.com/en-us/azure/sentinel/automation/run-playbooks"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Automate Sentinel response workflows",
+      "html": "objective-atlas/d4-atlas.html#d4-o14",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d4-o15",
+      "subskill_ids": [
+        "d4-o15-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-data-storage-audit-logs-sentinel/3-implement-data-retention/",
+        "https://learn.microsoft.com/en-us/azure/azure-monitor/logs/data-retention-configure"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Set Sentinel data retention",
+      "html": "objective-atlas/d4-atlas.html#d4-o15",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-data-storage-audit-logs-sentinel/3-implement-data-retention"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d4-o16",
+      "subskill_ids": [
+        "d4-o16-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-data-storage-audit-logs-sentinel/5-query-purview-audit/",
+        "https://learn.microsoft.com/en-us/defender-office-365/audit-log-search-defender-portal",
+        "https://learn.microsoft.com/en-us/purview/audit-search"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Investigate Purview audit activity",
+      "html": "objective-atlas/d4-atlas.html#d4-o16",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-data-storage-audit-logs-sentinel/5-query-purview-audit"
+      ],
+      "official_course_images": []
+    },
+    {
+      "objective_id": "d4-o17",
+      "subskill_ids": [
+        "d4-o17-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-security-copilot-workspaces/3-create-workspace/",
+        "https://learn.microsoft.com/en-us/training/modules/configure-security-copilot-workspaces/5-assign-workspaces-integrated-agents/"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Configure Security Copilot workspaces",
+      "html": "objective-atlas/d4-atlas.html#d4-o17",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-security-copilot-workspaces/3-create-workspace",
+        "https://learn.microsoft.com/en-us/training/modules/configure-security-copilot-workspaces/5-assign-workspaces-integrated-agents"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/configure-security-copilot-workspaces/media/workspace-creation-flow.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/configure-security-copilot-workspaces/media/agent-workspace-routing.png"
+      ]
+    },
+    {
+      "objective_id": "d4-o18",
+      "subskill_ids": [
+        "d4-o18-s01",
+        "d4-o18-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-security-copilot-workspaces/4-configure-workspace-access-settings/",
+        "https://learn.microsoft.com/en-us/copilot/security/authentication"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Control Security Copilot authorization",
+      "html": "objective-atlas/d4-atlas.html#d4-o18",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/configure-security-copilot-workspaces/4-configure-workspace-access-settings"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/configure-security-copilot-workspaces/media/workspace-role-scope.png"
+      ]
+    },
+    {
+      "objective_id": "d4-o19",
+      "subskill_ids": [
+        "d4-o19-s01"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-plugins-agents-security-copilot/2-configure-plug-in-settings",
+        "https://learn.microsoft.com/en-us/copilot/security/manage-plugins"
+      ],
+      "diagram_count": 1,
+      "node_count": 3,
+      "edge_count": 2,
+      "title": "Extend Security Copilot with plugins",
+      "html": "objective-atlas/d4-atlas.html#d4-o19",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-plugins-agents-security-copilot/2-configure-plug-in-settings"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/manage-plugins-agents-security-copilot/media/plug-in-permission-dependency.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/manage-plugins-agents-security-copilot/media/plug-in-control-options-update.png"
+      ]
+    },
+    {
+      "objective_id": "d4-o20",
+      "subskill_ids": [
+        "d4-o20-s01",
+        "d4-o20-s02"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-plugins-agents-security-copilot/3-discover-set-up-microsoft-agents/",
+        "https://learn.microsoft.com/en-us/training/modules/manage-plugins-agents-security-copilot/4-acquire-configure-partner-agents/",
+        "https://learn.microsoft.com/en-us/copilot/security/agents-manage",
+        "https://learn.microsoft.com/en-us/copilot/security/security-store-integration"
+      ],
+      "diagram_count": 2,
+      "node_count": 6,
+      "edge_count": 4,
+      "title": "Configure Security Copilot agents",
+      "html": "objective-atlas/d4-atlas.html#d4-o20",
+      "pdf": "objective-atlas/d4-atlas.pdf",
+      "mapped_course_units": [
+        "https://learn.microsoft.com/en-us/training/modules/manage-plugins-agents-security-copilot/3-discover-set-up-microsoft-agents",
+        "https://learn.microsoft.com/en-us/training/modules/manage-plugins-agents-security-copilot/4-acquire-configure-partner-agents"
+      ],
+      "official_course_images": [
+        "https://learn.microsoft.com/en-us/training/wwl-sci/manage-plugins-agents-security-copilot/media/agent-workspace-context.png",
+        "https://learn.microsoft.com/en-us/training/wwl-sci/manage-plugins-agents-security-copilot/media/partner-agent-approval.png"
+      ]
+    }
+  ]
+}

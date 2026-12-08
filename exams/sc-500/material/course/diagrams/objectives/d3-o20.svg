@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o20" viewBox="0 0 900 511">
+  <title id="title">d3-o20 | Enforce server security configuration</title>
+  <desc id="description">Does this assignment merely observe drift, or can it change guest settings? An Azure Machine Configuration assignment delivers a tested configuration package to the guest. Audit packages report noncompliance only; remediation-capable packages with an apply assignment can set desired state and, in apply-and-autocorrect mode, repair later drift. An audit baseline cannot enforce by renaming it. Use a remediation-capable package, correct assignment mode, identity, and remediation; preview baseline customization is not universal enforcement.</desc>
+  <metadata>{"objective_id": "d3-o20", "subskill_ids": ["d3-o20-s01"], "source": "../../objective-atlas/d3-atlas.html#d3-o20"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o20 | Enforce server security configuration</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Does this assignment merely observe drift, or can it change</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">guest settings?</text>
+    <g role="img" aria-label="An Azure Machine Configuration assignment delivers a tested configuration package to the guest. Audit packages report noncompliance only; remediation-capable packages with an apply assignment can set desired state and, in apply-and-autocorrect mode, repair later drift.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Guest desired</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">state</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Package + policy +</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">prerequisites</text>
+      <text x="300.0" y="205.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Audit only?</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Report drift; no</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">guest changes</text>
+      <text x="600.0" y="205.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">/</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Apply capable?</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Approved settings +</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">apply assignment</text>
+    </g>
+    <rect x="20" y="268.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="287.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">An audit baseline cannot enforce by renaming it. Use a remediation-capable</text>
+    <text x="24" y="311.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">package, correct assignment mode, identity, and remediation; preview</text>
+    <text x="24" y="335.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">baseline customization is not universal enforcement.</text>
+    <text x="24" y="374.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o20-s01 | Enforce Azure-managed server security configuration with Azure Machine</text>
+    <text x="24" y="395.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">Configuration</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/enforce-vm-security-machine-configuration/4-author-assign-custom-machine-configurations/">
+      <text x="24" y="428.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: audit versus apply packages</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o20">
+      <text x="24" y="458.40000000000003" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="476.6" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

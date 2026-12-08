@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d2-o11" viewBox="0 0 900 725">
+  <title id="title">d2-o11 | Protect VPN connectivity</title>
+  <desc id="description">Are we authenticating a network peer or a person, and what is reachable after connection? A site-to-site VPN device and Azure gateway must negotiate compatible Internet Key Exchange and IPsec policy before encrypted packets can reach routed, filtered destination networks. For Entra-authenticated point-to-site VPN, a user satisfies identity and Conditional Access policy through Azure VPN Client using OpenVPN. Tunnel access remains subject to routing and network filtering. A virtual private network (VPN) encrypts transport, not every allowed workload interaction. Certificate-based clients need not share one certificate; scope or revoke individual access.</desc>
+  <metadata>{"objective_id": "d2-o11", "subskill_ids": ["d2-o11-s01"], "source": "../../objective-atlas/d2-atlas.html#d2-o11"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d2-o11 | Protect VPN connectivity</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Are we authenticating a network peer or a person, and what</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">is reachable after connection?</text>
+    <g role="img" aria-label="A site-to-site VPN device and Azure gateway must negotiate compatible Internet Key Exchange and IPsec policy before encrypted packets can reach routed, filtered destination networks.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Site-to-site</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">peer</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Matching Internet</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Key Exchange (IKE) /</text>
+      <text x="150.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">IPsec policy</text>
+      <text x="300.0" y="217.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">VPN Gateway</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Peer authentication</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">+ encryption</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">establish tunnel</text>
+      <text x="600.0" y="217.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Destination</text>
+      <text x="750.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">network</text>
+      <text x="750.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Routes + security</text>
+      <text x="750.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">groups constrain</text>
+      <text x="750.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">reachability</text>
+    </g>
+    <g role="img" aria-label="For Entra-authenticated point-to-site VPN, a user satisfies identity and Conditional Access policy through Azure VPN Client using OpenVPN. Tunnel access remains subject to routing and network filtering.">
+      <rect x="24.0" y="303.4" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="330.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Point-to-site</text>
+      <text x="150.0" y="355.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">user</text>
+      <text x="150.0" y="383.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Entra + Conditional</text>
+      <text x="150.0" y="407.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Access checks</text>
+      <text x="150.0" y="431.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">user/device</text>
+      <text x="300.0" y="387.4" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="303.4" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="330.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Entra tunnel</text>
+      <text x="450.0" y="358.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Azure VPN Client +</text>
+      <text x="450.0" y="382.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">OpenVPN required</text>
+      <text x="600.0" y="387.4" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="303.4" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="330.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Scoped</text>
+      <text x="750.0" y="355.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">reachability</text>
+      <text x="750.0" y="383.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Routed/allowed</text>
+      <text x="750.0" y="407.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">resources; log</text>
+      <text x="750.0" y="431.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">access and tunnels</text>
+    </g>
+    <rect x="20" y="462.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="481.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">A virtual private network (VPN) encrypts transport, not every allowed</text>
+    <text x="24" y="505.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">workload interaction. Certificate-based clients need not share one</text>
+    <text x="24" y="529.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">certificate; scope or revoke individual access.</text>
+    <text x="24" y="568.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o11-s01 | Implement and configure security for virtual private network (VPN)</text>
+    <text x="24" y="589.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">connections</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/secure-hybrid-connectivity-azure/3-harden-vpn-gateway-security/">
+      <text x="24" y="622.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: tunnel hardening</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-about">
+      <text x="24" y="642.4" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: client/authentication constraints</text>
+    </a>
+    <a href="../../objective-atlas/d2-atlas.html#d2-o11">
+      <text x="24" y="672.0" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="690.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

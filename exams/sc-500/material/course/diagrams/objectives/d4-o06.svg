@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d4-o06" viewBox="0 0 900 576">
+  <title id="title">d4-o06 · Discover external attack surface gaps</title>
+  <desc id="description">What can an outsider discover beyond the assets we already inventory? Known seeds lead recursive discovery through public domain, certificate, and registration relationships; discovered external assets and weaknesses reveal coverage gaps. External Attack Surface Management (EASM) finds outside-in exposure; internal cloud inventory alone cannot reveal every unknown external asset. Review discovered ownership before acting.</desc>
+  <metadata>{"objective_id": "d4-o06", "subskill_ids": ["d4-o06-s01", "d4-o06-s02"], "source": "../../objective-atlas/d4-atlas.html#d4-o06"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d4-o06 · Discover external attack surface gaps</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">What can an outsider discover beyond the assets we already</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">inventory?</text>
+    <g role="img" aria-label="Known seeds lead recursive discovery through public domain, certificate, and registration relationships; discovered external assets and weaknesses reveal coverage gaps.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Known seeds</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Domains, addresses,</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">ownership clues</text>
+      <text x="300.0" y="217.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Recursive</text>
+      <text x="450.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">discovery</text>
+      <text x="450.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Public relationships</text>
+      <text x="450.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">reveal further</text>
+      <text x="450.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">assets</text>
+      <text x="600.0" y="217.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">External</text>
+      <text x="750.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">exposure</text>
+      <text x="750.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Review assets,</text>
+      <text x="750.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">vulnerabilities,</text>
+      <text x="750.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">protection gaps</text>
+    </g>
+    <rect x="20" y="292.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="311.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">External Attack Surface Management (EASM) finds outside-in exposure;</text>
+    <text x="24" y="335.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">internal cloud inventory alone cannot reveal every unknown external asset.</text>
+    <text x="24" y="359.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Review discovered ownership before acting.</text>
+    <text x="24" y="398.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d4-o06-s01 | Discover unprotected assets with Microsoft Defender External Attack</text>
+    <text x="24" y="419.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">Surface Management (EASM)</text>
+    <text x="24" y="440.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d4-o06-s02 | Discover vulnerabilities with Defender EASM</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/discover-external-assets-vulnerabilities/3-discover-assets-recursive-discovery/">
+      <text x="24" y="473.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: recursive discovery</text>
+    </a>
+    <a href="../../objective-atlas/../../cheat-sheets/EXAM-DAY-CHEAT-SHEET.md">
+      <text x="24" y="493.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Reused external-vulnerability scope</text>
+    </a>
+    <a href="../../objective-atlas/d4-atlas.html#d4-o06">
+      <text x="24" y="523.0" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="541.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

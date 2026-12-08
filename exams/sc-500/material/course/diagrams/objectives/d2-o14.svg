@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d2-o14" viewBox="0 0 900 581">
+  <title id="title">d2-o14 | Publish private network services</title>
+  <desc id="description">Are we consuming a platform service, or publishing our own backend to consumers? In the standard load-balancer pattern, a consumer creates a private endpoint using a provider alias or resource ID. The provider approves access and Private Link service translates source addresses, then its Standard internal load balancer sends traffic to the provider backend. This does not peer the entire networks. Visibility/alias is discovery, not approval or application authorization. This is the standard load-balancer pattern; Direct Connect is a separately documented preview exception.</desc>
+  <metadata>{"objective_id": "d2-o14", "subskill_ids": ["d2-o14-s01"], "source": "../../objective-atlas/d2-atlas.html#d2-o14"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d2-o14 | Publish private network services</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Are we consuming a platform service, or publishing our own</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">backend to consumers?</text>
+    <g role="img" aria-label="In the standard load-balancer pattern, a consumer creates a private endpoint using a provider alias or resource ID. The provider approves access and Private Link service translates source addresses, then its Standard internal load balancer sends traffic to the provider backend. This does not peer the entire networks.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="199" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Consumer network</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Private endpoint</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">requests provider</text>
+      <text x="150.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">alias/resource ID;</text>
+      <text x="150.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">consumer uses its</text>
+      <text x="150.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">private IP</text>
+      <text x="300.0" y="240.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="199" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Provider Private</text>
+      <text x="450.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Link service</text>
+      <text x="450.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Connection approval</text>
+      <text x="450.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">+ source address</text>
+      <text x="450.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">translation isolate</text>
+      <text x="450.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">consumer addressing</text>
+      <text x="600.0" y="240.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="199" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Provider backend</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Standard internal</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">load balancer</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">frontend → backend</text>
+      <text x="750.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">service; no</text>
+      <text x="750.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">whole-network</text>
+      <text x="750.0" y="308.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">peering</text>
+    </g>
+    <rect x="20" y="339.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="358.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Visibility/alias is discovery, not approval or application authorization.</text>
+    <text x="24" y="382.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">This is the standard load-balancer pattern; Direct Connect is a separately</text>
+    <text x="24" y="406.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">documented preview exception.</text>
+    <text x="24" y="445.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o14-s01 | Configure Azure Private Link services to secure network resource access</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/eliminate-public-exposure-paas-private-link/4-expose-internal-services-azure-private-link-service/">
+      <text x="24" y="478.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: provider/consumer path</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/private-link/private-link-service-overview">
+      <text x="24" y="498.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: approval, NAT, preview boundary</text>
+    </a>
+    <a href="../../objective-atlas/d2-atlas.html#d2-o14">
+      <text x="24" y="528.0" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="546.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

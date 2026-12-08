@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o26" viewBox="0 0 900 490">
+  <title id="title">d3-o26 | Secure integration workflows</title>
+  <desc id="description">Who may start the workflow, and whose authority runs each action? A Logic Apps request trigger requires supported authentication and network restrictions; the workflow protects sensitive inputs and outputs from run history; supported connectors use a managed identity authorized at the destination. Consumption and Standard have different network capabilities; Standard enables private inbound/outbound patterns. Not every connector supports managed identity; securing history is not destination access control.</desc>
+  <metadata>{"objective_id": "d3-o26", "subskill_ids": ["d3-o26-s01"], "source": "../../objective-atlas/d3-atlas.html#d3-o26"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o26 | Secure integration workflows</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Who may start the workflow, and whose authority runs each</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">action?</text>
+    <g role="img" aria-label="A Logic Apps request trigger requires supported authentication and network restrictions; the workflow protects sensitive inputs and outputs from run history; supported connectors use a managed identity authorized at the destination.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Trigger boundary</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Authenticate +</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">restrict source</text>
+      <text x="150.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">network</text>
+      <text x="300.0" y="205.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Workflow history</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Secure sensitive</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">inputs and outputs</text>
+      <text x="600.0" y="205.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Connector</text>
+      <text x="750.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">boundary</text>
+      <text x="750.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Managed identity +</text>
+      <text x="750.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">target permission</text>
+    </g>
+    <rect x="20" y="268.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="287.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Consumption and Standard have different network capabilities; Standard</text>
+    <text x="24" y="311.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">enables private inbound/outbound patterns. Not every connector supports</text>
+    <text x="24" y="335.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">managed identity; securing history is not destination access control.</text>
+    <text x="24" y="374.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o26-s01 | Implement and configure Azure Logic Apps security controls</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-function-logic-apps/4-implement-security-controls-logic-apps/">
+      <text x="24" y="407.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: trigger, history, connector controls</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o26">
+      <text x="24" y="437.40000000000003" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="455.6" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

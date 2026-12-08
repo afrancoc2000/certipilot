@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o20" viewBox="0 0 900 600">
+  <title id="title">d1-o20 | Remove excessive resource permissions</title>
+  <desc id="description">Which grant still supplies the unwanted permission after your change? Inventory direct, group and inherited assignments and compare permissions with justified work. Remove or replace the actual excessive grant at its source, then reevaluate cumulative permissions to verify that the unwanted action is no longer allowed. A narrow replacement cannot restrict a surviving broad grant. Inherited assignments must be changed at their source. Inactivity is review evidence, not proof that disaster-recovery access is unnecessary.</desc>
+  <metadata>{"objective_id": "d1-o20", "subskill_ids": ["d1-o20-s01", "d1-o20-s02"], "source": "../../objective-atlas/d1-atlas.html#d1-o20"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o20 | Remove excessive resource permissions</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which grant still supplies the unwanted permission after</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">your change?</text>
+    <g role="img" aria-label="Inventory direct, group and inherited assignments and compare permissions with justified work. Remove or replace the actual excessive grant at its source, then reevaluate cumulative permissions to verify that the unwanted action is no longer allowed.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Reconstruct</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">grants</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Direct + group +</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">parent assignments;</text>
+      <text x="150.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">owner justification</text>
+      <text x="150.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">and usage evidence</text>
+      <text x="300.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Remove at source</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Revoke unused grant;</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">narrow role/scope;</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">use eligible access</text>
+      <text x="450.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">where supported</text>
+      <text x="600.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Recompute union</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Confirm required</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">work succeeds and</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">excessive operation</text>
+      <text x="750.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">is no longer allowed</text>
+    </g>
+    <rect x="20" y="316.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="335.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">A narrow replacement cannot restrict a surviving broad grant. Inherited</text>
+    <text x="24" y="359.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">assignments must be changed at their source. Inactivity is review</text>
+    <text x="24" y="383.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">evidence, not proof that disaster-recovery access is unnecessary.</text>
+    <text x="24" y="422.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o20-s01 | Evaluate overprivileged assignments with Azure role-based access</text>
+    <text x="24" y="443.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">control (RBAC)</text>
+    <text x="24" y="464.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o20-s02 | Remediate excessive Azure RBAC permissions</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/manage-right-size-rbac-role-assignments/4-evaluate-remediate-overprivileged-access/">
+      <text x="24" y="497.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: investigate and right-size</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/role-based-access-control/overview">
+      <text x="24" y="517.4" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: additive role grants</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o20">
+      <text x="24" y="547.0" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="565.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d4-o05" viewBox="0 0 900 547">
+  <title id="title">d4-o05 · Configure VM vulnerability management</title>
+  <desc id="description">Is this virtual machine actually being assessed? Defender Vulnerability Management agent-based scanning requires Defender for Servers Plan 1 or 2; agentless scanning requires Servers Plan 2 or Defender CSPM. Supported and included machines produce findings for remediation. Plan 1 does not by itself entitle agentless scanning. Scanner deployment: Owner at resource group; findings: Security Reader. Check support/configuration and exclusions.</desc>
+  <metadata>{"objective_id": "d4-o05", "subskill_ids": ["d4-o05-s01"], "source": "../../objective-atlas/d4-atlas.html#d4-o05"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d4-o05 · Configure VM vulnerability management</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Is this virtual machine actually being assessed?</text>
+    <g role="img" aria-label="Defender Vulnerability Management agent-based scanning requires Defender for Servers Plan 1 or 2; agentless scanning requires Servers Plan 2 or Defender CSPM. Supported and included machines produce findings for remediation.">
+      <rect x="24.0" y="106.79999999999998" width="252.0" height="151" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Scan entitlement</text>
+      <text x="150.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Agent: Servers P1/P2</text>
+      <text x="150.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Agentless: P2 or</text>
+      <text x="150.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">CSPM</text>
+      <text x="300.0" y="190.29999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="106.79999999999998" width="252.0" height="151" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Machine coverage</text>
+      <text x="450.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Supported,</text>
+      <text x="450.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">configured, not</text>
+      <text x="450.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">excluded from</text>
+      <text x="450.0" y="233.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">scanning</text>
+      <text x="600.0" y="190.29999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="106.79999999999998" width="252.0" height="151" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Findings → fixes</text>
+      <text x="750.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Remediate vulnerable</text>
+      <text x="750.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">software, not an</text>
+      <text x="750.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">active attack</text>
+    </g>
+    <rect x="20" y="264.79999999999995" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="283.79999999999995" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Plan 1 does not by itself entitle agentless scanning. Scanner deployment:</text>
+    <text x="24" y="307.59999999999997" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Owner at resource group; findings: Security Reader. Check</text>
+    <text x="24" y="331.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">support/configuration and exclusions.</text>
+    <text x="24" y="371.2" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d4-o05-s01 | Configure Microsoft Defender Vulnerability Management settings for</text>
+    <text x="24" y="392.2" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">Azure VMs</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/configure-defender-vulnerability-management/3-configure-vulnerability-scanning-azure-vms/">
+      <text x="24" y="425.2" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/deploy-vulnerability-assessment-defender-vulnerability-management">
+      <text x="24" y="444.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: scan prerequisites</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/exclude-machines-agentless-scanning">
+      <text x="24" y="464.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Exclusions</text>
+    </a>
+    <a href="../../objective-atlas/d4-atlas.html#d4-o05">
+      <text x="24" y="494.00000000000006" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="512.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d2-o13" viewBox="0 0 900 603">
+  <title id="title">d2-o13 | Privately access platform services</title>
+  <desc id="description">Does the name the client actually uses lead to the approved private endpoint? A client uses the ordinary service hostname. Linked private DNS or a hybrid resolver returns the approved endpoint's private IP for the correct service subresource. Private Link then carries traffic to the platform service, which still checks authorization. Endpoint creation is not public-access closure. Verify DNS and private routing, then disable public access. Data Lake operations can need both blob and dfs endpoints.</desc>
+  <metadata>{"objective_id": "d2-o13", "subskill_ids": ["d2-o13-s01"], "source": "../../objective-atlas/d2-atlas.html#d2-o13"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d2-o13 | Privately access platform services</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Does the name the client actually uses lead to the approved</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">private endpoint?</text>
+    <g role="img" aria-label="A client uses the ordinary service hostname. Linked private DNS or a hybrid resolver returns the approved endpoint's private IP for the correct service subresource. Private Link then carries traffic to the platform service, which still checks authorization.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Ordinary service</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">name</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Domain Name System</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">(DNS): linked</text>
+      <text x="150.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">private zone or</text>
+      <text x="150.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">hybrid forwarding</text>
+      <text x="150.0" y="309.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">returns private IP</text>
+      <text x="300.0" y="241.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Approved</text>
+      <text x="450.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">endpoint</text>
+      <text x="450.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Private NIC +</text>
+      <text x="450.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">correct target</text>
+      <text x="450.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">subresource; SQL</text>
+      <text x="450.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Database example:</text>
+      <text x="450.0" y="309.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">sqlServer</text>
+      <text x="600.0" y="241.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Platform service</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Private Link carries</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">the connection;</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">service</text>
+      <text x="750.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">authentication still</text>
+      <text x="750.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">applies</text>
+    </g>
+    <rect x="20" y="340.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="359.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Endpoint creation is not public-access closure. Verify DNS and private</text>
+    <text x="24" y="383.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">routing, then disable public access. Data Lake operations can need both</text>
+    <text x="24" y="407.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">blob and dfs endpoints.</text>
+    <text x="24" y="446.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o13-s01 | Configure private endpoints for Azure platform as a service (PaaS)</text>
+    <text x="24" y="467.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">resources</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/eliminate-public-exposure-paas-private-link/3-configure-private-endpoints-eliminate-public-paas-exposure/">
+      <text x="24" y="500.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: endpoint/DNS/closure</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints">
+      <text x="24" y="520.4" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: names and subresources</text>
+    </a>
+    <a href="../../objective-atlas/d2-atlas.html#d2-o13">
+      <text x="24" y="550.0" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="568.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

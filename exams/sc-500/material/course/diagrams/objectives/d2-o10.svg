@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d2-o10" viewBox="0 0 900 581">
+  <title id="title">d2-o10 | Secure wide-area connectivity</title>
+  <desc id="description">What forces branch and spoke traffic through inspection instead of direct hub routing? Branches and connected virtual networks send traffic into a Virtual WAN hub. Private or Internet routing intent selects the hub firewall as next hop; firewall policy then controls forwarding to the destination. Deploying a hub firewall is not enough: verify routing intent and propagated routes. Internet default routes do not propagate across hubs; secure local egress deliberately.</desc>
+  <metadata>{"objective_id": "d2-o10", "subskill_ids": ["d2-o10-s01"], "source": "../../objective-atlas/d2-atlas.html#d2-o10"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d2-o10 | Secure wide-area connectivity</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">What forces branch and spoke traffic through inspection</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">instead of direct hub routing?</text>
+    <g role="img" aria-label="Branches and connected virtual networks send traffic into a Virtual WAN hub. Private or Internet routing intent selects the hub firewall as next hop; firewall policy then controls forwarding to the destination.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="199" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Branch / spoke</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Connected private</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">networks send</text>
+      <text x="150.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">destination traffic</text>
+      <text x="150.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">into the Virtual WAN</text>
+      <text x="150.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">hub</text>
+      <text x="300.0" y="240.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="199" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Routing intent</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Private policy</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">and/or Internet</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">policy selects hub</text>
+      <text x="450.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Azure Firewall as</text>
+      <text x="450.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">next hop</text>
+      <text x="600.0" y="240.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="199" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Secured hub</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Firewall Policy</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">inspects routed</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">flows before</text>
+      <text x="750.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">forwarding to</text>
+      <text x="750.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">permitted</text>
+      <text x="750.0" y="308.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">destinations</text>
+    </g>
+    <rect x="20" y="339.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="358.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Deploying a hub firewall is not enough: verify routing intent and</text>
+    <text x="24" y="382.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">propagated routes. Internet default routes do not propagate across hubs;</text>
+    <text x="24" y="406.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">secure local egress deliberately.</text>
+    <text x="24" y="445.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o10-s01 | Configure Azure Virtual WAN security</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/centralize-traffic-inspection-azure-firewall/4-secure-virtual-wan-hub-azure-firewall/">
+      <text x="24" y="478.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: secured hub</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/virtual-wan/how-to-routing-policies">
+      <text x="24" y="498.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: routing intent and limits</text>
+    </a>
+    <a href="../../objective-atlas/d2-atlas.html#d2-o10">
+      <text x="24" y="528.0" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="546.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

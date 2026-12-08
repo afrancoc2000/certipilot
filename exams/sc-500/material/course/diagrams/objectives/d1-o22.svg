@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o22" viewBox="0 0 900 582">
+  <title id="title">d1-o22 | Deploy repeatable security configuration</title>
+  <desc id="description">What stops an insecure deployment that bypasses your pipeline? Version-controlled infrastructure templates express secure configuration, identities and assignments. Pipeline review and scanning catch defects before deployment. Azure Resource Manager independently applies assigned policies, rejecting matching noncompliant writes even outside the pipeline. Pipeline-only checks miss portal/API bypasses. A template is not proof of deployed state; verify effective configuration and drift. Policy rejection is not a universal transactional rollback of an entire deployment.</desc>
+  <metadata>{"objective_id": "d1-o22", "subskill_ids": ["d1-o22-s01"], "source": "../../objective-atlas/d1-atlas.html#d1-o22"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o22 | Deploy repeatable security configuration</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">What stops an insecure deployment that bypasses your</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">pipeline?</text>
+    <g role="img" aria-label="Version-controlled infrastructure templates express secure configuration, identities and assignments. Pipeline review and scanning catch defects before deployment. Azure Resource Manager independently applies assigned policies, rejecting matching noncompliant writes even outside the pipeline.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Declared</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">controls</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Versioned</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Bicep/ARM/Terraform</text>
+      <text x="150.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">defines settings,</text>
+      <text x="150.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">identity and least</text>
+      <text x="150.0" y="309.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">privilege</text>
+      <text x="300.0" y="241.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Pipeline gate</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Review + template</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">scanning catch</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">defects before</text>
+      <text x="450.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">apply; keep secrets</text>
+      <text x="450.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">out of code</text>
+      <text x="600.0" y="241.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Platform gate</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Assigned Policy Deny</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">rejects matching</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">noncompliant writes</text>
+      <text x="750.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">on any deployment</text>
+      <text x="750.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">route</text>
+    </g>
+    <rect x="20" y="340.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="359.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Pipeline-only checks miss portal/API bypasses. A template is not proof of</text>
+    <text x="24" y="383.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">deployed state; verify effective configuration and drift. Policy rejection</text>
+    <text x="24" y="407.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">is not a universal transactional rollback of an entire deployment.</text>
+    <text x="24" y="446.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o22-s01 | Implement and configure security controls with infrastructure as code</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-infrastructure-as-code/3-enforce-policy-compliance-iac-deployments/">
+      <text x="24" y="479.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: pipeline vs. platform enforcement</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/governance/policy/overview">
+      <text x="24" y="499.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: assignment scope and effects</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o22">
+      <text x="24" y="529.0" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="547.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

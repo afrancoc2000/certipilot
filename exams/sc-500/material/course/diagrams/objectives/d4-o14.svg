@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d4-o14" viewBox="0 0 900 528">
+  <title id="title">d4-o14 · Automate Sentinel response workflows</title>
+  <desc id="description">Who may invoke the workflow, and who may change its target? An incident trigger satisfying automation-rule conditions can invoke an authorized playbook; the workflow still requires separate permission for the target action. Sentinel connector playbooks use Azure Logic Apps; Defender generated playbooks are a different family. A trigger or successful sign-in does not prove a response succeeded.</desc>
+  <metadata>{"objective_id": "d4-o14", "subskill_ids": ["d4-o14-s01", "d4-o14-s02"], "source": "../../objective-atlas/d4-atlas.html#d4-o14"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d4-o14 · Automate Sentinel response workflows</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Who may invoke the workflow, and who may change its target?</text>
+    <g role="img" aria-label="An incident trigger satisfying automation-rule conditions can invoke an authorized playbook; the workflow still requires separate permission for the target action.">
+      <rect x="24.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Trigger +</text>
+      <text x="150.0" y="158.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">conditions</text>
+      <text x="150.0" y="186.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Automation rule</text>
+      <text x="150.0" y="210.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">chooses incident</text>
+      <text x="150.0" y="234.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">handling</text>
+      <text x="300.0" y="190.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Authorized</text>
+      <text x="450.0" y="158.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">invocation</text>
+      <text x="450.0" y="186.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Run the selected</text>
+      <text x="450.0" y="210.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">playbook workflow</text>
+      <text x="600.0" y="190.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Target</text>
+      <text x="750.0" y="158.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">authorization</text>
+      <text x="750.0" y="186.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Workflow identity</text>
+      <text x="750.0" y="210.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">must be allowed to</text>
+      <text x="750.0" y="234.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">act</text>
+    </g>
+    <rect x="20" y="265.79999999999995" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="284.79999999999995" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Sentinel connector playbooks use Azure Logic Apps; Defender generated</text>
+    <text x="24" y="308.59999999999997" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">playbooks are a different family. A trigger or successful sign-in does not</text>
+    <text x="24" y="332.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">prove a response succeeded.</text>
+    <text x="24" y="372.2" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d4-o14-s01 | Implement Microsoft Sentinel automation rules</text>
+    <text x="24" y="393.2" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d4-o14-s02 | Implement Microsoft Sentinel playbooks</text>
+    <a href="https://learn.microsoft.com/en-us/azure/sentinel/automate-incident-handling-with-automation-rules">
+      <text x="24" y="426.2" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: rule triggers, conditions, actions</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/sentinel/automation/run-playbooks">
+      <text x="24" y="445.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: playbook permissions and families</text>
+    </a>
+    <a href="../../objective-atlas/d4-atlas.html#d4-o14">
+      <text x="24" y="475.40000000000003" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="493.6" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

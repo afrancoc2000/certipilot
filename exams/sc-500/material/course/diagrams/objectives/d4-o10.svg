@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d4-o10" viewBox="0 0 900 507">
+  <title id="title">d4-o10 · Ingest Azure resource data</title>
+  <desc id="description">Which configured route carries this resource's events? For the Azure Activity connector, subscription activity is streamed to the chosen Log Analytics workspace through Azure Policy assignment; remediation applies the configuration to existing resources. Azure Activity setup requires subscription Owner in this procedure. This management-activity route is not every resource's diagnostic-log route; inspect each connector's permissions.</desc>
+  <metadata>{"objective_id": "d4-o10", "subskill_ids": ["d4-o10-s01"], "source": "../../objective-atlas/d4-atlas.html#d4-o10"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d4-o10 · Ingest Azure resource data</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which configured route carries this resource's events?</text>
+    <g role="img" aria-label="For the Azure Activity connector, subscription activity is streamed to the chosen Log Analytics workspace through Azure Policy assignment; remediation applies the configuration to existing resources.">
+      <rect x="24.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Azure Activity</text>
+      <text x="150.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Subscription</text>
+      <text x="150.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">management/activity</text>
+      <text x="150.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">events</text>
+      <text x="300.0" y="190.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Policy</text>
+      <text x="450.0" y="158.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">assignment</text>
+      <text x="450.0" y="186.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Set destination;</text>
+      <text x="450.0" y="210.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">remediate existing</text>
+      <text x="450.0" y="234.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">resources</text>
+      <text x="600.0" y="190.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Workspace</text>
+      <text x="750.0" y="158.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">records</text>
+      <text x="750.0" y="186.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Connector pipeline</text>
+      <text x="750.0" y="210.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">delivers activity</text>
+      <text x="750.0" y="234.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">evidence</text>
+    </g>
+    <rect x="20" y="265.79999999999995" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="284.79999999999995" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Azure Activity setup requires subscription Owner in this procedure. This</text>
+    <text x="24" y="308.59999999999997" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">management-activity route is not every resource's diagnostic-log route;</text>
+    <text x="24" y="332.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">inspect each connector's permissions.</text>
+    <text x="24" y="372.2" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d4-o10-s01 | Configure and use Microsoft data connectors for Azure resources</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/connect-microsoft-services-to-azure-sentinel/6-connect-azure-activity-connector/">
+      <text x="24" y="405.2" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: Azure Activity pipeline</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/sentinel/roles">
+      <text x="24" y="424.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: connector permissions</text>
+    </a>
+    <a href="../../objective-atlas/d4-atlas.html#d4-o10">
+      <text x="24" y="454.40000000000003" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="472.6" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

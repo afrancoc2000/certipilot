@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d4-o12" viewBox="0 0 900 696">
+  <title id="title">d4-o12 · Collect Windows security telemetry</title>
+  <desc id="description">Which events follow the direct or forwarded collection route? The Windows Security Events via AMA connector uses a data collection rule to filter source Security logs into SecurityEvent. Windows Event Forwarding sends source events to a Windows Event Collection machine running AMA; its collection rule sends forwarded events to WindowsEvent, not SecurityEvent. Rules querying SecurityEvent miss WindowsEvent-only data. Non-Azure AMA hosts need Arc. WEF: Windows Event Forwarding; WEC: Windows Event Collection; DCR: data collection rule.</desc>
+  <metadata>{"objective_id": "d4-o12", "subskill_ids": ["d4-o12-s01", "d4-o12-s02"], "source": "../../objective-atlas/d4-atlas.html#d4-o12"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d4-o12 · Collect Windows security telemetry</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which events follow the direct or forwarded collection</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">route?</text>
+    <g role="img" aria-label="The Windows Security Events via AMA connector uses a data collection rule to filter source Security logs into SecurityEvent.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Security log</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Source Windows host</text>
+      <text x="300.0" y="204.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">AMA + DCR</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Rule filters events</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">at source</text>
+      <text x="600.0" y="204.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">SecurityEvent</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Direct security</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">connector</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">destination</text>
+    </g>
+    <g role="img" aria-label="Windows Event Forwarding sends source events to a Windows Event Collection machine running AMA; its collection rule sends forwarded events to WindowsEvent, not SecurityEvent.">
+      <rect x="24.0" y="278.4" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="305.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">WEF sources</text>
+      <text x="150.0" y="333.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Forward host events</text>
+      <text x="300.0" y="349.9" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="278.4" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="305.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">WEC + AMA</text>
+      <text x="450.0" y="333.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Collector's DCR</text>
+      <text x="450.0" y="357.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">selects forwarded</text>
+      <text x="450.0" y="381.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">events</text>
+      <text x="600.0" y="349.9" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="278.4" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="305.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">WindowsEvent</text>
+      <text x="750.0" y="333.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Forwarded connector</text>
+      <text x="750.0" y="357.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">destination</text>
+    </g>
+    <rect x="20" y="412.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="431.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Rules querying SecurityEvent miss WindowsEvent-only data. Non-Azure AMA</text>
+    <text x="24" y="455.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">hosts need Arc. WEF: Windows Event Forwarding; WEC: Windows Event</text>
+    <text x="24" y="479.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Collection; DCR: data collection rule.</text>
+    <text x="24" y="518.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d4-o12-s01 | Implement and configure Windows Security event collection with data</text>
+    <text x="24" y="539.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">collection rules</text>
+    <text x="24" y="560.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d4-o12-s02 | Implement and configure Windows Event Forwarding (WEF) collection</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/connect-windows-hosts-to-azure-sentinel/2a-configure-data-collection-rules/">
+      <text x="24" y="593.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: DCR</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/sentinel/connect-services-windows-based">
+      <text x="24" y="613.4" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: direct/WEF prerequisites and tables</text>
+    </a>
+    <a href="../../objective-atlas/d4-atlas.html#d4-o12">
+      <text x="24" y="643.0" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="661.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

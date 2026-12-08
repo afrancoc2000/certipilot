@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o14" viewBox="0 0 900 579">
+  <title id="title">d1-o14 | Enforce policy-based security controls</title>
+  <desc id="description">Which resource condition must hold regardless of who deploys? Choose a parameterized built-in policy or author a custom rule using supported aliases. Assign it at the intended scope. Evaluation applies the selected effect: audit records, deny blocks, or supported modify and deploy-if-not-exists effects remediate with appropriate identity permissions. A definition without assignment governs nothing. Existing noncompliance needs assessment and, for supported effects, remediation tasks plus authorized managed identity—not merely a Deny assignment.</desc>
+  <metadata>{"objective_id": "d1-o14", "subskill_ids": ["d1-o14-s01", "d1-o14-s02"], "source": "../../objective-atlas/d1-atlas.html#d1-o14"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o14 | Enforce policy-based security controls</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which resource condition must hold regardless of who</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">deploys?</text>
+    <g role="img" aria-label="Choose a parameterized built-in policy or author a custom rule using supported aliases. Assign it at the intended scope. Evaluation applies the selected effect: audit records, deny blocks, or supported modify and deploy-if-not-exists effects remediate with appropriate identity permissions.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Express</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">invariant</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Parameterize</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">built-in; otherwise</text>
+      <text x="150.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">custom if/then with</text>
+      <text x="150.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">valid aliases</text>
+      <text x="300.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Assign scope</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Definition/initiative</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">+ parameters +</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">exclusions/exemptions</text>
+      <text x="600.0" y="229.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="176" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Apply effect</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Audit observes; Deny</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">blocks;</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Modify/DeployIfNotExists</text>
+      <text x="750.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">can remediate</text>
+    </g>
+    <rect x="20" y="316.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="335.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">A definition without assignment governs nothing. Existing noncompliance</text>
+    <text x="24" y="359.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">needs assessment and, for supported effects, remediation tasks plus</text>
+    <text x="24" y="383.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">authorized managed identity—not merely a Deny assignment.</text>
+    <text x="24" y="422.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o14-s01 | Implement and configure controls with built-in Azure Policy definitions</text>
+    <text x="24" y="443.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o14-s02 | Implement and configure controls with custom Azure Policy definitions</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/enforce-governance-azure-policy-resource-locks/3-create-deploy-custom-policy-definitions/">
+      <text x="24" y="476.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: built-in vs. custom and remediation</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/governance/policy/overview">
+      <text x="24" y="496.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Policy evaluation and effects</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o14">
+      <text x="24" y="526.0" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="544.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

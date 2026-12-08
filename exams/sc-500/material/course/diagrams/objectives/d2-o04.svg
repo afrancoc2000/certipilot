@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d2-o04" viewBox="0 0 900 723">
+  <title id="title">d2-o04 | Control storage authorization</title>
+  <desc id="description">Which authority grants this operation, and how can delegated access be withdrawn? For Blob access, an Entra identity or user delegation SAS is evaluated against data permissions and applicable SAS restrictions before an operation is authorized. A service SAS can reference a server-side stored access policy. Changing or deleting that policy changes authorization for subsequent requests referencing it, without rotating the account key. Stored policies do not apply to account or user-delegation SAS. For a leaked user-delegation SAS, revoke its delegation key; do not delete an unrelated policy.</desc>
+  <metadata>{"objective_id": "d2-o04", "subskill_ids": ["d2-o04-s01"], "source": "../../objective-atlas/d2-atlas.html#d2-o04"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d2-o04 | Control storage authorization</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which authority grants this operation, and how can delegated</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">access be withdrawn?</text>
+    <g role="img" aria-label="For Blob access, an Entra identity or user delegation SAS is evaluated against data permissions and applicable SAS restrictions before an operation is authorized.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="151" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Blob caller</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Entra token or</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">user-delegation</text>
+      <text x="150.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">shared access</text>
+      <text x="150.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">signature (SAS)</text>
+      <text x="300.0" y="216.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="151" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Data permissions</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Scoped data role +</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">applicable SAS</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">restrictions</text>
+      <text x="600.0" y="216.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="151" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Data operation</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Management-plane</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">access is not data</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">permission</text>
+    </g>
+    <g role="img" aria-label="A service SAS can reference a server-side stored access policy. Changing or deleting that policy changes authorization for subsequent requests referencing it, without rotating the account key.">
+      <rect x="24.0" y="302.4" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="329.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Service SAS</text>
+      <text x="150.0" y="357.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Account-key</text>
+      <text x="150.0" y="381.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">signature + policy</text>
+      <text x="150.0" y="405.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">identifier</text>
+      <text x="300.0" y="386.4" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="302.4" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="329.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Stored access</text>
+      <text x="450.0" y="354.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">policy</text>
+      <text x="450.0" y="382.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Permissions/time</text>
+      <text x="450.0" y="406.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">window; edit or</text>
+      <text x="450.0" y="430.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">delete</text>
+      <text x="600.0" y="386.4" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="302.4" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="329.4" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Next requests</text>
+      <text x="750.0" y="357.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Policy constrains</text>
+      <text x="750.0" y="381.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">authorization; no</text>
+      <text x="750.0" y="405.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">key rotation</text>
+    </g>
+    <rect x="20" y="461.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="480.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Stored policies do not apply to account or user-delegation SAS. For a</text>
+    <text x="24" y="504.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">leaked user-delegation SAS, revoke its delegation key; do not delete an</text>
+    <text x="24" y="528.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">unrelated policy.</text>
+    <text x="24" y="567.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o04-s01 | Manage storage access, including access policies</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-storage-account-security/4-manage-stored-access-policies/">
+      <text x="24" y="600.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: policy indirection</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview">
+      <text x="24" y="620.4" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: SAS boundaries</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/storage/blobs/security-recommendations">
+      <text x="24" y="640.0" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Revocation guidance</text>
+    </a>
+    <a href="../../objective-atlas/d2-atlas.html#d2-o04">
+      <text x="24" y="669.6" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="687.8000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d2-o09" viewBox="0 0 900 603">
+  <title id="title">d2-o09 | Centralize network access policy</title>
+  <desc id="description">Which central decision must local security groups be unable to override? Virtual Network Manager deploys security admin rules to scoped network groups and regions. Admin Deny drops traffic, Always Allow bypasses NSGs, and ordinary Allow continues to local NSG evaluation. Always Allow bypasses NSG evaluation, not missing routes or application authentication. Deployment is eventually consistent; security admin rules currently exclude private endpoints.</desc>
+  <metadata>{"objective_id": "d2-o09", "subskill_ids": ["d2-o09-s01"], "source": "../../objective-atlas/d2-atlas.html#d2-o09"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d2-o09 | Centralize network access policy</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which central decision must local security groups be unable</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">to override?</text>
+    <g role="img" aria-label="Virtual Network Manager deploys security admin rules to scoped network groups and regions. Admin Deny drops traffic, Always Allow bypasses NSGs, and ordinary Allow continues to local NSG evaluation.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Governed</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">networks</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Azure Virtual</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Network Manager</text>
+      <text x="150.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">scope → network</text>
+      <text x="150.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">group → regional</text>
+      <text x="150.0" y="309.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">deployment</text>
+      <text x="300.0" y="241.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Admin rules</text>
+      <text x="450.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">first</text>
+      <text x="450.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Deny → stop; Always</text>
+      <text x="450.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Allow → skip NSGs;</text>
+      <text x="450.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">ordinary Allow →</text>
+      <text x="450.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">NSGs</text>
+      <text x="600.0" y="241.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="200" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Ordinary Allow</text>
+      <text x="750.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">path</text>
+      <text x="750.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Local subnet/NIC</text>
+      <text x="750.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">rules may still</text>
+      <text x="750.0" y="261.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">deny; admin Allow is</text>
+      <text x="750.0" y="285.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">not forced delivery</text>
+    </g>
+    <rect x="20" y="340.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="359.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Always Allow bypasses NSG evaluation, not missing routes or application</text>
+    <text x="24" y="383.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">authentication. Deployment is eventually consistent; security admin rules</text>
+    <text x="24" y="407.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">currently exclude private endpoints.</text>
+    <text x="24" y="446.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o09-s01 | Implement and configure access policies with Azure Virtual Network</text>
+    <text x="24" y="467.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">Manager</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/segment-isolate-workloads-network-security-controls/5-enforce-consistent-policy-azure-virtual-network-manager/">
+      <text x="24" y="500.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: central deployment</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/virtual-network-manager/concept-security-admins">
+      <text x="24" y="520.4" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: exact action precedence</text>
+    </a>
+    <a href="../../objective-atlas/d2-atlas.html#d2-o09">
+      <text x="24" y="550.0" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="568.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

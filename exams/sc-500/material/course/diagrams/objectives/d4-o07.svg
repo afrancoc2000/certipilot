@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d4-o07" viewBox="0 0 900 509">
+  <title id="title">d4-o07 · Provision Sentinel collection workspaces</title>
+  <desc id="description">Where will a connected source's evidence become available? Source connectors deliver evidence to a chosen Log Analytics workspace with Sentinel enabled; authorized investigators query the arriving records. Workspace region determines stored log location; changing region requires a new workspace. Enabling Sentinel does not configure every source connector.</desc>
+  <metadata>{"objective_id": "d4-o07", "subskill_ids": ["d4-o07-s01", "d4-o07-s02"], "source": "../../objective-atlas/d4-atlas.html#d4-o07"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d4-o07 · Provision Sentinel collection workspaces</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Where will a connected source's evidence become available?</text>
+    <g role="img" aria-label="Source connectors deliver evidence to a chosen Log Analytics workspace with Sentinel enabled; authorized investigators query the arriving records.">
+      <rect x="24.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Connected source</text>
+      <text x="150.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Connector routes</text>
+      <text x="150.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">events to the chosen</text>
+      <text x="150.0" y="209.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">destination</text>
+      <text x="300.0" y="190.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Workspace +</text>
+      <text x="450.0" y="158.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Sentinel</text>
+      <text x="450.0" y="186.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Create Log Analytics</text>
+      <text x="450.0" y="210.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">workspace; enable</text>
+      <text x="450.0" y="234.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Sentinel on it</text>
+      <text x="600.0" y="190.79999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="106.79999999999998" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="133.79999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Investigation</text>
+      <text x="750.0" y="161.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Authorized access to</text>
+      <text x="750.0" y="185.79999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">arriving records</text>
+    </g>
+    <rect x="20" y="265.79999999999995" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="284.79999999999995" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Workspace region determines stored log location; changing region requires</text>
+    <text x="24" y="308.59999999999997" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">a new workspace. Enabling Sentinel does not configure every source</text>
+    <text x="24" y="332.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">connector.</text>
+    <text x="24" y="372.2" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d4-o07-s01 | Create Microsoft Sentinel workspaces</text>
+    <text x="24" y="393.2" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d4-o07-s02 | Connect workspaces in Microsoft Sentinel</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/create-manage-azure-sentinel-workspaces/3-create-azure-sentinel-workspace/">
+      <text x="24" y="426.2" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: create workspace and add Sentinel</text>
+    </a>
+    <a href="../../objective-atlas/d4-atlas.html#d4-o07">
+      <text x="24" y="455.8" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="474.0" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o22" viewBox="0 0 900 569">
+  <title id="title">d3-o22 | Secure managed Kubernetes workloads</title>
+  <desc id="description">Which identity, packet, or pod capability crosses this boundary? Azure Kubernetes Service has independent controls: authenticate operators and authorize Kubernetes API actions; restrict network paths and pod privileges; federate pod service accounts to limited Azure identities for downstream resources. Azure Kubernetes Service (AKS) management rights do not equal pod-to-resource permission. Audit/warn admission modes do not reject pods; enforce the intended standard.</desc>
+  <metadata>{"objective_id": "d3-o22", "subskill_ids": ["d3-o22-s01"], "source": "../../objective-atlas/d3-atlas.html#d3-o22"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o22 | Secure managed Kubernetes workloads</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which identity, packet, or pod capability crosses this</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">boundary?</text>
+    <g role="img" aria-label="Azure Kubernetes Service has independent controls: authenticate operators and authorize Kubernetes API actions; restrict network paths and pod privileges; federate pod service accounts to limited Azure identities for downstream resources.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Cluster entry</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Entra authentication</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">+ scoped roles</text>
+      <text x="300.0" y="204.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">+</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Pod boundary</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Network policy +</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">restricted security</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">context</text>
+      <text x="600.0" y="204.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">+</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="127" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Resource access</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Federated workload</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">identity + secret</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">mount</text>
+    </g>
+    <rect x="20" y="267.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="286.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Azure Kubernetes Service (AKS) management rights do not equal</text>
+    <text x="24" y="310.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">pod-to-resource permission. Audit/warn admission modes do not reject pods;</text>
+    <text x="24" y="334.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">enforce the intended standard.</text>
+    <text x="24" y="373.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o22-s01 | Implement and configure security controls for Azure Kubernetes Service</text>
+    <text x="24" y="394.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">(AKS)</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/2-control-kubernetes-cluster-access-entra/">
+      <text x="24" y="427.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: cluster access</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/3-secure-kubernetes-network-access/">
+      <text x="24" y="447.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Network boundaries</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/5-enforce-pod-container-security/">
+      <text x="24" y="467.00000000000006" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Pod security</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/4-implement-workload-identity-secrets-management/">
+      <text x="24" y="486.6000000000001" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Workload federation</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o22">
+      <text x="24" y="516.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="534.4000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

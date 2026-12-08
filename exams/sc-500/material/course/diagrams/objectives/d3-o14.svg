@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o14" viewBox="0 0 900 510">
+  <title id="title">d3-o14 | Limit administrative port exposure time</title>
+  <desc id="description">Which source needs this port, for how long, and who can request it? Just-in-time policy restricts management ports; an authorized request opens a time-limited network window for an approved source and port; at expiry the temporary grant ends, subject to effective network rules. Just-in-time (JIT) requires Defender for Servers Plan 2. Existing allow rules can defeat restriction; expiry does not guarantee termination of an established session.</desc>
+  <metadata>{"objective_id": "d3-o14", "subskill_ids": ["d3-o14-s01"], "source": "../../objective-atlas/d3-atlas.html#d3-o14"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o14 | Limit administrative port exposure time</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which source needs this port, for how long, and who can</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">request it?</text>
+    <g role="img" aria-label="Just-in-time policy restricts management ports; an authorized request opens a time-limited network window for an approved source and port; at expiry the temporary grant ends, subject to effective network rules.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Normally</text>
+      <text x="150.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">restricted</text>
+      <text x="150.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Selected ports</text>
+      <text x="150.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">behind network rules</text>
+      <text x="300.0" y="205.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Authorized</text>
+      <text x="450.0" y="185.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">request</text>
+      <text x="450.0" y="213.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Bound source + port</text>
+      <text x="450.0" y="237.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">+ duration</text>
+      <text x="600.0" y="205.39999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="128" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Window expires</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Temporary network</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">grant ends</text>
+    </g>
+    <rect x="20" y="268.4" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="287.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Just-in-time (JIT) requires Defender for Servers Plan 2. Existing allow</text>
+    <text x="24" y="311.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">rules can defeat restriction; expiry does not guarantee termination of an</text>
+    <text x="24" y="335.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">established session.</text>
+    <text x="24" y="374.8" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o14-s01 | Enable and enforce just-in-time (JIT) VM access</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/enable-enforce-just-in-time-vm-access/3-enable-configure-policies/">
+      <text x="24" y="407.8" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: JIT policy boundaries</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-select-plan">
+      <text x="24" y="427.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Plan requirements</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o14">
+      <text x="24" y="457.00000000000006" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="475.20000000000005" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

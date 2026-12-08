@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SC-500 | Cross-Domain Decision Locks</title>
+  <link rel="stylesheet" href="onepager.css">
+</head>
+<body class="theme-extra">
+<article class="sheet">
+  <header>
+    <h1>SC-500 | Cross-Domain Decision Locks</h1>
+    <p>A supplemental review sheet, not a fifth domain or a claim that the official outline is complete here.</p>
+  </header>
+  <main>
+    <div class="column">
+      <section>
+        <h2>1. Root: what operation failed?</h2>
+        <p>Identify caller, target, verb, scope, and timing before choosing a service.</p>
+        <p class="root">Sign in / activate / connect / read / assess / collect / respond are different verbs.</p>
+        <p>A familiar product name is not evidence it controls the gate in the scenario.</p>
+      </section>
+      <section>
+        <h2>2. Wrong-plane distractor [2]</h2>
+        <p><b>Mechanism:</b> vault management and object access have independent authorization.</p>
+        <p><b>Failure:</b> a management role does not automatically permit retrieving secret values.</p>
+        <p><b>Check:</b> data operation, permission model, and least sufficient object permissions.</p>
+      </section>
+      <section>
+        <h2>3. Wrong-boundary distractor [3, 4]</h2>
+        <p><b>Mechanism:</b> the service must be reachable and authorize the caller.</p>
+        <p><b>Failure:</b> a private endpoint cannot supply a missing data permission; a role cannot fix incorrect name resolution.</p>
+        <p><b>Check:</b> endpoint approval, resolved address, route, filtering, and target authorization.</p>
+      </section>
+    </div>
+    <div class="column">
+      <section>
+        <h2>4. Wrong-verb distractor [5]</h2>
+        <p><b>Mechanism:</b> policy effects and configuration determine assessment/enforcement/remediation behavior.</p>
+        <p><b>Failure:</b> detecting noncompliance is not equivalent to preventing or repairing it.</p>
+        <p><b>Check:</b> the actual required outcome and whether it applies to existing or future state.</p>
+      </section>
+      <section>
+        <h2>5. Wrong-time distractor [1, 6]</h2>
+        <p><b>Role activation:</b> when may the identity exercise a privilege?</p>
+        <p><b>Virtual machine port exposure:</b> when may traffic reach the management port?</p>
+        <p>The two just-in-time mechanisms act on different gates. Determine which one the requirement names.</p>
+      </section>
+      <section>
+        <h2>6. Wrong-layer distractor [1, 7]</h2>
+        <p><b>AI controls:</b> data exposure, agent identity, runtime protection, gateway traffic, guardrails, and monitoring are complementary.</p>
+        <p><b>Failure:</b> a model guardrail cannot replace a storage permission boundary.</p>
+        <p><b>Check:</b> what a compromised identity could access even if the model behaved perfectly.</p>
+      </section>
+    </div>
+    <div class="column">
+      <section>
+        <h2>7. Incomplete-chain distractor [8]</h2>
+        <p>Installed content is not proof of data ingestion. Ingestion is not proof of successful response.</p>
+        <p>For automation, check the trigger/conditions, playbook invocation permission, and target-action permission.</p>
+        <p class="root">A successful upstream step does not prove the downstream step ran.</p>
+      </section>
+      <section>
+        <h2>8. Wrong least-privilege tie-break</h2>
+        <p>A broad role can work and still be the wrong answer when a narrower role satisfies every constraint.</p>
+        <p>Permission set -> assignment scope -> activation duration. Do not widen unrelated gates as a troubleshooting shortcut.</p>
+        <p>Then verify both a permitted action and an action that should remain forbidden.</p>
+      </section>
+      <section>
+        <h2>9. Breadth check before the exam [1]</h2>
+        <p><b>D1:</b> identity, vault, policy, roles, locks, backup, code.</p>
+        <p><b>D2:</b> storage, SQL, network boundaries and diagnostics.</p>
+        <p><b>D3:</b> AI, servers, containers and applications.</p>
+        <p><b>D4:</b> posture, exposure, telemetry, automation and Security Copilot.</p>
+        <p><a href="../../course/VISUAL-COVERAGE.html">87-objective atlas</a> and <a href="../../course/diagrams/README.md">reusable diagrams</a> supply the detailed map; reading is not mastery.</p>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Original review notes | Checked 2026-12-07 | Full citations: <a href="../EXAM-DAY-CHEAT-SHEET.html">exam-day cheat sheet</a> | Official scope: <a href="../../../blueprint.json">blueprint</a>.</p>
+    <p>Sources: [1] <a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500">SC-500</a>;
+      [2] <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide">Key Vault</a>;
+      [3] <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-network-security">Storage networking</a>;
+      [4] <a href="https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview">Private endpoints</a>;
+      [5] <a href="https://learn.microsoft.com/en-us/azure/governance/policy/overview">Policy</a>;
+      [6] <a href="https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure">PIM</a>;
+      [7] <a href="https://learn.microsoft.com/en-us/training/paths/implement-ai-security/">AI security</a>;
+      [8] <a href="https://learn.microsoft.com/en-us/azure/sentinel/automate-incident-handling-with-automation-rules">Sentinel automation</a>.</p>
+  </footer>
+</article>
+</body>
+</html>

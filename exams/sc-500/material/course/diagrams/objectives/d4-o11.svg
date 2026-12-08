@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d4-o11" viewBox="0 0 900 587">
+  <title id="title">d4-o11 · Collect syslog and normalized security events</title>
+  <desc id="description">Which syslog / Common Event Format (CEF) hop needs encryption? A syslog or Common Event Format source sends messages to the Linux syslog daemon over a separately secured incoming hop; Azure Monitor Agent and its data collection rule forward selected messages to the workspace. Secure onward transport does not encrypt the incoming hop. Verify source/daemon Transport Layer Security (TLS), event format, and arrival independently.</desc>
+  <metadata>{"objective_id": "d4-o11", "subskill_ids": ["d4-o11-s01", "d4-o11-s02"], "source": "../../objective-atlas/d4-atlas.html#d4-o11"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d4-o11 · Collect syslog and normalized security</text>
+    <text x="24" y="62.199999999999996" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">events</text>
+    <text x="24" y="100.39999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which syslog / Common Event Format (CEF) hop needs</text>
+    <text x="24" y="126.99999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">encryption?</text>
+    <g role="img" aria-label="A syslog or Common Event Format source sends messages to the Linux syslog daemon over a separately secured incoming hop; Azure Monitor Agent and its data collection rule forward selected messages to the workspace.">
+      <rect x="24.0" y="165.6" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Syslog / CEF</text>
+      <text x="150.0" y="217.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">source</text>
+      <text x="150.0" y="245.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Secure incoming</text>
+      <text x="150.0" y="269.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">transport with TLS</text>
+      <text x="150.0" y="293.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">when required</text>
+      <text x="300.0" y="249.6" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="165.6" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Linux syslog</text>
+      <text x="450.0" y="217.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">daemon</text>
+      <text x="450.0" y="245.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Receives the source</text>
+      <text x="450.0" y="269.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">messages</text>
+      <text x="600.0" y="249.6" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="165.6" width="252.0" height="152" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">AMA + collection</text>
+      <text x="750.0" y="217.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">rule</text>
+      <text x="750.0" y="245.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Facility/severity</text>
+      <text x="750.0" y="269.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">filters select</text>
+      <text x="750.0" y="293.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">workspace events</text>
+    </g>
+    <rect x="20" y="324.6" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="343.6" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Secure onward transport does not encrypt the incoming hop. Verify</text>
+    <text x="24" y="367.40000000000003" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">source/daemon Transport Layer Security (TLS), event format, and arrival</text>
+    <text x="24" y="391.20000000000005" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">independently.</text>
+    <text x="24" y="431.00000000000006" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d4-o11-s01 | Implement and configure syslog collection</text>
+    <text x="24" y="452.00000000000006" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d4-o11-s02 | Implement and configure Common Event Format (CEF) collection</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/connect-common-event-format-logs-to-azure-sentinel/2-plan-for-common-event-format-cef-connector">
+      <text x="24" y="485.00000000000006" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: CEF topology (same-session facts)</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/sentinel/connect-cef-syslog-ama">
+      <text x="24" y="504.6000000000001" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: AMA, filters, TLS hop</text>
+    </a>
+    <a href="../../objective-atlas/d4-atlas.html#d4-o11">
+      <text x="24" y="534.2" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="552.4000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

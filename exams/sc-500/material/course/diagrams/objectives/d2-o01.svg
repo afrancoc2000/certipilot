@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d2-o01" viewBox="0 0 900 533">
+  <title id="title">d2-o01 | Harden storage account configuration</title>
+  <desc id="description">Which account-wide gate stops an unsafe request before data is returned? A Blob request must use HTTPS and an accepted TLS version, then pass account-level anonymous access restrictions and authorization before reading data encrypted at rest. Encryption does not stop an authorized copy. Disable unneeded cross-tenant object replication to prevent that replication path.</desc>
+  <metadata>{"objective_id": "d2-o01", "subskill_ids": ["d2-o01-s01"], "source": "../../objective-atlas/d2-atlas.html#d2-o01"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d2-o01 | Harden storage account configuration</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Which account-wide gate stops an unsafe request before data</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">is returned?</text>
+    <g role="img" aria-label="A Blob request must use HTTPS and an accepted TLS version, then pass account-level anonymous access restrictions and authorization before reading data encrypted at rest.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="175" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Transport gate</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Require HTTPS;</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">minimum Transport</text>
+      <text x="150.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Layer Security (TLS)</text>
+      <text x="150.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">version rejects</text>
+      <text x="150.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">older clients</text>
+      <text x="300.0" y="228.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="175" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Account gate</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Disable anonymous</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Blob reads; require</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">authorized access</text>
+      <text x="450.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">even if a container</text>
+      <text x="450.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">was public</text>
+      <text x="600.0" y="228.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="175" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Stored data</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Encrypted at rest;</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">customer-managed</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">keys add control</text>
+      <text x="750.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">over the encryption</text>
+      <text x="750.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">key</text>
+    </g>
+    <rect x="20" y="315.4" width="860" height="61.6" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="334.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Encryption does not stop an authorized copy. Disable unneeded cross-tenant</text>
+    <text x="24" y="358.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">object replication to prevent that replication path.</text>
+    <text x="24" y="398.0" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d2-o01-s01 | Implement and configure storage account security</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/implement-storage-account-security/2-configure-storage-account-security/">
+      <text x="24" y="431.0" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: account baseline</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/storage/blobs/security-recommendations">
+      <text x="24" y="450.6" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Product: storage hardening</text>
+    </a>
+    <a href="../../objective-atlas/d2-atlas.html#d2-o01">
+      <text x="24" y="480.20000000000005" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="498.40000000000003" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

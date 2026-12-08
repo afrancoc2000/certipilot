@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d3-o13" viewBox="0 0 900 471">
+  <title id="title">d3-o13 | Provide managed administrative connectivity</title>
+  <desc id="description">Where does the public management connection terminate? The administrator connects to Bastion over HTTPS; Bastion establishes a private RDP or SSH connection to the target VM. The VM needs no public IP but must permit the Bastion subnet and still authenticate the administrator. Remote Desktop Protocol (RDP) / Secure Shell (SSH) still need guest authorization. Choose the tier for native client, recording, or private-only needs; do not expose VM ports publicly.</desc>
+  <metadata>{"objective_id": "d3-o13", "subskill_ids": ["d3-o13-s01"], "source": "../../objective-atlas/d3-atlas.html#d3-o13"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d3-o13 | Provide managed administrative</text>
+    <text x="24" y="62.199999999999996" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">connectivity</text>
+    <text x="24" y="100.39999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Where does the public management connection terminate?</text>
+    <g role="img" aria-label="The administrator connects to Bastion over HTTPS; Bastion establishes a private RDP or SSH connection to the target VM. The VM needs no public IP but must permit the Bastion subnet and still authenticate the administrator.">
+      <rect x="24.0" y="139.0" width="252.0" height="103" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="166.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Administrator</text>
+      <text x="150.0" y="194.0" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">HTTPS to managed</text>
+      <text x="150.0" y="218.0" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">entry point</text>
+      <text x="300.0" y="198.5" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="139.0" width="252.0" height="103" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="166.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Azure Bastion</text>
+      <text x="450.0" y="194.0" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Reachable subnet and</text>
+      <text x="450.0" y="218.0" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">correct service tier</text>
+      <text x="600.0" y="198.5" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="139.0" width="252.0" height="103" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="166.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Private VM</text>
+      <text x="750.0" y="194.0" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">RDP/SSH allowed from</text>
+      <text x="750.0" y="218.0" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Bastion</text>
+    </g>
+    <rect x="20" y="249.0" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="268.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">Remote Desktop Protocol (RDP) / Secure Shell (SSH) still need guest</text>
+    <text x="24" y="291.8" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">authorization. Choose the tier for native client, recording, or</text>
+    <text x="24" y="315.6" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">private-only needs; do not expose VM ports publicly.</text>
+    <text x="24" y="355.40000000000003" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d3-o13-s01 | Plan and implement Azure Bastion</text>
+    <a href="https://learn.microsoft.com/en-us/training/modules/plan-implement-azure-bastion/2-plan-azure-bastion-deployment/">
+      <text x="24" y="388.40000000000003" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Course: Bastion access model</text>
+    </a>
+    <a href="../../objective-atlas/d3-atlas.html#d3-o13">
+      <text x="24" y="418.00000000000006" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="436.20000000000005" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o11" viewBox="0 0 900 662">
+  <title id="title">d1-o11 | Manage vault objects</title>
+  <desc id="description">What changes when material rotates, and what must consumers retain? Generate or import keys, set secrets, or issue or import certificates. New material creates a new version. Consumers adopt the new version while retaining old key versions needed to decrypt existing data; certificate policy controls supported renewal. New versions do not instantly update every consumer. Retain old keys needed for decryption. Secret expiry does not universally block GET; disable/revoke deliberately. Certificate renewal support depends on issuer.</desc>
+  <metadata>{"objective_id": "d1-o11", "subskill_ids": ["d1-o11-s01", "d1-o11-s02", "d1-o11-s03"], "source": "../../objective-atlas/d1-atlas.html#d1-o11"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o11 | Manage vault objects</text>
+    <text x="24" y="68.19999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">What changes when material rotates, and what must consumers</text>
+    <text x="24" y="94.79999999999998" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">retain?</text>
+    <g role="img" aria-label="Generate or import keys, set secrets, or issue or import certificates. New material creates a new version. Consumers adopt the new version while retaining old key versions needed to decrypt existing data; certificate policy controls supported renewal.">
+      <rect x="24.0" y="133.39999999999998" width="252.0" height="175" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Create material</text>
+      <text x="150.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Key:</text>
+      <text x="150.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">generate/import;</text>
+      <text x="150.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">secret: set;</text>
+      <text x="150.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">certificate:</text>
+      <text x="150.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">issue/import</text>
+      <text x="300.0" y="228.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="133.39999999999998" width="252.0" height="175" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Versioned object</text>
+      <text x="450.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Key: crypto</text>
+      <text x="450.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">operations; secret:</text>
+      <text x="450.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">value retrieval;</text>
+      <text x="450.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">certificate: linked</text>
+      <text x="450.0" y="284.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">key + secret</text>
+      <text x="600.0" y="228.89999999999998" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="133.39999999999998" width="252.0" height="175" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="160.39999999999998" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Rotate + adopt</text>
+      <text x="750.0" y="188.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Key rotation policy;</text>
+      <text x="750.0" y="212.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">secret value update;</text>
+      <text x="750.0" y="236.39999999999998" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">supported issuer</text>
+      <text x="750.0" y="260.4" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">renewal</text>
+    </g>
+    <rect x="20" y="315.4" width="860" height="109.2" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="334.4" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">New versions do not instantly update every consumer. Retain old keys</text>
+    <text x="24" y="358.2" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">needed for decryption. Secret expiry does not universally block GET;</text>
+    <text x="24" y="382.0" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">disable/revoke deliberately. Certificate renewal support depends on</text>
+    <text x="24" y="405.8" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">issuer.</text>
+    <text x="24" y="445.6" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o11-s01 | Manage cryptographic keys</text>
+    <text x="24" y="466.6" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o11-s02 | Manage secrets</text>
+    <text x="24" y="487.6" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o11-s03 | Manage certificates</text>
+    <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/about-keys-secrets-certificates">
+      <text x="24" y="520.6" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Object versions</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/key-vault/keys/how-to-configure-key-rotation">
+      <text x="24" y="540.2" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Key rotation</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/key-vault/secrets/about-secrets">
+      <text x="24" y="559.8000000000001" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Secrets</text>
+    </a>
+    <a href="https://learn.microsoft.com/en-us/azure/key-vault/certificates/about-certificates">
+      <text x="24" y="579.4000000000001" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Certificates</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o11">
+      <text x="24" y="609.0000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="627.2000000000002" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>

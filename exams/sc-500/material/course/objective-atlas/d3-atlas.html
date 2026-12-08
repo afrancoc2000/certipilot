@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SC-500 | D3 exhaustive objective atlas</title>
+  <link rel="stylesheet" href="atlas.css">
+</head>
+<body>
+<article class="page">
+  <header><h1>SC-500 | D3 Secure compute: data exposure and agent entry</h1><p>Original diagrams | Checked 2026-12-07 | page 1 of 8</p></header>
+  <main class="grid">
+    <figure class="objective" id="d3-o01" data-objective="d3-o01" data-checked="2026-12-07">
+      <h2>d3-o01 | Find overshared collaboration data</h2>
+      <p class="root">Can a legitimate reader already reach content they should not see?</p>
+      <div class="diagram" role="img" aria-label="Sensitive SharePoint content combined with broad permissions becomes eligible grounding for that reader; Purview assessment reveals the mismatch.">
+        <div class="node"><strong>Sensitive files</strong>Labels reveal business sensitivity</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Broad sharing</strong>Reader already has permission</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Grounding exposure</strong>Assess sites; narrow access</div>
+      </div>
+      <p class="trap">Copilot respects existing permissions; broad permissions are the exposure. Discovery restrictions do not revoke file access.</p>
+      <ul class="subskills"><li data-subskill="d3-o01-s01">Identify SharePoint data overexposure</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/identify-ai-data-risks-purview/3-assess-sharepoint-overexposure/">Course: SharePoint assessment</a></p>
+    </figure>
+    <figure class="objective" id="d3-o02" data-objective="d3-o02" data-checked="2026-12-07">
+      <h2>d3-o02 | Assess Copilot and AI application data risks</h2>
+      <p class="root">Which interaction moved sensitive information across a boundary?</p>
+      <div class="diagram" role="img" aria-label="Copilot grounding and other AI application interactions feed Purview activity evidence through their supported integrations; review user, data sensitivity, and destination to assess exposure.">
+        <div class="node"><strong>Copilot</strong>Prompts, responses, grounding</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Purview DSPM</strong>Correlates identity + sensitive data</div><span class="edge" aria-hidden="true">&larr;</span>
+        <div class="node"><strong>Other AI apps</strong>Integrated app or browser signals</div>
+      </div>
+      <p class="trap">Data Security Posture Management (DSPM) findings are not automatically violations or blocks. External-site visibility needs supported onboarding/browser controls.</p>
+      <ul class="subskills">
+        <li data-subskill="d3-o02-s01">Identify Microsoft Copilot risks with Microsoft Purview Data Security Posture Management (DSPM)</li>
+        <li data-subskill="d3-o02-s02">Identify AI application risks with Microsoft Purview DSPM</li>
+      </ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/identify-ai-data-risks-purview/4-identify-risks-copilot-ai-interactions/">Course: AI interaction risks</a></p>
+    </figure>
+    <figure class="objective" id="d3-o03" data-objective="d3-o03" data-checked="2026-12-07">
+      <h2>d3-o03 | Protect Copilot Studio agents at runtime</h2>
+      <p class="root">Does the live interaction actually traverse the inspection connection?</p>
+      <div class="diagram" role="img" aria-label="Defender supplies the protection endpoint; the Power Platform administrator connects the environment using the matching proxy application ID; runtime inspection then evaluates agent interactions.">
+        <div class="node"><strong>Defender endpoint</strong>Enable runtime protection</div><span class="edge" aria-hidden="true">&harr;</span>
+        <div class="node"><strong>Power Platform</strong>Match proxy application ID</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Live inspection</strong>Block suspicious interaction; review output</div>
+      </div>
+      <p class="trap">The proxy application ID is not the agent identity. Verify Connected status, supported environment, entitlement, and current feature availability.</p>
+      <ul class="subskills"><li data-subskill="d3-o03-s01">Enable and configure real-time protection for Microsoft Copilot Studio agents</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/enable-protection-copilot-studio-agents/3-enable-protection-microsoft-defender/">Course: protection connection</a></p>
+    </figure>
+    <figure class="objective" id="d3-o04" data-objective="d3-o04" data-checked="2026-12-07">
+      <h2>d3-o04 | Condition agent identity access</h2>
+      <p class="root">Who is the subject of the resource access token?</p>
+      <div class="diagram" role="img" aria-label="Delegated access targets the human user, autonomous application access targets the agent identity, and agent-user access targets the agent user account; Conditional Access evaluates the matching subject before issuing or refreshing a resource token.">
+        <div class="node"><strong>Delegated</strong>Target human user</div><span class="edge" aria-hidden="true">&ne;</span>
+        <div class="node"><strong>Application-only</strong>Target agent identity</div><span class="edge" aria-hidden="true">&ne;</span>
+        <div class="node"><strong>Agent-user</strong>Target agent's user account</div>
+      </div>
+      <p class="trap">Conditional Access gates token issuance, not API-key calls. Agents cannot perform human multifactor authentication (MFA); validate supported controls in report-only mode first.</p>
+      <ul class="subskills"><li data-subskill="d3-o04-s01">Implement Conditional Access for Microsoft Entra Agent ID</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/secure-access-entra-agent-identity/3-configure-agent-conditional-access-policy/">Course: agent policies</a> | <a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id">Product: token subjects and limits</a> | <a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-autonomous-agents">Autonomous policies</a></p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> | <a href="../VISUAL-COVERAGE.html">Visual coverage</a> | Original, simplified mechanisms, not production architectures.</footer>
+</article>
+<article class="page">
+  <header><h1>SC-500 | D3 Secure compute: agent reach and AI protection</h1><p>Original diagrams | Checked 2026-12-07 | page 2 of 8</p></header>
+  <main class="grid">
+    <figure class="objective" id="d3-o05" data-objective="d3-o05" data-checked="2026-12-07">
+      <h2>d3-o05 | Investigate agent identity exposure paths</h2>
+      <p class="root">If this identity is compromised, what can it read and then do?</p>
+      <div class="diagram" role="img" aria-label="Agent permissions enable access to connected knowledge sources; configured actions can move or modify that data. Defender XDR correlates these relationships into a potential blast radius.">
+        <div class="node"><strong>Granted permissions</strong>Which resources are reachable?</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Knowledge sources</strong>Which sensitive data is exposed?</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Agent actions</strong>Can data be changed or exported?</div>
+      </div>
+      <p class="trap">Defender XDR (extended detection and response) relationships show potential reach, not proof of exploitation. Removing a graph edge requires a real permission or connection change.</p>
+      <ul class="subskills"><li data-subskill="d3-o05-s01">Analyze Entra Agent ID security risk blast radius with Defender XDR</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/analyze-ai-identity-risks-defender-xdr/3-assess-blast-radius-attack-paths/">Course: blast-radius mechanisms</a></p>
+    </figure>
+    <figure class="objective" id="d3-o06" data-objective="d3-o06" data-checked="2026-12-07">
+      <h2>d3-o06 | Manage agent identity permissions</h2>
+      <p class="root">Which independent gate grants the agent its effective reach?</p>
+      <div class="diagram" role="img" aria-label="Product creation controls govern new agents, identity controls govern token acquisition, and resource permissions govern allowed operations. Review all three during ownership changes and decommissioning.">
+        <div class="node"><strong>Create?</strong>Product permissions limit sprawl</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Authenticate?</strong>Disable identity or block tokens</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Operate?</strong>Least-privilege resource grants</div>
+      </div>
+      <p class="trap">Blocking authentication does not stop identity creation or revoke every existing token immediately. Review grants, owners, credentials, and audit events separately.</p>
+      <ul class="subskills"><li data-subskill="d3-o06-s01">Manage Microsoft Entra Agent ID access</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/secure-access-entra-agent-identity/4-control-agent-access-lifecycle/">Course: access lifecycle</a> | <a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id">Product: enforcement boundary</a></p>
+    </figure>
+    <figure class="objective" id="d3-o07" data-objective="d3-o07" data-checked="2026-12-07">
+      <h2>d3-o07 | Deploy a gateway for Foundry AI traffic</h2>
+      <p class="root">Can every model caller be attributed and forced through the gateway?</p>
+      <div class="diagram" role="img" aria-label="A caller presents its token to Azure API Management, where identity validation, token budgets, and logging apply; the gateway uses its own managed identity to call the Foundry backend. Restrict backend access to prevent bypass.">
+        <div class="node"><strong>Caller identity</strong>Distinct token per application</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>AI Gateway</strong>Deploy routes; validate; limit; log</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Foundry backend</strong>Gateway identity + network restriction</div>
+      </div>
+      <p class="trap">Azure API Management (APIM) cannot control traffic that bypasses it. Caller authentication and gateway-to-model authorization are separate security planes.</p>
+      <ul class="subskills"><li data-subskill="d3-o07-s01">Configure and deploy AI Gateway in Azure API Management for Microsoft Foundry</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/3-create-configure-ai-gateway/">Course: gateway deployment and routing</a> | <a href="https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/4-secure-monitor-ai-gateway-access/">Access and monitoring</a></p>
+    </figure>
+    <figure class="objective" id="d3-o08" data-objective="d3-o08" data-checked="2026-12-07">
+      <h2>d3-o08 | Enable AI workload threat protection</h2>
+      <p class="root">Is this inference resource inside an enabled, supported protection scope?</p>
+      <div class="diagram" role="img" aria-label="Enable the AI services workload protection plan in the hosting subscription; supported inference text is analyzed for threats, producing Defender alerts for investigation. Prompt evidence is a separate data-handling choice.">
+        <div class="node"><strong>Hosting subscription</strong>Enable AI services plan</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Inference signals</strong>Analyze supported text traffic</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Threat alerts</strong>Correlate in Defender XDR</div>
+      </div>
+      <p class="trap">Threat detection is not universal inline blocking. Check model, region, licensing, and current availability; image/audio coverage and Copilot Studio protection are not implied.</p>
+      <ul class="subskills"><li data-subskill="d3-o08-s01">Enable Defender for AI Service in Defender for Cloud workload protection</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-defender-cloud-ai-services/2-enable-configure-ai-services-plan/">Course: plan and evidence settings</a></p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> | <a href="../VISUAL-COVERAGE.html">Visual coverage</a> | Original, simplified mechanisms, not production architectures.</footer>
+</article>
+<article class="page">
+  <header><h1>SC-500 | D3 Secure compute: guardrails, governance, and encryption</h1><p>Original diagrams | Checked 2026-12-07 | page 3 of 8</p></header>
+  <main class="grid">
+    <figure class="objective" id="d3-o09" data-objective="d3-o09" data-checked="2026-12-07">
+      <h2>d3-o09 | Apply agent security guardrails</h2>
+      <p class="root">Should this input reach the model, and should this output leave it?</p>
+      <div class="diagram" role="img" aria-label="Input controls detect prompt attacks and disallowed content; the model generates a response; output controls check harmful or protected content and configured blocklists. Annotation records findings without necessarily blocking.">
+        <div class="node"><strong>Input gate</strong>Prompt Shields + content filters</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Model deployment</strong>Attach intended guardrail policy</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Output gate</strong>Harm filters + blocklists</div>
+      </div>
+      <p class="trap">Annotate is not block; filtering is not resource authorization. Groundedness is preview in the cited course. Verify portal/model support; a high-only threshold blocks fewer severities, not more.</p>
+      <ul class="subskills"><li data-subskill="d3-o09-s01">Configure agent security guardrails in Microsoft Foundry</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/azure-ai-foundry-configure-manage-guardrails/understand-safety-controls/">Course: safety control placement</a> | <a href="https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/concepts/content-filter">Product: filtering (classic portal)</a></p>
+    </figure>
+    <figure class="objective" id="d3-o10" data-objective="d3-o10" data-checked="2026-12-07">
+      <h2>d3-o10 | Monitor data and AI security posture</h2>
+      <p class="root">Is a quiet dashboard evidence of safety or of missing coverage?</p>
+      <div class="diagram" role="img" aria-label="Data posture and workload protection plans supply findings to the Data and AI dashboard; compare protected resource inventory with expected resources before investigating top issues and alerts.">
+        <div class="node"><strong>Plan signals</strong>AI + storage + databases + posture</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Coverage first</strong>Expected estate versus protected estate</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Top issues</strong>Trace resource, alert, and attack path</div>
+      </div>
+      <p class="trap">The dashboard does not enable every plan. Missing entitlements, discovery, or permissions can produce partial visibility rather than a clean bill of health.</p>
+      <ul class="subskills"><li data-subskill="d3-o10-s01">Monitor AI security with the Defender for Cloud Data and AI security dashboard</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-defender-cloud-ai-services/3-monitor-ai-security-dashboard/">Course: dashboard inputs and coverage</a></p>
+    </figure>
+    <figure class="objective" id="d3-o11" data-objective="d3-o11" data-checked="2026-12-07">
+      <h2>d3-o11 | Administer Microsoft 365 agents</h2>
+      <p class="root">Who may use an approved agent, and what did approval actually allow?</p>
+      <div class="diagram" role="img" aria-label="Review publisher, purpose, and requested permissions before approval; assign a limited user audience; then monitor activity and adjust or block availability in the Microsoft 365 admin center.">
+        <div class="node"><strong>Review request</strong>Publisher + purpose + permissions</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Scope audience</strong>Approved users or pilot groups</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Govern lifecycle</strong>Monitor owner, activity, availability</div>
+      </div>
+      <p class="trap">Making an agent available is not permission to every underlying resource. Registration, user assignment, and data authorization remain separate; check Agent 365 licensing.</p>
+      <ul class="subskills"><li data-subskill="d3-o11-s01">Manage agents in Microsoft 365 admin center</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/manage-agents-microsoft-agent-365/3-register-agents-apply-access-controls/">Course: approval and audience controls</a></p>
+    </figure>
+    <figure class="objective" id="d3-o12" data-objective="d3-o12" data-checked="2026-12-07">
+      <h2>d3-o12 | Encrypt server disks</h2>
+      <p class="root">At which boundary must plaintext stop existing?</p>
+      <div class="diagram" role="img" aria-label="Storage server-side encryption protects persisted managed OS and data disks; encryption at host adds temporary disks and caches; confidential disk encryption binds protected disk keys to the confidential VM's trusted platform module.">
+        <div class="node"><strong>Storage boundary</strong>Default server-side encryption: persisted disks</div><span class="edge" aria-hidden="true">+</span>
+        <div class="node"><strong>Host boundary</strong>Encryption at host: add temp + caches</div><span class="edge" aria-hidden="true">/</span>
+        <div class="node"><strong>Confidential VM</strong>Protected disk keys bound to virtual TPM</div>
+      </div>
+      <p class="trap">Disk encryption is not memory confidentiality. Azure Disk Encryption uses guest BitLocker/DM-Crypt and retires 2028-09-15; validate supported migration and key access.</p>
+      <ul class="subskills"><li data-subskill="d3-o12-s01">Implement and configure disk encryption</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-disk-encryption-azure-virtual-machines/2-choose-disk-encryption-option/">Course: encryption choices</a> | <a href="https://learn.microsoft.com/en-us/azure/virtual-machines/disk-encryption-overview">Product: coverage and retirement</a></p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> | <a href="../VISUAL-COVERAGE.html">Visual coverage</a> | Original, simplified mechanisms, not production architectures.</footer>
+</article>
+<article class="page">
+  <header><h1>SC-500 | D3 Secure compute: administrative paths and server onboarding</h1><p>Original diagrams | Checked 2026-12-07 | page 4 of 8</p></header>
+  <main class="grid">
+    <figure class="objective" id="d3-o13" data-objective="d3-o13" data-checked="2026-12-07">
+      <h2>d3-o13 | Provide managed administrative connectivity</h2>
+      <p class="root">Where does the public management connection terminate?</p>
+      <div class="diagram" role="img" aria-label="The administrator connects to Bastion over HTTPS; Bastion establishes a private RDP or SSH connection to the target VM. The VM needs no public IP but must permit the Bastion subnet and still authenticate the administrator.">
+        <div class="node"><strong>Administrator</strong>HTTPS to managed entry point</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Azure Bastion</strong>Reachable subnet and correct service tier</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Private VM</strong>RDP/SSH allowed from Bastion</div>
+      </div>
+      <p class="trap">Remote Desktop Protocol (RDP) / Secure Shell (SSH) still need guest authorization. Choose the tier for native client, recording, or private-only needs; do not expose VM ports publicly.</p>
+      <ul class="subskills"><li data-subskill="d3-o13-s01">Plan and implement Azure Bastion</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/plan-implement-azure-bastion/2-plan-azure-bastion-deployment/">Course: Bastion access model</a></p>
+    </figure>
+    <figure class="objective" id="d3-o14" data-objective="d3-o14" data-checked="2026-12-07">
+      <h2>d3-o14 | Limit administrative port exposure time</h2>
+      <p class="root">Which source needs this port, for how long, and who can request it?</p>
+      <div class="diagram" role="img" aria-label="Just-in-time policy restricts management ports; an authorized request opens a time-limited network window for an approved source and port; at expiry the temporary grant ends, subject to effective network rules.">
+        <div class="node"><strong>Normally restricted</strong>Selected ports behind network rules</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Authorized request</strong>Bound source + port + duration</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Window expires</strong>Temporary network grant ends</div>
+      </div>
+      <p class="trap">Just-in-time (JIT) requires Defender for Servers Plan 2. Existing allow rules can defeat restriction; expiry does not guarantee termination of an established session.</p>
+      <ul class="subskills"><li data-subskill="d3-o14-s01">Enable and enforce just-in-time (JIT) VM access</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/enable-enforce-just-in-time-vm-access/3-enable-configure-policies/">Course: JIT policy boundaries</a> | <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-select-plan">Plan requirements</a></p>
+    </figure>
+    <figure class="objective" id="d3-o15" data-objective="d3-o15" data-checked="2026-12-07">
+      <h2>d3-o15 | Extend server security beyond Azure</h2>
+      <p class="root">Can Azure manage this external server without granting unrestricted code execution?</p>
+      <div class="diagram" role="img" aria-label="Hybrid datacenter servers and multicloud servers enroll with the Connected Machine agent into Azure Arc. Cloud management is constrained by resource roles and by locally enforced extension restrictions.">
+        <div class="node"><strong>Hybrid server</strong>Datacenter + Connected Machine agent</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Azure Arc resource</strong>Roles + policy; local extension allowlist</div><span class="edge" aria-hidden="true">&larr;</span>
+        <div class="node"><strong>Multicloud server</strong>Other cloud + Connected Machine agent</div>
+      </div>
+      <p class="trap">Arc is a management bridge, not workload relocation. Extension deployment can execute privileged code; separate enrollment rights from administration.</p>
+      <ul class="subskills">
+        <li data-subskill="d3-o15-s01">Extend security controls to hybrid servers with Azure Arc</li>
+        <li data-subskill="d3-o15-s02">Extend security controls to multicloud servers with Azure Arc</li>
+      </ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/manage-security-azure-arc-servers/2-control-access-extension-security/">Course: Arc management boundary</a></p>
+    </figure>
+    <figure class="objective" id="d3-o16" data-objective="d3-o16" data-checked="2026-12-07">
+      <h2>d3-o16 | Onboard server workloads for protection</h2>
+      <p class="root">Which inventory bridge makes this machine visible to the protection plan?</p>
+      <div class="diagram" role="img" aria-label="Azure servers use native subscription inventory; hybrid servers use Arc; AWS and GCP servers use cloud connectors and supported Arc onboarding. Enable the appropriate Defender for Servers plan and verify endpoint onboarding and health.">
+        <div class="node"><strong>Azure</strong>Native VM → plan scope</div><span class="edge" aria-hidden="true">+</span>
+        <div class="node"><strong>Hybrid</strong>Arc server → plan scope</div><span class="edge" aria-hidden="true">+</span>
+        <div class="node"><strong>Multicloud</strong>Connector + Arc → plan scope</div>
+      </div>
+      <p class="trap">Enable the plan and verify endpoint deployment/health on every route. Plan 1 can be enabled per resource; Plan 2 cannot. Arc alone does not provide disk-snapshot scanning.</p>
+      <ul class="subskills">
+        <li data-subskill="d3-o16-s01">Onboard Azure servers to Defender for Servers in Defender for Cloud</li>
+        <li data-subskill="d3-o16-s02">Onboard hybrid servers to Defender for Servers</li>
+        <li data-subskill="d3-o16-s03">Onboard multicloud servers to Defender for Servers</li>
+      </ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/2-onboard-servers-defender-servers/">Course: server onboarding</a> | <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-select-plan">Product: plan scope</a> | <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-agentless-data-collection">Snapshot eligibility</a></p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> | <a href="../VISUAL-COVERAGE.html">Visual coverage</a> | Original, simplified mechanisms, not production architectures.</footer>
+</article>
+<article class="page">
+  <header><h1>SC-500 | D3 Secure compute: vulnerability, boot, and configuration trust</h1><p>Original diagrams | Checked 2026-12-07 | page 5 of 8</p></header>
+  <main class="grid">
+    <figure class="objective" id="d3-o17" data-objective="d3-o17" data-checked="2026-12-07">
+      <h2>d3-o17 | Configure server scanning and endpoint protection</h2>
+      <p class="root">Do you need known-weakness evidence or live attacker behavior?</p>
+      <div class="diagram" role="img" aria-label="Defender Vulnerability Management compares installed software with known vulnerabilities, while Defender for Endpoint observes runtime behavior for endpoint detection and response. These independent evidence types meet in investigation and remediation.">
+        <div class="node"><strong>Vulnerability scan</strong>Software versions versus known weaknesses</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Prioritized action</strong>Patch exposure; investigate behavior</div><span class="edge" aria-hidden="true">&larr;</span>
+        <div class="node"><strong>Endpoint sensor</strong>Processes + connections + threat behavior</div>
+      </div>
+      <p class="trap">Endpoint detection and response (EDR) needs healthy endpoint integration. A vulnerability finding does not prove exploitation; a clean scan does not prove no runtime threat.</p>
+      <ul class="subskills">
+        <li data-subskill="d3-o17-s01">Configure vulnerability scanning in Defender for Servers</li>
+        <li data-subskill="d3-o17-s02">Configure endpoint detection and response (EDR) in Defender for Servers</li>
+      </ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/3-configure-vulnerability-scanning/">Course: vulnerability methods</a> | <a href="https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/4-configure-endpoint-agentless-scan-file-integrity-monitoring/">Course: endpoint integration</a></p>
+    </figure>
+    <figure class="objective" id="d3-o18" data-objective="d3-o18" data-checked="2026-12-07">
+      <h2>d3-o18 | Inspect VMs without an installed scanning agent</h2>
+      <p class="root">Can the cloud scanner inspect a supported disk snapshot?</p>
+      <div class="diagram" role="img" aria-label="A supported Azure, AWS, or GCP VM supplies disk snapshots to an isolated regional scanner; the scanner extracts inventory and findings, deletes the copy, and reports metadata without a guest scanning agent.">
+        <div class="node"><strong>Eligible cloud VM</strong>Snapshot permissions + supported disks</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Isolated scan</strong>Inspect copied disk out of band</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Findings, not copies</strong>Delete snapshot; retain security metadata</div>
+      </div>
+      <p class="trap">Plan 2 supplies agentless scanning; Defender CSPM also offers posture scanning, not Plan 2 malware coverage. No live process telemetry; on-premises Arc is not sufficient.</p>
+      <ul class="subskills"><li data-subskill="d3-o18-s01">Implement and manage agentless VM scanning in Defender for Servers</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-microsoft-defender-servers/4-configure-endpoint-agentless-scan-file-integrity-monitoring/">Course: scan configuration</a> | <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-agentless-data-collection">Product: architecture and supported clouds</a></p>
+    </figure>
+    <figure class="objective" id="d3-o19" data-objective="d3-o19" data-checked="2026-12-07">
+      <h2>d3-o19 | Configure VM platform integrity features</h2>
+      <p class="root">Boot integrity or memory isolation: which security type meets the threat?</p>
+      <div class="diagram" role="img" aria-label="Select a supported VM security type: Trusted Launch provides boot protections; confidential VMs additionally provide hardware-backed memory isolation. Secure Boot validates the signed chain, vTPM records measurements, and integrity monitoring reports attestation results.">
+        <div class="node"><strong>Security type</strong>Trusted Launch ≠ confidential VM</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Secure Boot</strong>Validates signed boot chain</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>vTPM</strong>Records boot measurements</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Integrity monitor</strong>Reports attestation results</div>
+      </div>
+      <p class="trap">The virtual Trusted Platform Module (vTPM) measures; it is not the signature gate. Trusted Launch does not encrypt memory. Validate generation, image, size, and attestation extension support.</p>
+      <ul class="subskills">
+        <li data-subskill="d3-o19-s01">Configure secure boot</li>
+        <li data-subskill="d3-o19-s02">Configure virtual Trusted Platform Module (vTPM)</li>
+        <li data-subskill="d3-o19-s03">Configure VM integrity monitoring</li>
+        <li data-subskill="d3-o19-s04">Configure VM security type</li>
+      </ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/configure-trusted-launch-azure-virtual-machines/2-identify-trusted-launch-components/">Course: security types and boot roles</a></p>
+    </figure>
+    <figure class="objective" id="d3-o20" data-objective="d3-o20" data-checked="2026-12-07">
+      <h2>d3-o20 | Enforce server security configuration</h2>
+      <p class="root">Does this assignment merely observe drift, or can it change guest settings?</p>
+      <div class="diagram" role="img" aria-label="An Azure Machine Configuration assignment delivers a tested configuration package to the guest. Audit packages report noncompliance only; remediation-capable packages with an apply assignment can set desired state and, in apply-and-autocorrect mode, repair later drift.">
+        <div class="node"><strong>Guest desired state</strong>Package + policy + prerequisites</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Audit only?</strong>Report drift; no guest changes</div><span class="edge" aria-hidden="true">/</span>
+        <div class="node"><strong>Apply capable?</strong>Approved settings + apply assignment</div>
+      </div>
+      <p class="trap">An audit baseline cannot enforce by renaming it. Use a remediation-capable package, correct assignment mode, identity, and remediation; preview baseline customization is not universal enforcement.</p>
+      <ul class="subskills"><li data-subskill="d3-o20-s01">Enforce Azure-managed server security configuration with Azure Machine Configuration</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/enforce-vm-security-machine-configuration/4-author-assign-custom-machine-configurations/">Course: audit versus apply packages</a></p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> | <a href="../VISUAL-COVERAGE.html">Visual coverage</a> | Original, simplified mechanisms, not production architectures.</footer>
+</article>
+<article class="page">
+  <header><h1>SC-500 | D3 Secure compute: containers and orchestration boundaries</h1><p>Original diagrams | Checked 2026-12-07 | page 6 of 8</p></header>
+  <main class="grid">
+    <figure class="objective" id="d3-o21" data-objective="d3-o21" data-checked="2026-12-07">
+      <h2>d3-o21 | Detect container configuration and runtime threats</h2>
+      <p class="root">Is the risk in the declared configuration or the running behavior?</p>
+      <div class="diagram" role="img" aria-label="Kubernetes configuration read through API access produces posture recommendations; node sensor activity and control-plane audit logs produce threat detections. Defender for Containers correlates these different signals.">
+        <div class="node"><strong>Declared state</strong>API configuration → posture findings</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Defender findings</strong>Prioritize exposed workload risk</div><span class="edge" aria-hidden="true">&larr;</span>
+        <div class="node"><strong>Observed behavior</strong>Node sensor + API audit events</div>
+      </div>
+      <p class="trap">Image vulnerabilities, misconfiguration, and live attacks are different evidence. Recommendations do not block admission; enforcement needs the appropriate policy/component.</p>
+      <ul class="subskills">
+        <li data-subskill="d3-o21-s01">Detect container workload misconfigurations with Defender for Containers</li>
+        <li data-subskill="d3-o21-s02">Detect container runtime risks with Defender for Containers</li>
+      </ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/detect-container-risks-defender-containers/2-explore-defender-for-containers/">Course: protection components</a> | <a href="https://learn.microsoft.com/en-us/training/modules/detect-container-risks-defender-containers/5-detect-run-time-threats/">Course: runtime versus posture</a></p>
+    </figure>
+    <figure class="objective" id="d3-o22" data-objective="d3-o22" data-checked="2026-12-07">
+      <h2>d3-o22 | Secure managed Kubernetes workloads</h2>
+      <p class="root">Which identity, packet, or pod capability crosses this boundary?</p>
+      <div class="diagram" role="img" aria-label="Azure Kubernetes Service has independent controls: authenticate operators and authorize Kubernetes API actions; restrict network paths and pod privileges; federate pod service accounts to limited Azure identities for downstream resources.">
+        <div class="node"><strong>Cluster entry</strong>Entra authentication + scoped roles</div><span class="edge" aria-hidden="true">+</span>
+        <div class="node"><strong>Pod boundary</strong>Network policy + restricted security context</div><span class="edge" aria-hidden="true">+</span>
+        <div class="node"><strong>Resource access</strong>Federated workload identity + secret mount</div>
+      </div>
+      <p class="trap">Azure Kubernetes Service (AKS) management rights do not equal pod-to-resource permission. Audit/warn admission modes do not reject pods; enforce the intended standard.</p>
+      <ul class="subskills"><li data-subskill="d3-o22-s01">Implement and configure security controls for Azure Kubernetes Service (AKS)</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/2-control-kubernetes-cluster-access-entra/">Course: cluster access</a> | <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/3-secure-kubernetes-network-access/">Network boundaries</a> | <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/5-enforce-pod-container-security/">Pod security</a> | <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-kubernetes/4-implement-workload-identity-secrets-management/">Workload federation</a></p>
+    </figure>
+    <figure class="objective" id="d3-o23" data-objective="d3-o23" data-checked="2026-12-07">
+      <h2>d3-o23 | Protect the container image registry</h2>
+      <p class="root">Can this identity perform only the needed operation on the intended repository?</p>
+      <div class="diagram" role="img" aria-label="A pipeline identity receives narrowly scoped write permission, the registry enforces repository and network boundaries, and a runtime identity receives read permission only. Disable the shared admin account after migrating its users.">
+        <div class="node"><strong>Build identity</strong>Push only where required</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Private registry</strong>Reachable private endpoint + closed public path</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Runtime identity</strong>Pull, not push or management</div>
+      </div>
+      <p class="trap">Azure Container Registry roles depend on its permission mode: classic AcrPull/AcrPush versus repository roles with attribute-based conditions. A private endpoint grants no image permission.</p>
+      <ul class="subskills"><li data-subskill="d3-o23-s01">Implement and configure Azure Container Registry security controls</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-containers/2-secure-azure-container-registry/">Course: registry identity and network gates</a></p>
+    </figure>
+    <figure class="objective" id="d3-o24" data-objective="d3-o24" data-checked="2026-12-07">
+      <h2>d3-o24 | Secure managed container execution</h2>
+      <p class="root">Is the boundary a container group or an application environment?</p>
+      <div class="diagram" role="img" aria-label="Container Instances use a private subnet-deployed container group, a limited managed identity, and a nonroot read-only process. Container Apps separately combine environment reachability with per-app ingress visibility and application authentication.">
+        <div class="node"><strong>Instances: group</strong>Private subnet + managed identity + nonroot</div><span class="edge" aria-hidden="true">/</span>
+        <div class="node"><strong>Apps: environment</strong>Outer network boundary</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Apps: ingress</strong>App visibility + authentication + identity</div>
+      </div>
+      <p class="trap">Container Apps internal ingress means same-environment direct access, not all virtual-network clients. Environment-level routes can expose targets; inspect both layers. Do not equate external ingress with public internet.</p>
+      <ul class="subskills">
+        <li data-subskill="d3-o24-s01">Implement and configure Azure Container Instances security controls</li>
+        <li data-subskill="d3-o24-s02">Implement and configure Azure Container Apps security controls</li>
+      </ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-containers/3-implement-security-controls-azure-container-instances/">Course: Instances</a> | <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-containers/4-implement-security-controls-azure-container-apps/">Course: Apps</a> | <a href="https://learn.microsoft.com/en-us/azure/container-apps/ingress-overview">Product: ingress corrections</a></p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> | <a href="../VISUAL-COVERAGE.html">Visual coverage</a> | Original, simplified mechanisms, not production architectures.</footer>
+</article>
+<article class="page">
+  <header><h1>SC-500 | D3 Secure compute: serverless, web apps, and inspection</h1><p>Original diagrams | Checked 2026-12-07 | page 7 of 8</p></header>
+  <main class="grid">
+    <figure class="objective" id="d3-o25" data-objective="d3-o25" data-checked="2026-12-07">
+      <h2>d3-o25 | Protect serverless function access</h2>
+      <p class="root">Can the request both reach the function and prove its intended identity?</p>
+      <div class="diagram" role="img" aria-label="Network restrictions or a private endpoint with public access disabled constrain inbound reachability; required platform authentication validates the caller token; application permission checks decide whether the function operation is authorized. Outbound virtual network integration is separate.">
+        <div class="node"><strong>Network gate</strong>Restrictions or private inbound path</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Identity gate</strong>Require valid platform-auth token</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Function operation</strong>Authorize caller's claims</div>
+      </div>
+      <p class="trap">Function keys are shared secrets, not caller identities. A private endpoint does not itself close public access. Outbound virtual-network integration does not privatize inbound access; verify hosting-plan support.</p>
+      <ul class="subskills">
+        <li data-subskill="d3-o25-s01">Implement and configure Azure Functions authentication controls</li>
+        <li data-subskill="d3-o25-s02">Implement and configure Azure Functions network access controls</li>
+      </ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-function-logic-apps/2-configure-authentication-authorization-function-apps/">Course: function authentication</a> | <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-function-logic-apps/3-secure-network-access-function-apps/">Course: network directions</a></p>
+    </figure>
+    <figure class="objective" id="d3-o26" data-objective="d3-o26" data-checked="2026-12-07">
+      <h2>d3-o26 | Secure integration workflows</h2>
+      <p class="root">Who may start the workflow, and whose authority runs each action?</p>
+      <div class="diagram" role="img" aria-label="A Logic Apps request trigger requires supported authentication and network restrictions; the workflow protects sensitive inputs and outputs from run history; supported connectors use a managed identity authorized at the destination.">
+        <div class="node"><strong>Trigger boundary</strong>Authenticate + restrict source network</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Workflow history</strong>Secure sensitive inputs and outputs</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Connector boundary</strong>Managed identity + target permission</div>
+      </div>
+      <p class="trap">Consumption and Standard have different network capabilities; Standard enables private inbound/outbound patterns. Not every connector supports managed identity; securing history is not destination access control.</p>
+      <ul class="subskills"><li data-subskill="d3-o26-s01">Implement and configure Azure Logic Apps security controls</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-security-controls-function-logic-apps/4-implement-security-controls-logic-apps/">Course: trigger, history, connector controls</a></p>
+    </figure>
+    <figure class="objective" id="d3-o27" data-objective="d3-o27" data-checked="2026-12-07">
+      <h2>d3-o27 | Protect hosted web applications</h2>
+      <p class="root">Which principal is entering the app, and which principal leaves it?</p>
+      <div class="diagram" role="img" aria-label="App Service enforces HTTPS, minimum TLS, and the intended inbound path; platform authentication verifies the inbound user while the app authorizes operations; the app's managed identity authenticates outbound resource calls.">
+        <div class="node"><strong>Inbound channel</strong>HTTPS + minimum TLS + restricted path</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>App Service</strong>Require authentication; authorize in app</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Outbound identity</strong>Managed identity + Key Vault access</div>
+      </div>
+      <p class="trap">Transport Layer Security (TLS) protects the channel, not business permission. A private endpoint is inbound; virtual-network integration is outbound. Restrict direct origins when using a WAF.</p>
+      <ul class="subskills"><li data-subskill="d3-o27-s01">Implement and configure Azure App Service security controls</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-security-web-application-firewall/2-implement-security-controls-azure-app-service/">Course: App Service security layers</a></p>
+    </figure>
+    <figure class="objective" id="d3-o28" data-objective="d3-o28" data-checked="2026-12-07">
+      <h2>d3-o28 | Filter application-layer attacks</h2>
+      <p class="root">Is malicious HTTP content inspected on every permitted origin route?</p>
+      <div class="diagram" role="img" aria-label="Requests traverse a regional Application Gateway or global Front Door Web Application Firewall; associated managed and custom rules inspect HTTP traffic; prevention blocks applicable rule matches while detection only records them. Lock down the origin against bypass.">
+        <div class="node"><strong>HTTP request</strong>Regional gateway or global edge</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>WAF policy</strong>Rules + narrow exclusions + mode</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Restricted origin</strong>Only intended front-end path</div>
+      </div>
+      <p class="trap">Web Application Firewall (WAF) detection mode is not blocking. Tune false positives before prevention; policy association matters. WAF neither grants API permission nor protects a bypass route.</p>
+      <ul class="subskills"><li data-subskill="d3-o28-s01">Implement and configure Azure Web Application Firewall</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-security-web-application-firewall/3-configure-web-application-firewall-policies/">Course: WAF policies and enforcement modes</a> | <a href="https://learn.microsoft.com/en-us/training/modules/implement-security-web-application-firewall/2-implement-security-controls-azure-app-service/">Origin restrictions</a></p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> | <a href="../VISUAL-COVERAGE.html">Visual coverage</a> | Original, simplified mechanisms, not production architectures.</footer>
+</article>
+<article class="page">
+  <header><h1>SC-500 | D3 Secure compute: API authorization and backend trust</h1><p>Original diagrams | Checked 2026-12-07 | page 8 of 8</p></header>
+  <main class="grid">
+    <figure class="objective" id="d3-o29" data-objective="d3-o29" data-checked="2026-12-07">
+      <h2>d3-o29 | Enforce back-end API protection</h2>
+      <p class="root">Does the caller have API permission, and can the backend trust the gateway?</p>
+      <div class="diagram" role="img" aria-label="API Management validates the caller token's signature, issuer, audience, lifetime, and permission claims at the intended policy scope; it separately authenticates to the backend using a managed identity or client certificate over a restricted network path.">
+        <div class="node"><strong>Caller → gateway</strong>Signature, issuer, audience, expiry</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>API policy</strong>Required claims + limits + intended scope</div><span class="edge" aria-hidden="true">&rarr;</span>
+        <div class="node"><strong>Gateway → backend</strong>Separate identity/certificate + private path</div>
+      </div>
+      <p class="trap">A subscription key proves possession, not caller identity. Token validity alone is not operation permission. Backend authentication and origin restrictions must reject callers bypassing the gateway.</p>
+      <ul class="subskills"><li data-subskill="d3-o29-s01">Implement API Management security policies for back-end API protection</li></ul>
+      <p class="sources"><a href="https://learn.microsoft.com/en-us/training/modules/implement-application-interface-security-management/2-configure-authentication-authorization-policies/">Course: token and claim validation</a> | <a href="https://learn.microsoft.com/en-us/training/modules/implement-application-interface-security-management/4-secure-management-back-end-connections/">Course: backend certificate trust</a> | <a href="https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/4-secure-monitor-ai-gateway-access/">Managed backend identity</a></p>
+    </figure>
+  </main>
+  <footer><a href="../README.md">Course companion</a> | <a href="../VISUAL-COVERAGE.html">Visual coverage</a> | Original, simplified mechanisms, not production architectures.</footer>
+</article>
+</body>
+</html>

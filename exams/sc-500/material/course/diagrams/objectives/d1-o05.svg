@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description" data-objective="d1-o05" viewBox="0 0 900 567">
+  <title id="title">d1-o05 | Control delegated application permissions and consent</title>
+  <desc id="description">Whose authority does the application use, and who may grant it? A client requests delegated scopes. Tenant consent settings determine whether the user may consent or an administrator must approve. Granted scopes and the signed-in user's own permissions jointly constrain resource access. A configured permission request is not a grant. Revoke unnecessary OAuth grants, not just registration entries. App-only permissions use app-role assignments without a signed-in user's ceiling.</desc>
+  <metadata>{"objective_id": "d1-o05", "subskill_ids": ["d1-o05-s01", "d1-o05-s02"], "source": "../../objective-atlas/d1-atlas.html#d1-o05"}</metadata>
+  <rect width="900" height="100%" fill="white" />
+  <g font-family="Arial, sans-serif">
+    <text x="24" y="30" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">d1-o05 | Control delegated application permissions</text>
+    <text x="24" y="62.199999999999996" font-size="23" font-weight="bold" text-anchor="start" fill="#193e57">and consent</text>
+    <text x="24" y="100.39999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">Whose authority does the application use, and who may grant</text>
+    <text x="24" y="126.99999999999999" font-size="19" font-weight="bold" text-anchor="start" fill="#172b3a">it?</text>
+    <g role="img" aria-label="A client requests delegated scopes. Tenant consent settings determine whether the user may consent or an administrator must approve. Granted scopes and the signed-in user's own permissions jointly constrain resource access.">
+      <rect x="24.0" y="165.6" width="252.0" height="151" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="150.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Requested scopes</text>
+      <text x="150.0" y="220.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Client asks to act</text>
+      <text x="150.0" y="244.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">on a signed-in</text>
+      <text x="150.0" y="268.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">user's behalf</text>
+      <text x="300.0" y="249.1" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="324.0" y="165.6" width="252.0" height="151" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="450.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Consent boundary</text>
+      <text x="450.0" y="220.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">User consent policy</text>
+      <text x="450.0" y="244.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">or admin approval</text>
+      <text x="450.0" y="268.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">creates permission</text>
+      <text x="450.0" y="292.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">grant</text>
+      <text x="600.0" y="249.1" font-size="29" font-weight="bold" text-anchor="middle" fill="#006a9c">→</text>
+      <rect x="624.0" y="165.6" width="252.0" height="151" rx="7" fill="#edf5fb" stroke="#006a9c" stroke-width="2" />
+      <text x="750.0" y="192.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#172b3a">Resource access</text>
+      <text x="750.0" y="220.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">Granted scope AND</text>
+      <text x="750.0" y="244.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">user authority</text>
+      <text x="750.0" y="268.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">constrain the</text>
+      <text x="750.0" y="292.6" font-size="17" font-weight="normal" text-anchor="middle" fill="#172b3a">operation</text>
+    </g>
+    <rect x="20" y="323.6" width="860" height="85.4" rx="5" fill="#fff6ef" stroke="#a5490b" />
+    <text x="24" y="342.6" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">A configured permission request is not a grant. Revoke unnecessary OAuth</text>
+    <text x="24" y="366.40000000000003" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">grants, not just registration entries. App-only permissions use app-role</text>
+    <text x="24" y="390.20000000000005" font-size="17" font-weight="normal" text-anchor="start" fill="#172b3a">assignments without a signed-in user's ceiling.</text>
+    <text x="24" y="430.00000000000006" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o05-s01 | Manage OAuth permission grants</text>
+    <text x="24" y="451.00000000000006" font-size="15" font-weight="normal" text-anchor="start" fill="#172b3a">d1-o05-s02 | Manage consent settings</text>
+    <a href="https://learn.microsoft.com/en-us/entra/identity-platform/permissions-consent-overview">
+      <text x="24" y="484.00000000000006" font-size="14" font-weight="normal" text-anchor="start" fill="#005b87">Permissions, consent and grant objects</text>
+    </a>
+    <a href="../../objective-atlas/d1-atlas.html#d1-o05">
+      <text x="24" y="513.6000000000001" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">Original objective atlas | Checked 2026-12-07 | Simplified mechanism, not a deployment</text>
+      <text x="24" y="531.8000000000002" font-size="13" font-weight="normal" text-anchor="start" fill="#005b87">architecture.</text>
+    </a>
+  </g>
+</svg>
